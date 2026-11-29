@@ -51,6 +51,24 @@ jobs:
         run: |
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"
 
+      - name: Upload minimal Android SDK build tools for offline verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p sboard-build-sdk/platforms/android-35
+          mkdir -p sboard-build-sdk/build-tools/35.0.0
+          cp "$ANDROID_HOME/platforms/android-35/android.jar" sboard-build-sdk/platforms/android-35/
+          for bin in aapt2 zipalign d8; do
+            cp "$ANDROID_HOME/build-tools/35.0.0/$bin" sboard-build-sdk/build-tools/35.0.0/
+          done
+          cp -R "$ANDROID_HOME/build-tools/35.0.0/lib" sboard-build-sdk/build-tools/35.0.0/
+      - name: Archive minimal Android SDK for S Board packaging
+        uses: actions/upload-artifact@v4
+        with:
+          name: SBoard_AndroidSDK_Offline_Toolchain
+          path: sboard-build-sdk/
+          retention-days: 2
+
       - name: Check working IME, four modes and privacy declarations
         shell: bash
         run: |
