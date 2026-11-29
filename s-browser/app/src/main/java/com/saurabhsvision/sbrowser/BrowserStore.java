@@ -65,6 +65,33 @@ public final class BrowserStore {
         save("bookmarks",output);
         return !exists;
     }
+    /** Stores only explicit HTTP(S) closed-tab addresses on this device. Max eight. */
+    public void rememberClosedTab(String url){
+        if(url==null||!(url.startsWith("https://")||url.startsWith("http://")))return;
+        JSONArray out=new JSONArray();
+        out.put(url);
+        for(String existing:recentlyClosed()){
+            if(!url.equals(existing)&&out.length()<8)out.put(existing);
+        }
+        save("recently_closed",out);
+    }
+    public List<String> recentlyClosed(){
+        JSONArray array=load("recently_closed");
+        List<String> out=new ArrayList<>();
+        for(int i=0;i<array.length()&&out.size()<8;i++){
+            String value=array.optString(i,"");
+            if((value.startsWith("https://")||value.startsWith("http://"))
+                &&!out.contains(value))out.add(value);
+        }
+        return out;
+    }
+    public void forgetClosedTab(String url){
+        JSONArray out=new JSONArray();
+        for(String candidate:recentlyClosed())
+            if(!candidate.equals(url))out.put(candidate);
+        save("recently_closed",out);
+    }
+    public void clearRecentlyClosed(){prefs.edit().remove("recently_closed").apply();}
     public void clearHistory(){prefs.edit().remove("history").apply();}
     public void clearBookmarks(){prefs.edit().remove("bookmarks").apply();}
     public String note(String url){return prefs.getString("note_"+key(url),"");}
