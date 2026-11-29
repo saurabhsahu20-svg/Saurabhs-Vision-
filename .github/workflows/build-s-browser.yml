@@ -183,6 +183,28 @@ jobs:
           print('PASS visible tab strip, WebView persistence, network recovery, explicit cached-news label')
           PY
 
+      - name: Verify Grifly 1.9.6 feature wiring
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Verify reading, tab recovery and PDF printing remain wired to Android APIs.
+          python3 - <<'PY'
+          from pathlib import Path
+          activity=Path("s-browser/app/src/main/java/com/saurabhsvision/sbrowser/MainActivity.java").read_text()
+          storage=Path("s-browser/app/src/main/java/com/saurabhsvision/sbrowser/BrowserStore.java").read_text()
+          assert "settings.setTextZoom(readingTextZoom())" in activity
+          assert "this::showTextSize" in activity and "this::showRecentlyClosed" in activity
+          assert "printer.print(" in activity and "createPrintDocumentAdapter" in activity
+          assert "store.rememberClosedTab(closedUrl)" in activity
+          assert "store.clearRecentlyClosed()" in activity
+          assert "case 24:reloadCurrentPage();" in activity
+          assert "Search saved pages by title or website" in activity
+          assert "void rememberClosedTab(String url)" in storage
+          assert "public List<String> recentlyClosed()" in storage
+          assert "Offline 140 PDFs" in activity and "Maps Download" in activity
+          print("PASS v1.9.6 student reading tools, recovery, and existing student apps")
+          PY
+
       - name: Install Android SDK 35
         shell: bash
         run: |
@@ -277,13 +299,13 @@ jobs:
           test -s "$APK"
           "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$APK"
           mkdir -p dist
-          cp "$APK" dist/Grifly_v1.9.5_Class10_12_140_Offline_Reader.apk
+          cp "$APK" dist/Grifly_v1.9.6_Reading_Tabs_PDF_Upgrade.apk
 
       - name: Upload installable APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Grifly-v1.9.5-APK
-          path: dist/Grifly_v1.9.5_Class10_12_140_Offline_Reader.apk
+          name: Grifly-v1.9.6-APK
+          path: dist/Grifly_v1.9.6_Reading_Tabs_PDF_Upgrade.apk
           if-no-files-found: error
           retention-days: 30
 
@@ -295,13 +317,13 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          TAG="grifly-v1.9.5-class10-class12-offline-reader-beta"
-          FILE="dist/Grifly_v1.9.5_Class10_12_140_Offline_Reader.apk"
+          TAG="grifly-v1.9.6-student-reading-tabs-beta"
+          FILE="dist/Grifly_v1.9.6_Reading_Tabs_PDF_Upgrade.apk"
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" "$FILE" --clobber
           else
             gh release create "$TAG" "$FILE" \
-              --title "Grifly 1.9.5 Beta — 140 Class 10 & 12 Offline Model Papers" \
-              --notes "Now Class 10 (68 PDFs), Class 12 (72 PDFs), and Vision Ka Saar Maths/Science are all accessible in Grifly, with a synced online library and a native offline reader. Import an owner-supplied 66, 72, 2 or full 140 PDF ZIP; old imported papers are preserved by safe staged validation. Offline PDF Preview, page navigation, zoom and manual Save remain separate. All original Grifly browsing, Assembly, News, Dictionary, bookmarks and clean Home remain. Android app updates require consent and matching signing identity." \
+              --title "Grifly 1.9.6 Beta — Reading Tools, Tab Recovery & PDF Save" \
+              --notes "Grifly 1.9.6 adds persistent reading text zoom (80-200 percent), local searchable bookmarks and history, recently closed tab restoration, Print / Save to PDF through Android Print, copy link and reload shortcuts. Preserves all 140 Class 10/12 offline model papers, native PDF reader, Vision Ka Saar, maps, city news, dictionary, browsing data and user opt-in updates. Text zoom varies by website. Save as PDF uses Android print services. Android installs require consent and matching signing key." \
               --prerelease
           fi
