@@ -38,6 +38,16 @@ android {
             // installed app and the new APK have identical signing identity.
             if (stableSigning) signingConfig signingConfigs.stableRelease
         }
+        // Different package ID avoids an INSTALL_FAILED_UPDATE_INCOMPATIBLE
+        // error when the previously installed Grifly was signed by a different
+        // GitHub Actions debug key. Does NOT migrate local app data.
+        installFix {
+            initWith debug
+            applicationIdSuffix '.fresh'
+            versionNameSuffix '-fresh'
+            matchingFallbacks = ['debug']
+            if (stableSigning) signingConfig signingConfigs.stableRelease
+        }
     }
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
