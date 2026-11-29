@@ -38,6 +38,10 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import android.content.Intent;
 import android.content.SharedPreferences;
+import java.util.ArrayList;
+import java.util.Locale;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
 
 /**
  * Fully native system keyboard / IME. No network, account login, logging,
@@ -89,7 +93,14 @@ public final class VisionKeyboardService extends InputMethodService {
     // Read user options once when composing the keyboard, not on every key.
     private boolean keyPopups=false,largeKeyText=true,keySound=false;
     private boolean topNumberRow=false,showArrowKeys=true;
+    private boolean accentedCharacters=true,longPressSymbols=false,doubleSpacePeriod=true;
     private int longPressMs=450;
+    // Letters are updated in place on Shift; recreating the entire IME on every
+    // capitalized letter used to cause unnecessary view/layout work.
+    private final ArrayList<SBoardKeyButton> letterKeys=new ArrayList<>(26);
+    private final ArrayList<Character> letterBases=new ArrayList<>(26);
+    private SBoardKeyButton shiftKey;
+    private long lastSpaceMs=0L;
     private VoiceDictation voiceDictation;
     private TextView voiceMicButton;
     private String voiceStatus="";
@@ -101,6 +112,14 @@ public final class VisionKeyboardService extends InputMethodService {
     private boolean clipboardObserverRegistered=false;
     private boolean keyboardVisible=false;
     private int stickerPack=9;
+    // Drawing 12 complex sticker bitmaps on the main thread freezes the IME.
+    // Generate them on one bounded worker, then apply results to live views.
+    private final ExecutorService stickerWorker=Executors.newSingleThreadExecutor(r->{
+        Thread thread=new Thread(r,"SBoard-Sticker-Art");
+        thread.setDaemon(true);
+        return thread;
+    });
+    private volatile int viewGeneration=0;
     private final ClipboardManager.OnPrimaryClipChangedListener clipboardObserver=()->onClipboardChanged();
 
     @Override public void onCreate(){
@@ -126,6 +145,7 @@ public final class VisionKeyboardService extends InputMethodService {
         finishRomanWord();
         super.onStartInput(info,restarting);
         cancelVoiceDictation();
+        lastSpaceMs=0L;
         sensitiveField=isPasswordField(info);
         lastSuggestionKey=null; // Never reuse suggestions from a different editor.
         if(suggestionChips!=null)updateSuggestions();
@@ -179,6 +199,8 @@ public final class VisionKeyboardService extends InputMethodService {
         cancelVoiceDictation();
         suggestionHandler.removeCallbacks(suggestionRefresh);suggestionsQueued=false;
         stopRepeat();
+        repeatHandler.removeCallbacksAndMessages(null); // cancel pending long-presses
+        lastSpaceMs=0L;
         finishRomanWord();
         super.onFinishInputView(finishingInput);
     }
@@ -194,20 +216,30 @@ public final class VisionKeyboardService extends InputMethodService {
         stopRepeat();
         finishRomanWord();
         repeatHandler.removeCallbacksAndMessages(null);
+        stickerWorker.shutdownNow();
         super.onDestroy();
     }
     private boolean light(){return ThemePalette.isLight(theme);}
     private void rebuild(){
         if(keyboardFrame==null)return;
+        viewGeneration++;
         SharedPreferences preference=settings();
         keyPopups=preference.getBoolean("key_popups",false);
         largeKeyText=preference.getBoolean("large_key_text",true);
         keySound=preference.getBoolean("key_sound",false);
         topNumberRow=preference.getBoolean("number_row",false);
         showArrowKeys=preference.getBoolean("arrow_keys",true);
+        accentedCharacters=preference.getBoolean("accented_characters",true);
+        longPressSymbols=preference.getBoolean("long_press_symbols",false);
+        doubleSpacePeriod=preference.getBoolean("double_space_period",true);
         longPressMs=Math.max(250,Math.min(700,
             preference.getInt("long_press_duration",450)));
         suggestionHandler.removeCallbacks(suggestionRefresh);suggestionsQueued=false;
+        // Release references to the old button tree before creating a new mode.
+        // Any pending long-press from that tree must not insert into a new mode.
+        repeatHandler.removeCallbacksAndMessages(null);
+        stopRepeat();
+        letterKeys.clear();letterBases.clear();shiftKey=null;
         keyboardFrame.removeAllViews();
         keyboardFrame.setTheme(theme);
         // Default to screen-safe compact mode; optional normal size still auto-fits
@@ -817,6 +849,7 @@ public final class VisionKeyboardService extends InputMethodService {
 
     /** Original sticker art stays on-device until the user explicitly taps one. */
     private void addStickerPanel(){
+        final int galleryGeneration=viewGeneration;
         LinearLayout header=new LinearLayout(this);
         header.setGravity(Gravity.CENTER_VERTICAL);
         TextView abc=clipboardButton("ABC",15);
@@ -899,11 +932,30 @@ public final class VisionKeyboardService extends InputMethodService {
                 tile.setContentDescription("Send "+StickerCatalog.text(index)+
                     " original sticker image");
                 ImageView artwork=new ImageView(this);
-                artwork.setImageBitmap(StickerCatalog.preview(index,176));
+                artwork.setContentDescription("Loading original S Board sticker preview");
                 artwork.setScaleType(ImageView.ScaleType.FIT_CENTER);
                 artwork.setAdjustViewBounds(false);
                 tile.addView(artwork,new LinearLayout.LayoutParams(-1,
                     cellHeight-dp(18)));
+                // Paint previews off the UI thread. Rapid pack changes invalidate
+                // obsolete jobs so only currently visible artwork is applied.
+                stickerWorker.execute(()->{
+                    if(galleryGeneration!=viewGeneration)return;
+                    try{
+                        Bitmap preview=StickerCatalog.preview(index,176);
+                        suggestionHandler.post(()->{
+                            if(keyboardVisible&&mode==STICKERS&&
+                                galleryGeneration==viewGeneration&&
+                                artwork.getParent()!=null){
+                                artwork.setImageBitmap(preview);
+                                artwork.setContentDescription(
+                                    StickerCatalog.text(index)+" preview");
+                            }
+                        });
+                    }catch(RuntimeException ignored){
+                        // A corrupted preview must not crash the keyboard.
+                    }
+                });
                 TextView caption=new TextView(this);
                 caption.setText(StickerCatalog.text(index));
                 caption.setSingleLine(true);
@@ -1138,8 +1190,32 @@ public final class VisionKeyboardService extends InputMethodService {
             }
             float weight=("⇧".equals(label)||"⌫".equals(label))?1.25f:1f;
             addKey(row,display,output,weight,height,false);
+            if(mode==ABC){
+                SBoardKeyButton key=(SBoardKeyButton)row.getChildAt(row.getChildCount()-1);
+                if(label.length()==1 && label.charAt(0)>='A' && label.charAt(0)<='Z'){
+                    letterKeys.add(key);
+                    letterBases.add(Character.toLowerCase(label.charAt(0)));
+                }else if("⇧".equals(label))shiftKey=key;
+            }
         }
         keysContent.addView(row,new LinearLayout.LayoutParams(-1,height+dp(3)));
+    }
+    /** Update 26 existing buttons instead of allocating/re-measuring ~100 views. */
+    private void refreshLetterCase(){
+        if(mode!=ABC)return;
+        boolean upper=shifted||caps;
+        for(int i=0;i<letterKeys.size();i++){
+            char base=letterBases.get(i);
+            String value=String.valueOf(upper?Character.toUpperCase(base):base);
+            SBoardKeyButton key=letterKeys.get(i);
+            key.setText(value);
+            key.setTag(value);
+            key.setKeyPopup(keyPopups,value);
+        }
+        if(shiftKey!=null){
+            shiftKey.setText(caps?"⇪":"⇧");
+            shiftKey.setContentDescription(caps?"Caps lock on":"Shift");
+        }
     }
     private void selectLanguage(int lang){
         finishRomanWord();
@@ -1575,6 +1651,7 @@ public final class VisionKeyboardService extends InputMethodService {
         // Increase practical tap target without changing rows or key labels.
         lp.setMargins(dp(1.5f),dp(1.0f),dp(1.5f),dp(2.0f));
         row.addView(b,lp);
+        b.setTag(output);
         b.setContentDescription("⌫".equals(output)?"Delete last character":
             ("SPACE".equals(output)?"Spacebar - insert space":
                 ("ENTER".equals(output)?(isSearchEditor()?"Search":"Enter or send"):output)));
@@ -1620,58 +1697,52 @@ public final class VisionKeyboardService extends InputMethodService {
                 }
             });
         }else{
-            // Key commits on ACTION_UP, with optional truly adjustable
-            // long-press alternatives. No per-tap object allocations.
-            b.setOnClickListener(v->{feedback(v);press(output);});
-            final Runnable[] pending={null};
+            // Key commits on ACTION_UP. Reuse a single long-press runnable per
+            // button instead of allocating a new runnable for every keystroke.
+            b.setOnClickListener(v->{feedback(v);press((String)v.getTag());});
             final boolean[] held={false};
+            final boolean[] canceled={false};
             b.setLongClickable(false); // Disable the unrelated OS timeout.
+            final Runnable longPressTask=alternatives==null?null:()->{
+                if(!keyboardVisible||canceled[0]||held[0])return;
+                held[0]=true;
+                b.setPressed(false);
+                if("#LANG".equals(alternatives[0])){
+                    feedback(b);finishRomanWord();
+                    mode=LANGUAGE;rebuild();
+                }else showLongPressChoices(b,alternatives);
+            };
             b.setOnTouchListener((view,event)->{
                 switch(event.getActionMasked()){
                     case MotionEvent.ACTION_DOWN:
-                        held[0]=false;
+                        held[0]=false;canceled[0]=false;
                         view.setPressed(true);
-                        if(alternatives!=null){
-                            Runnable task=()->{
-                                held[0]=true;
-                                view.setPressed(false);
-                                if("#LANG".equals(alternatives[0])){
-                                    feedback(view);finishRomanWord();
-                                    mode=LANGUAGE;rebuild();
-                                }else{
-                                    showLongPressChoices(view,alternatives);
-                                }
-                            };
-                            pending[0]=task;
-                            int ms=longPressMs;
-                            repeatHandler.postDelayed(task,ms);
-                        }
+                        if(longPressTask!=null)
+                            repeatHandler.postDelayed(longPressTask,longPressMs);
                         return true;
                     case MotionEvent.ACTION_MOVE:
                         boolean inBounds=event.getX()>=-dp(10) &&
                             event.getX()<view.getWidth()+dp(10) &&
                             event.getY()>=-dp(10) &&
                             event.getY()<view.getHeight()+dp(10);
-                        view.setPressed(inBounds);
-                        if(!inBounds&&pending[0]!=null){
-                            repeatHandler.removeCallbacks(pending[0]);pending[0]=null;
+                        if(!inBounds){
+                            canceled[0]=true;
+                            if(longPressTask!=null)repeatHandler.removeCallbacks(longPressTask);
                         }
+                        view.setPressed(inBounds&&!canceled[0]&&!held[0]);
                         return true;
                     case MotionEvent.ACTION_UP:
-                        if(pending[0]!=null){
-                            repeatHandler.removeCallbacks(pending[0]);pending[0]=null;
-                        }
+                        if(longPressTask!=null)repeatHandler.removeCallbacks(longPressTask);
                         boolean inside=event.getX()>=-dp(10) &&
                             event.getX()<view.getWidth()+dp(10) &&
                             event.getY()>=-dp(10) &&
                             event.getY()<view.getHeight()+dp(10);
                         view.setPressed(false);
-                        if(inside&&!held[0])view.performClick();
+                        if(inside&&!held[0]&&!canceled[0])view.performClick();
                         return true;
                     case MotionEvent.ACTION_CANCEL:
-                        if(pending[0]!=null){
-                            repeatHandler.removeCallbacks(pending[0]);pending[0]=null;
-                        }
+                        canceled[0]=true;
+                        if(longPressTask!=null)repeatHandler.removeCallbacks(longPressTask);
                         view.setPressed(false);return true;
                     default:return true;
                 }
@@ -1683,9 +1754,8 @@ public final class VisionKeyboardService extends InputMethodService {
         if(mode!=ABC)return null;
         if("123".equals(output))return new String[]{"#LANG"};
         if(output.length()!=1)return null;
-        String letter=output.toLowerCase(java.util.Locale.ROOT);
-        boolean accents=settings().getBoolean("accented_characters",true);
-        if(accents){
+        String letter=output.toLowerCase(Locale.ROOT);
+        if(accentedCharacters){
             switch(letter){
                 case "a":return new String[]{"á","à","â","ä","ã","å","ā"};
                 case "e":return new String[]{"é","è","ê","ë","ē"};
@@ -1696,7 +1766,7 @@ public final class VisionKeyboardService extends InputMethodService {
                 case "c":return new String[]{"ç","ć"};
             }
         }
-        if(settings().getBoolean("long_press_symbols",false)){
+        if(longPressSymbols){
             String[] keys={"q","w","e","r","t","y","u","i","o","p",
                 "s","d","f","g","h","j","k","l","z","x","v","b","m"};
             String[] choices={"1","2","3","4","5","6","7","8","9","0",
@@ -1770,18 +1840,20 @@ public final class VisionKeyboardService extends InputMethodService {
             updateSuggestions();
             return;
         }
-        boolean deleted=false;
-        if(android.os.Build.VERSION.SDK_INT>=24)
-            deleted=conn.deleteSurroundingTextInCodePoints(1,0);
-        if(!deleted){
-            // Some third-party editors reject code-point deletion. Avoid
-            // splitting emoji surrogate pairs in their UTF-16 fallback.
-            CharSequence before=conn.getTextBeforeCursor(2,0);
-            conn.deleteSurroundingText(UnicodeDeletion.backspaceUnits(before),0);
+        // Android's one-code-point deletion splits flags, skin tones and
+        // ZWJ family emoji. Delete the entire visible grapheme instead.
+        CharSequence selected=conn.getSelectedText(0);
+        if(selected!=null&&selected.length()>0){
+            conn.commitText("",1);
+        }else{
+            CharSequence before=conn.getTextBeforeCursor(64,0);
+            if(before!=null&&before.length()>0)
+                conn.deleteSurroundingText(UnicodeDeletion.backspaceUnits(before),0);
         }
         requestSuggestions();
     }
     private void press(String code){
+        if(!"SPACE".equals(code))lastSpaceMs=0L;
         if(voiceDictation!=null&&voiceDictation.isActive())cancelVoiceDictation();
         if(mode==EMOJI_SEARCH){
             if("ABC".equals(code)){emojiSearchText.setLength(0);mode=ABC;rebuild();return;}
@@ -1807,7 +1879,7 @@ public final class VisionKeyboardService extends InputMethodService {
             if(now-lastShift<350){caps=!caps;shifted=caps;}
             else if(caps){caps=false;shifted=false;}
             else shifted=!shifted;
-            lastShift=now;rebuild();return;
+            lastShift=now;refreshLetterCase();return;
         }
         if(code.equals("LANG_TOGGLE")){
             selectLanguage(selectedLanguage==IndicLanguages.HINDI?
@@ -1841,7 +1913,33 @@ public final class VisionKeyboardService extends InputMethodService {
             conn.sendKeyEvent(new KeyEvent(KeyEvent.ACTION_DOWN,key));
             conn.sendKeyEvent(new KeyEvent(KeyEvent.ACTION_UP,key));return;
         }
-        if(code.equals("SPACE")){finishRomanWord();conn.commitText(" ",1);requestSuggestions();return;}
+        if(code.equals("SPACE")){
+            finishRomanWord();
+            long now=SystemClock.uptimeMillis();
+            EditorInfo info=getCurrentInputEditorInfo();
+            int cls=info==null?0:info.inputType&InputType.TYPE_MASK_CLASS;
+            int variation=info==null?0:info.inputType&InputType.TYPE_MASK_VARIATION;
+            boolean ordinaryText=cls==InputType.TYPE_CLASS_TEXT &&
+                (variation==InputType.TYPE_TEXT_VARIATION_NORMAL ||
+                 variation==InputType.TYPE_TEXT_VARIATION_SHORT_MESSAGE ||
+                 variation==InputType.TYPE_TEXT_VARIATION_LONG_MESSAGE);
+            if(doubleSpacePeriod&&!sensitiveField&&ordinaryText&&
+               now-lastSpaceMs<480L){
+                CharSequence before=conn.getTextBeforeCursor(2,0);
+                int n=before==null?0:before.length();
+                if(n==2 && before.charAt(1)==' ' &&
+                    Character.isLetterOrDigit(before.charAt(0))){
+                    conn.beginBatchEdit();
+                    try{
+                        conn.deleteSurroundingText(1,0);
+                        conn.commitText(". ",1);
+                    }finally{conn.endBatchEdit();}
+                    lastSpaceMs=0L;requestSuggestions();return;
+                }
+            }
+            conn.commitText(" ",1);
+            lastSpaceMs=now;requestSuggestions();return;
+        }
         if(code.equals("ENTER")){
             finishRomanWord();
             EditorInfo info=getCurrentInputEditorInfo();
@@ -1870,7 +1968,7 @@ public final class VisionKeyboardService extends InputMethodService {
         }
         requestSuggestions();
         if(mode==ABC && shifted && !caps && code.length()==1 && Character.isLetter(code.charAt(0))){
-            shifted=false;rebuild();
+            shifted=false;refreshLetterCase();
         }
     }
 }
