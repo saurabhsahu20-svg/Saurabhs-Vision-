@@ -3,6 +3,12 @@ package com.saurabhsvision.sbrowser;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.app.DownloadManager;
+import android.content.ClipData;
+import android.content.ClipboardManager;
+import android.print.PrintAttributes;
+import android.print.PrintDocumentAdapter;
+import android.print.PrintManager;
+import android.widget.SeekBar;
 import android.content.Context;
 import android.content.Intent;
 import android.graphics.Color;
@@ -98,6 +104,7 @@ public final class MainActivity extends Activity {
     private TextView[] navigationIcons,navigationLabels;
     private int selectedNavigation=2;
     private ValueCallback<Uri[]> fileCallback;
+    private static final int MIN_TEXT_ZOOM=80, MAX_TEXT_ZOOM=200;
     private View fullScreenVideo;
     private WebChromeClient.CustomViewCallback videoCallback;
 
@@ -933,7 +940,11 @@ public final class MainActivity extends Activity {
             homeFeature("📱","Vision App 140",0xfff6f2ff,0xffded0ff,0xffc6afff,
                 this::openInstalledVisionModelPapers),
             homeFeature("📥","Offline 140 PDFs",0xfffffbef,0xffffe4ab,0xffffcc7f,
-                this::openNativeModelPapers)
+                this::openNativeModelPapers),
+            homeFeature("🔠","Text Size A±",0xffeffbff,0xffd2f0ff,0xff9cccee,
+                this::showTextSize),
+            homeFeature("↶","Closed Tabs",0xfff6f2ff,0xffe7d7ff,0xffc7aaf5,
+                this::showRecentlyClosed)
         };
         for(int i=0;i<cards.length;i++){
             LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(dp(106),dp(104));
@@ -1101,6 +1112,7 @@ public final class MainActivity extends Activity {
         WebSettings settings=web.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
+        settings.setTextZoom(readingTextZoom());
         settings.setCacheMode(WebSettings.LOAD_DEFAULT);
         settings.setAllowFileAccess(false);
         settings.setAllowContentAccess(false);
@@ -1267,6 +1279,9 @@ public final class MainActivity extends Activity {
         int index=tabs.indexOf(tab);
         if(index<0)return;
         boolean current=!home&&index==selected;
+        // Save a closed web tab for one-tap recovery, not empty/new-tab pages.
+        String closedUrl=tab.web.getUrl();
+        if(closedUrl!=null)store.rememberClosedTab(closedUrl);
         tabs.remove(index);
         if(tab.web.getParent() instanceof ViewGroup)
             ((ViewGroup)tab.web.getParent()).removeView(tab.web);
@@ -1296,10 +1311,53 @@ public final class MainActivity extends Activity {
     }
     private void showList(String title,List<BrowserStore.Site> items){
         if(items.isEmpty()){toast("Nothing saved yet");return;}
-        String[] options=new String[items.size()];
-        for(int i=0;i<items.size();i++)options[i]=items.get(i).title;
-        new AlertDialog.Builder(this).setTitle(title).setItems(options,
-            (d,i)->openAddress(items.get(i).url)).setNegativeButton("Close",null).show();
+        // Search locally. None of these queries are sent to a search provider.
+        LinearLayout holder=column();
+        holder.setPadding(dp(12),dp(6),dp(12),dp(8));
+        EditText search=new EditText(this);
+        search.setHint("Search saved pages by title or website");
+        search.setSingleLine(true);
+        search.setTextColor(WHITE);search.setHintTextColor(MUTED);
+        holder.addView(search,new LinearLayout.LayoutParams(-1,dp(52)));
+        ScrollView scroll=new ScrollView(this);
+        LinearLayout results=column();
+        scroll.addView(results);
+        holder.addView(scroll,new LinearLayout.LayoutParams(-1,dp(340)));
+        AlertDialog dialog=new AlertDialog.Builder(this)
+            .setTitle(title+"  •  "+items.size())
+            .setView(holder).setNegativeButton("Close",null).create();
+        Runnable render=()->{
+            results.removeAllViews();
+            String query=search.getText().toString().trim().toLowerCase(Locale.ROOT);
+            int found=0,shown=0;
+            for(BrowserStore.Site item:items){
+                String name=item.title==null?item.url:item.title;
+                if(!query.isEmpty()&&!name.toLowerCase(Locale.ROOT).contains(query)
+                    &&!item.url.toLowerCase(Locale.ROOT).contains(query))continue;
+                found++;
+                if(shown>=60)continue;
+                shown++;
+                String nameShort=name.length()>75?name.substring(0,72)+"…":name;
+                TextView entry=pill(nameShort+"\n"+item.url,()->{
+                    dialog.dismiss();openAddress(item.url);
+                });
+                entry.setTextSize(13);entry.setGravity(Gravity.CENTER_VERTICAL);
+                entry.setMaxLines(3);
+                entry.setContentDescription("Open "+name);
+                add(results,entry,5);
+            }
+            if(found==0)add(results,text("No matching saved pages.",14,MUTED,false),8);
+            else if(found>shown)
+                add(results,text("Showing first "+shown+" of "+found+" matches. Refine search.",12,MUTED,false),9);
+        };
+        search.addTextChangedListener(new TextWatcher(){
+            @Override public void beforeTextChanged(CharSequence s,int st,int count,int after){}
+            @Override public void onTextChanged(CharSequence s,int st,int before,int count){
+                render.run();
+            }
+            @Override public void afterTextChanged(Editable e){}
+        });
+        render.run();dialog.show();
     }
     // Student map downloads: official PDF sources, using the existing DownloadManager.
     // The rest of Grifly, including all study and browsing features, is unchanged.
@@ -1376,6 +1434,105 @@ public final class MainActivity extends Activity {
         Intent intent=new Intent(this,DailyAssemblyActivity.class);
         intent.putExtra("open_scene",section);
         startActivity(intent);
+    }
+    private int readingTextZoom(){
+        int value=getSharedPreferences("grifly_reading_settings",MODE_PRIVATE)
+            .getInt("text_zoom",100);
+        return Math.max(MIN_TEXT_ZOOM,Math.min(MAX_TEXT_ZOOM,value));
+    }
+    private void applyTextZoom(int value){
+        int zoom=Math.max(MIN_TEXT_ZOOM,Math.min(MAX_TEXT_ZOOM,value));
+        getSharedPreferences("grifly_reading_settings",MODE_PRIVATE)
+            .edit().putInt("text_zoom",zoom).apply();
+        for(Tab tab:tabs){
+            try{tab.web.getSettings().setTextZoom(zoom);}
+            catch(Exception ignored){}
+        }
+    }
+    private void showTextSize(){
+        LinearLayout box=column();box.setPadding(dp(18),dp(10),dp(18),dp(12));
+        TextView currentSize=text("",19,WHITE,true);
+        currentSize.setGravity(Gravity.CENTER);
+        box.addView(currentSize);
+        TextView info=text("Changes website text size for current and future tabs. Some websites control their own sizing.",13,MUTED,false);
+        add(box,info,10);
+        SeekBar level=new SeekBar(this);
+        level.setMax((MAX_TEXT_ZOOM-MIN_TEXT_ZOOM)/10);
+        level.setProgress((readingTextZoom()-MIN_TEXT_ZOOM)/10);
+        level.setProgressTintList(android.content.res.ColorStateList.valueOf(CYAN));
+        box.addView(level,new LinearLayout.LayoutParams(-1,dp(50)));
+        currentSize.setText("Website text: "+readingTextZoom()+"%");
+        level.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener(){
+            @Override public void onProgressChanged(SeekBar s,int p,boolean user){
+                if(!user)return;
+                int zoom=MIN_TEXT_ZOOM+p*10;
+                applyTextZoom(zoom);
+                currentSize.setText("Website text: "+zoom+"%");
+            }
+            @Override public void onStartTrackingTouch(SeekBar s){}
+            @Override public void onStopTrackingTouch(SeekBar s){}
+        });
+        new AlertDialog.Builder(this).setTitle("🔠 Reading accessibility • A±")
+            .setView(box)
+            .setNeutralButton("Reset 100%",(d,w)->applyTextZoom(100))
+            .setPositiveButton("Done",null).show();
+    }
+    private void showRecentlyClosed(){
+        List<String> recent=store.recentlyClosed();
+        if(recent.isEmpty()){toast("No recently closed webpages");return;}
+        String[] options=new String[recent.size()];
+        for(int i=0;i<recent.size();i++){
+            Uri u=Uri.parse(recent.get(i));
+            String host=u.getHost();
+            options[i]=(host==null?"Webpage":host)+"\n"+recent.get(i);
+        }
+        new AlertDialog.Builder(this).setTitle("↶ Reopen recently closed tab")
+            .setItems(options,(d,which)->reopenClosedUrl(recent.get(which)))
+            .setNegativeButton("Close",null).show();
+    }
+    private void reopenClosedUrl(String url){
+        if(url==null||(!url.startsWith("https://")&&!url.startsWith("http://")))return;
+        if(focusBlocked(Uri.parse(url))){
+            toast("Study Focus blocks this site. Turn it off before reopening.");return;
+        }
+        if(tabs.size()>=MAX_TABS){toast("Close a tab first (maximum 8).");return;}
+        Tab tab=createTab();
+        if(tab==null)return;
+        store.forgetClosedTab(url);
+        attachCurrent();
+        tab.web.loadUrl(url);
+    }
+    private void printCurrentPage(){
+        Tab tab=current();
+        if(home||tab==null||tab.web.getUrl()==null||
+           !tab.web.getUrl().startsWith("http")){
+            toast("Open a webpage to print or save as PDF.");return;
+        }
+        try{
+            PrintManager printer=(PrintManager)getSystemService(Context.PRINT_SERVICE);
+            if(printer==null){toast("Android printing is unavailable");return;}
+            PrintDocumentAdapter document=tab.web.createPrintDocumentAdapter("Grifly_webpage");
+            PrintAttributes attributes=new PrintAttributes.Builder()
+                .setMediaSize(PrintAttributes.MediaSize.ISO_A4)
+                .build();
+            printer.print("Grifly webpage",document,attributes);
+        }catch(Exception e){toast("Print / Save as PDF is unavailable for this page");}
+    }
+    private void copyCurrentLink(){
+        Tab tab=current();
+        if(home||tab==null||tab.web.getUrl()==null||
+           !tab.web.getUrl().startsWith("http")){
+            toast("Open a webpage first");return;
+        }
+        ClipboardManager clipboard=(ClipboardManager)getSystemService(Context.CLIPBOARD_SERVICE);
+        if(clipboard==null){toast("Clipboard unavailable");return;}
+        clipboard.setPrimaryClip(ClipData.newPlainText("Grifly page link",tab.web.getUrl()));
+        toast("Page link copied");
+    }
+    private void reloadCurrentPage(){
+        Tab tab=current();
+        if(home||tab==null){toast("Open a webpage first");return;}
+        tab.web.reload();
     }
     private void showBookmarks(){showList("Bookmarks",store.list("bookmarks"));}
     private void showHistory(){showList("Browsing history",store.list("history"));}
@@ -1537,9 +1694,10 @@ public final class MainActivity extends Activity {
     }
     private void clearData(){
         new AlertDialog.Builder(this).setTitle("Clear browsing data?")
-            .setMessage("This removes local history, website cookies and stored site data. Saved bookmarks and dictionary remain.")
+            .setMessage("This removes local history, recently closed tabs, website cookies and stored site data. Saved bookmarks and dictionary remain.")
             .setNegativeButton("Cancel",null).setPositiveButton("Clear",(d,w)->{
                 store.clearHistory();
+                store.clearRecentlyClosed();
                 CookieManager.getInstance().removeAllCookies(null);
                 CookieManager.getInstance().flush();
                 WebStorage.getInstance().deleteAllData();
@@ -1559,7 +1717,10 @@ public final class MainActivity extends Activity {
             "⊘  Clear browsing data","ⓘ  About Grifly",
             "⚑  CG Jobs, Railway & Exams","▤  Latest CG City News",
             "→  Forward page","✦  Daily Assembly & Fun",
-            "↻  Check for Grifly updates","☑  Automatic update notices ON/OFF"};
+            "↻  Check for Grifly updates","☑  Automatic update notices ON/OFF",
+            "🔠  Reading text size A±","🖨  Print page / Save as PDF",
+            "↶  Reopen closed tabs","⧉  Copy current page link",
+            "⟳  Refresh current page"};
         new AlertDialog.Builder(this).setTitle("Grifly tools").setItems(choices,(d,i)->{
             Tab tab=current();
             switch(i){
@@ -1606,6 +1767,11 @@ public final class MainActivity extends Activity {
                 case 17:showDailyAssembly();break;
                 case 18:checkGriflyUpdates(true);break;
                 case 19:toggleAutoUpdates();break;
+                case 20:showTextSize();break;
+                case 21:printCurrentPage();break;
+                case 22:showRecentlyClosed();break;
+                case 23:copyCurrentLink();break;
+                case 24:reloadCurrentPage();break;
             }
         }).show();
     }
