@@ -2,6 +2,12 @@
   <img src="assets/saurabhs-vision-banner.svg" width="100%" alt="SAURABH'S VISION — Android Apps and Creative Technology">
 </p>
 
+# Saurabh Sahu — Saurabh's Vision | GitHub Android App Projects
+
+**Official GitHub profile:** [Saurabh Sahu (@saurabhsahu20-svg)](https://github.com/saurabhsahu20-svg)
+
+Saurabh's Vision is a collection of Android app and learning projects by Saurabh Sahu, including [S Caller Premium](https://github.com/saurabhsahu20-svg/s-caller-2.0), [MsgU messaging](https://github.com/saurabhsahu20-svg/msgu-), [Grifly browser](https://github.com/saurabhsahu20-svg/permium-s-grifly-), and sticker apps. Explore the public repositories on [Saurabh Sahu's GitHub account](https://github.com/saurabhsahu20-svg).
+
 <div align="center">
 
 ### Thoughtful Android apps. Clean experiences.
