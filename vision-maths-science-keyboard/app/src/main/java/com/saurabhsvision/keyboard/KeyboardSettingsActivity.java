@@ -64,6 +64,8 @@ public final class KeyboardSettingsActivity extends Activity {
             "key_popups",true);
         toggle("Large key text","Make letters on keycaps easier to read",
             "large_key_text",false);
+        toggle("Double-space full stop","Quickly tap Space twice after a word for a full stop",
+            "double_space_period",true);
         seek("Long-press duration","Choose between 250 and 700 milliseconds",
             "long_press_duration",450,250,700);
         section("🎵  Sound & vibration");
