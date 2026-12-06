@@ -7,6 +7,10 @@ on:
       - 'vision-maths-science-keyboard/**'
       - '.github/workflows/build-vision-maths-science-keyboard.yml'
   workflow_dispatch:
+  pull_request:
+    paths:
+      - 'vision-maths-science-keyboard/**'
+      - '.github/workflows/build-vision-maths-science-keyboard.yml'
 
 permissions:
   contents: write
@@ -46,6 +50,24 @@ jobs:
         shell: bash
         run: |
           "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --install "platforms;android-35" "build-tools;35.0.0"
+
+      - name: Upload minimal Android SDK build tools for offline verification
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p sboard-build-sdk/platforms/android-35
+          mkdir -p sboard-build-sdk/build-tools/35.0.0
+          cp "$ANDROID_HOME/platforms/android-35/android.jar" sboard-build-sdk/platforms/android-35/
+          for bin in aapt2 zipalign d8; do
+            cp "$ANDROID_HOME/build-tools/35.0.0/$bin" sboard-build-sdk/build-tools/35.0.0/
+          done
+          cp -R "$ANDROID_HOME/build-tools/35.0.0/lib" sboard-build-sdk/build-tools/35.0.0/
+      - name: Archive minimal Android SDK for S Board packaging
+        uses: actions/upload-artifact@v4
+        with:
+          name: SBoard_AndroidSDK_Offline_Toolchain
+          path: sboard-build-sdk/
+          retention-days: 2
 
       - name: Check working IME, four modes and privacy declarations
         shell: bash
@@ -144,7 +166,7 @@ jobs:
           assert 'if(expectedVoiceSession!=voiceSessionToken)return;' in ime
           assert 'voiceSessionToken++' in ime
           assert 'else addVoiceOnlyRow();' in ime
-          assert 'deleteSurroundingTextInCodePoints(1,0)' in ime and 'if(!deleted)' in ime
+          assert 'conn.getSelectedText(0)' in ime and 'UnicodeDeletion.backspaceUnits(before)' in ime
           assert 'if(!active||recognizer==null)return;' in voice
           assert 'handler.postDelayed(timeout,12000L)' in voice
           assert 'if(voiceDictation!=null&&voiceDictation.isActive())cancelVoiceDictation();' in ime
@@ -258,7 +280,7 @@ jobs:
           assert 'getInt(KEY_THEME,4)' in ime
           assert 'suggestionHandler.postDelayed(suggestionRefresh,16L)' in ime
           assert 'b.setStateListAnimator(null)' in ime
-          assert 'if(inside&&!held[0])view.performClick();' in ime
+          assert 'if(inside&&!held[0]&&!canceled[0])view.performClick();' in ime
           assert 'private int backspaceGeneration=0;' in ime
           assert 'if(generation!=backspaceGeneration||!keyboardVisible)return;' in ime
           assert 'backspaceInside[0]=false;stopRepeat();' in ime
@@ -298,7 +320,12 @@ jobs:
           import hashlib
           logo_digest=hashlib.sha256((root/'res/drawable-nodpi/s_board_logo.webp').read_bytes()).hexdigest()
           assert logo_digest=='f7196693962b5f3e509b271f5451988ec0ebaf1f0d95b7e11cec62bce2a7fc9a', 'Wrong (old) S Board icon'
-          assert 'versionCode 33' in Path('vision-maths-science-keyboard/app/build.gradle').read_text()
+          assert 'versionCode 34' in Path('vision-maths-science-keyboard/app/build.gradle').read_text()
+          assert 'private void refreshLetterCase()' in ime
+          assert 'stickerWorker.execute(' in ime
+          assert 'double_space_period' in ime and 'double_space_period' in settingsui
+          assert 'repeatHandler.removeCallbacksAndMessages(null)' in ime
+          assert 'getSelectedText(0)' in ime
           assert (root/'java/com/saurabhsvision/keyboard/SBoardKeyButton.java').is_file()
           assert 'Toggle Smart Suggestions' in activity
           assert 'setMeasuredDimension(width,Math.min(cap' in panel
@@ -453,7 +480,7 @@ jobs:
           "$ANDROID_HOME/build-tools/35.0.0/aapt" dump badging "$apk" | grep "package: name='com.saurabhsvision.keyboard'"
           "$ANDROID_HOME/build-tools/35.0.0/aapt" dump xmltree "$apk" AndroidManifest.xml | grep -q 'android.view.InputMethod'
           mkdir -p keyboard-deliverables
-          cp "$apk" keyboard-deliverables/S_Board_v1.9.23_VISIBLE_STICKERS.apk
+          cp "$apk" keyboard-deliverables/S_Board_v2.0.0_ULTRA_FAST.apk
           # Private Stable signing uses the production variant. Never ship
           # debug-only exported activity aliases in the Stable APK.
           production="vision-maths-science-keyboard/app/build/outputs/apk/release/app-release-unsigned.apk"
@@ -476,24 +503,25 @@ jobs:
       - name: Upload downloadable APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: S_Board_v1_9_23_VISIBLE_STICKERS_APK
+          name: S_Board_v2_0_0_ULTRA_FAST_APK
           path: keyboard-deliverables/*
           retention-days: 90
 
       - name: Publish direct-download GitHub test Release
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
-          tag="s-board-v1.9.23-visible-stickers"
-          file="keyboard-deliverables/S_Board_v1.9.23_VISIBLE_STICKERS.apk"
+          tag="s-board-v2.0.0-ultrafast"
+          file="keyboard-deliverables/S_Board_v2.0.0_ULTRA_FAST.apk"
           if gh release view "$tag" >/dev/null 2>&1; then
             gh release upload "$tag" "$file" keyboard-deliverables/SHA256SUMS.txt --clobber
           else
             gh release create "$tag" "$file" keyboard-deliverables/SHA256SUMS.txt \
-              --title "S Board v1.9.23 • Stickers Visible and Shareable" \
-              --notes "Fixes a real usability bug in the 1.9.22 sticker update: the 126 included PNG images were only reachable through the hidden horizontally scrolling advanced toolbar. There is now a visible one-tap 🧩 shortcut next to main word suggestions, in the voice-only row, and on the Emoji page. The S Board Settings screen has a prominent OPEN STICKER GALLERY button. The new gallery visibly previews all 126 original stickers in 15 categories including Love, Morning, Laugh, Sadness, Sleep and Other, with Android image/png sharing from each card via the native Share menu. All 54 existing original sticker IDs, 72 newly added original Moodlings, the rainbow S icon, keyboard layout, themes, ABC/123, voice typing, emoji, clipboard and privacy settings remain unchanged. Tests include actual Android UI visibility and PNG provider checks. The GitHub APK is debug-signed; a separately Stable-signed APK is needed for existing Stable installations." \
+              --title "S Board v2.0.0 • Ultra-Fast Keyboard + Unicode Backspace" \
+              --notes "Upgraded S Board Android IME: Shift and Caps change labels without rebuilding the keyboard view hierarchy, sticker previews render on a background worker, canceled touches cannot accidentally type, and Backspace handles Unicode emoji/Indic grapheme clusters and selected text. New optional double-Space period shortcut. Existing 51 themes, 126 original stickers, English/Hindi/Hinglish, 24-language choices, voice typing, maths/science, clipboard privacy and alphabet/symbol modes are preserved. CI tests native code and an Android 15 emulator; test on your phone before broad release. APK uses a fresh debug signing key unless the original certificate is supplied; in-place updates require matching signing certificate." \
               --latest=false
           fi
 
@@ -519,7 +547,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: S_Board_1_9_23_Android_Visible_Stickers_Audit
+          name: S_Board_2_0_0_Android_Keyboard_Audit
           path: |
             /tmp/sboard-portrait.png
             /tmp/sboard-landscape.png
