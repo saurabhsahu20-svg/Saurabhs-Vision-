@@ -1,14 +1,70 @@
 {
   "feeds": {
     "breaking_cg_en": {
-      "fetched_ms": 1797812849742,
+      "fetched_ms": 1797850015729,
       "stories": [
+        {
+          "published_ms": 1797846917000,
+          "publisher": "The Hindu",
+          "publisher_url": "https://www.thehindu.com",
+          "title": "Opposition MPs protest at Makar Dwar on Parliament premises over Chhattisgarh tribal agitation - The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWjA2MTZaanVDXzNjTUVMZ050ZlhrTzQwX3BsQmx2WnJyTFV4LWdPVi1qN1B5Y2lrTnF0ZXV1U3J1UXE4NnJjMDRSd3UwSW9mT2JyY2FHQmZ1SmRIS19KejFFZlREOFNYbWRfc21zcVRsWnVmLXcxeGl2MDAwZ2JtbkFvQTg2dW5ScmZZMjdKd29hUkpmZENmR3BTODJsZEM5VDlfWnRPS2s1aUFFY3dFdzhFU2FFVmFnVWNmMTZuYXJIT3BtYTdZRHhJSzlFWndnYVhrVTJPY0pxTHZQc3Y4NEg3Y1BvaVoz?oc=5"
+        },
+        {
+          "published_ms": 1797846669000,
+          "publisher": "ETV Bharat",
+          "publisher_url": "https://www.etvbharat.com",
+          "title": "Protest A Democratic Right, But Assembly Vandalism Unacceptable: Chhattisgarh CM - ETV Bharat",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOUVKRS12VVFFMXVWQ001WXdzNURXTjY5ZGNpbXlmNlViMXBmbERfNDdfV3Z0ZzNwS3h0emVoaGFZS1ZCVzZKZzl1UENEMUJHczJ5ZEdud1JFdXc2YWdyVkY3M2N4RC1XekItMzNoeFlNa1ZaQnYtVmRlWXFZckdMeGoxeFY2UGdjX08xb2tscTVfQ2gyZUFiSkR4UzhlMVFxUW1qY0YyX0syOEhYMTM3NVZOVFNzeDRrTWplM0NWc2h4eW9zb2dFLXRuVDNYZG13TXhR0gHYAUFVX3lxTE1lQnhQZ2pLT1RzN0tSWFgtZmMwdWdyMnpkOWFEcDN2angyanFCYWhHWjlKOTFGa0lzSGxjUEhrOVVnUlhDSi1VQnMzQ0JUY1BwclBKR1hhRkNzSVpNYmJuekpPWXRxc05qdlF2cl80U1oxZk9oYVFxS0lVYW1ZZ1VDYTVkOVVnbVdGMkRuV3pNMWRnd3U1M1ZvcU9wQ3d6UE9kZ2QzcGMzbUQybHZVajZsN0dyczJCQklRbmhUU2w0UEowQlNicDRPbkREajFwZ2ppT3djLWhHbA?oc=5"
+        },
+        {
+          "published_ms": 1797846064000,
+          "publisher": "The Times of India",
+          "publisher_url": "https://timesofindia.indiatimes.com",
+          "title": "‘Useless People’: Rijiju Targets Congress Over Chhattisgarh Tribal Protests Amid Lok Sabha Ruckus - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWDdRcFY1eWhtYU5LYWxTem1zWmdjcDRFQThmLUhQZVZJaThaajNCNHFOdzZsS3dGUEpNNmZNX1R2Sm1aczBBRFFhOE04Rkg4b1JzWHk2SGFoUjFpTkNjUldIZTc5NE5URnNxV2tpSjJTOUQwWkFOT2RRR1Z4eHBLOEJDNU1zMGdXMkNZNTNaRFdPRGx5S1M2YzlwVERBNVktakhMZ1RYRlJDWlRONC13bDRJTHJWWUpXLWlxRTQzeUc5UEtXd1htVFJjNFEwaDVjOUY1dHpjVFhyZi02NHA5QWcwQUdla1RWREYyM0tKbU5xSFNQNkdvMmxR0gH_AUFVX3lxTE1NNGlMSlQzWWp2V0tUZzg1dWV5Z0xhRzVSZUhxel9WYkgwVjNOU3pQbzJHSGVyLUVUcFVCQ1I3VTJfTkJ4WkROUWV0UDJMdnoyODdHSm12V3VwcThtbkpEdWRvaW15d1Y2elYxMlU2Y2dxWElITWJGZUxFMGMwcnpJejBGdVVwM0dyaVJheDIzcGQtWUFjQ2ZwRFktUlNKSlBFNHowYlVfR1d5MG5GOHNaS3VidG5PbGtCQm5UR21QdmdfdU1VOGhra2gya0FEbUVWTGFKVkhzd2Y3VTRaTGNkWnlPY09kRGlPS1pnTC05SVJHdUNPT3dIQVFESGExZw?oc=5"
+        },
+        {
+          "published_ms": 1797837120000,
+          "publisher": "The Times of India",
+          "publisher_url": "https://timesofindia.indiatimes.com",
+          "title": "'Enemies of tribals': Rijiju hits out at Congress over Chhattisgarh issue amid Lok Sabha ruckus - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVnJuSG4tRlEyQjBvX1lPcFhVbGduM2FGbHcwOHFqN3U5WmhTSWk0ck51TU01WlRDcE40T3d5UzJIS1RiR2JiR2lJcmg5UnFkbUZzQ2JnRThMcldUYWhWckxRR2FGcDhXampzeE9BdllmR2gxeFFhbEFsVVhhSVI3dUJBN0JrOF9LTWN0UVgyUzY0VTZSUjM1Y2xKQ185aXF5anhsMmN5TnJqeXRmNzVhS0pwc2QwRkJhblB6VHVPbXRxaWlxd3VDcl9BMXFrdF9rSWNTUlhxSXZNQkstbFdhUWt3Z29abnAyZHVDTE0yVkc1d9IB9wFBVV95cUxPTXhveUlpWl9lUTZLUHBwcFFmQ1ZITmJkbWxiczlTbkZ6S0hDdEVSd015STRXUTc4U2VUdldMelVFQ3J3Ri1RSVdMdGFSZkgxTFVrNkhtQy1EQTlfa1o5dE1KelpCQWRMUVNxelgtTWZXd0poTUpJeC1UM0FDeGxweERLYV9WVDkyWklyZmRSbUZ5ZndEX0tQZDQ4OENWVnhqb0hBOXQ4VUhnejkwU19pN1ZLMVpxbk9XN3BIb3hsNGJ6RE4xbTlZVTNMNWVmb0VKbzgwazZBcVFSd1JGTzdrVGZ6SFgxX3VmbXZlYWpRMzlnWkpEVEw0?oc=5"
+        },
+        {
+          "published_ms": 1797836404000,
+          "publisher": "The Hindu",
+          "publisher_url": "https://www.thehindu.com",
+          "title": "Protest a democratic right, but Assembly vandalism unacceptable: Chhattisgarh CM Sai - The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVEtuaF95dTk4VEN0QW5IdWd5dU1Pc1RBSXYwd0J2ajkyajZhWFdTamdKZHZpaDAxZkloUXdlZ1Y0RU5zenFxWGIxamw5ekdtdmtSSW5VdjRYSVVXVHExbFBZLWNyZm1Kck1GMl9MTm9qREt1ME43MmtDYURhcGcyYkJ1bnV3MHRlZjVNa3dBaGhLT1k1bTV5Z1BiclJESEVYX0dwaGczc2w4S2EtMWRWMlNyZTZpeGJlXzNEcmZtSmloaWxJRXZzamNLa24wRHVXenVXNGxYd0VqaWlNQ0UzNFlHWUhkMHR4aXfSAfABQVVfeXFMUFFhM2NDckMyN3FLd1BDckRfVUk0dWhBT25lV0NJWnJITVhLNkZaNGVVYm1tYmlaSFgzNlNiTFpnaXFCMEVZMU1UY2c5Yk8tWlkyd21QTkdDN2pyOXQ5aHNTRG91dktlcGJCLXpWY3NrTTNKU1pQYjEwUTl5dEs5aU9MTXZoaDlScjR3SmtmUmFhYkdXdHQ0MHRFSGpNN184M1NkN1JpZGlRd2xBa09sOF9vcV9xc0VkT1FyLXdJeFlwend0bnlsV1ZjaFFleks4MVVLMWRka3BaNUlkbHJaQU1IZWNZSm80NzVCcnpoSHpr?oc=5"
+        },
+        {
+          "published_ms": 1797834028000,
+          "publisher": "ET Government",
+          "publisher_url": "https://government.economictimes.indiatimes.com",
+          "title": "Protest a democratic right, but Assembly vandalism unacceptable: Chhattisgarh CM Sai - ET Government",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaGNYOFdtOEVfVVNtdGpLYlp2Q0JFdmxxMkNDQjhMMU9lR3FIQ2plRWt3dHlEcU1oR0xDQjVFb2E3aW5MNzcxTWlXdEtYaG5VVGtoSWZQaGNwTVhmMTdDLXpFNHBvUmgxX0VrSGM5NzM0V292M2xlaTAtQUQzNExsSmMtSldyR1FYdi1BTUZXbVl3eGd1OG5yUEs3dWNtWjktRUdtX3VlREpRbzVWUnhfV2VRRThVWXRZN3JCSFJiMkJSTVpNdWFaWTRhMmotQ1JVdl9saDA3b1RDc215TjFRY3otaXdhZW1OQzNFYzhRQUhWUdIB8gFBVV95cUxOaGNYOFdtOEVfVVNtdGpLYlp2Q0JFdmxxMkNDQjhMMU9lR3FIQ2plRWt3dHlEcU1oR0xDQjVFb2E3aW5MNzcxTWlXdEtYaG5VVGtoSWZQaGNwTVhmMTdDLXpFNHBvUmgxX0VrSGM5NzM0V292M2xlaTAtQUQzNExsSmMtSldyR1FYdi1BTUZXbVl3eGd1OG5yUEs3dWNtWjktRUdtX3VlREpRbzVWUnhfV2VRRThVWXRZN3JCSFJiMkJSTVpNdWFaWTRhMmotQ1JVdl9saDA3b1RDc215TjFRY3otaXdhZW1OQzNFYzhRQUhWUQ?oc=5"
+        },
+        {
+          "published_ms": 1797814038000,
+          "publisher": "The Indian Express",
+          "publisher_url": "https://indianexpress.com",
+          "title": "Why Chhattisgarh’s tribals stormed the Assembly: The 15 demands behind the protest - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd1gyLUg5Nnk0NWQwZTk5SnFUd2ZWdDVFVVYybHdLZmthdHFoNUl4UDR2YmIxYk1IdnJDSDBtOEZtNWJHbUhjcFN1a3RiQ0pwTktka2FSM3Rkb1pYSC0yNGVsaHh3bmdiQjlVQUJIQW5iaE5DYlNYdTdrRHBDR21ZYWk3a1hEdTI4bmRzeHRqX05aMGExLW1XYnkzcXpuOWc2dENoUlFZNElrNkx6TUZ4U0ZGVmo3X3psa1JrTUNHTdIBxgFBVV95cUxPS2p2RlFtbnZUcWZ6VGpPT3VOMURTMThBSVNtSzBMSktiZm1EbWFKdnFVVTFWaDR2SzBheGRSQlNQbFVsRUNsbGY3Wmpuc2FDMGtJM2VTS0txU0E5aFBTbHZ1SUVkSS1nU2RxTDBjLVk2UHNLYk8xamJERXRrV3UyR0YzWDJxM3BKdkpUV3MzZU9sRkJ0WXozTDZXTWdVdnowWnFwMUQyTl92SDdpZnc4dmJ4U3lHSDFkM0hsSXZvYWY5VzZ1eFE?oc=5"
+        },
         {
           "published_ms": 1797811560000,
           "publisher": "The Times of India",
           "publisher_url": "https://timesofindia.indiatimes.com",
           "title": "Mahanadi dispute: Tribunal gives Odisha, Chhattisgarh last chance, warns of daily hearings - The Times of India",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNSmVNb3JxZGpsMW9pOUszRlQ3Q1I2U1JaTmtYMkVoRHNicTF6c09EdzJ5eWVZUDlCR0FaQ0lGUzkwVjB2dmtWc0gtOU5ROUFiaUFPTWVoRi0zME9NdFEyeUlEdVRISGJyWkF3TE13dVJCcXVrVDltamNLdXZqQm9uVjBWT2dCN3RJMXNWYzhvRnRBZS1zMENhQ3lRRlkxRkxzQzNrUFRJam5LM2FfMktPMFh5S3BEdU56TDJGdG8wV1NfWFpJcEM2X3lDTk9uSllnY2ptQ3NiMnRrazF1a1lOZVlKLVdJWlVsWEhVWDVvOUctSEtLcEVNUVJR0gH_AUFVX3lxTE1NQUVqdU1Kb3VvUVBCR281eWpZMy01Ui02Rm5UUFdoeVppbXhXYWRSemF2QTRfaWtBbEVwS09NMnU3aEd3bUlUeXZfM0owX21rdkNVMUkxZ3FZU3RkcnBRX1lKSkZYaVRDR0RZSllJampYMW5QTXN3UG5SNll5ZGI2dWxYamNqS2R2ZVk0ckU4NkRTTnhlSUVPUEJTMEJjcGg2cUNlSUxTRmtfZmx1UmYxYTNaNGtEaHVIVU16WE15b1ZfWVZMc1pVZmxlSkE0ZzhPZkFyQUF5dnZxMGRGOS1ucGMzNEJlY1pHdjQyX2lkTklFdkgtX3hoUWdpQWVJdw?oc=5"
+        },
+        {
+          "published_ms": 1797807240000,
+          "publisher": "The Times of India",
+          "publisher_url": "https://timesofindia.indiatimes.com",
+          "title": "Man lures 18-year-old Chhattisgarh woman on pretext of finding BF, rapes & kills her - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUExTQjJ5UFZzaWhFbHVOS3oySGx3dlN1ZXBVS0thVzdrREZ2cHJ1aVJUWWEtZFB6X29DcHNRTTQwb2djNHBfYWZqRGQyWHhQWG5QTzVSZjdNT041d05FMkZqMFY5TjFOUlkzRTYxRUlENUZXQjZqODg5WFNDV0k5eXJmM3hzb0lZQ2t4ZXh6Zkx5MVlVOU9DTWdDcFJ2cV9wSDdhS1ZXMnpxdmYwWkczR3Z3MFZKNS1rV3ZOMnVKbkZaX3hnckNoNmdiR3FYVzJDZV9vblNOc3dJR3VTdGxZcy1sRnh0UUh6SE5HUkhLRlrSAfABQVVfeXFMTlBMU0IyeVBWc2loRWx1Tkt6Mkhsd3ZTdWVwVUtLYVc3a0RGdnBydWlSVFlhLWRQel9vQ3BzUU00MG9nYzRwX2FmakRkMlh4UFhuUE81UmY3TU9ONXdORTJGajBWOU4xTlJZM0U2MUVJRDVGV0I2ajg4OVhTQ1dJOXlyZjN4c29JWUNreGV4emZMeTFZVTlPQ01nQ3BSdnFfcEg3YUtWVzJ6cXZmMFpHM0d2dzBWSjUta1d2TjJ1Sm5GWl94Z3JDaDZnYkdxWFcyQ2Vfb25TTnN3SUd1U3RsWXMtbEZ4dFFIekhOR1JIS0Za?oc=5"
         },
         {
           "published_ms": 1797788160000,
@@ -39,13 +95,6 @@
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY2N0ZXJtWUdqU0J4Y3h6WW1mRE54NXBfbDBnbWV0NWF6VEpRVVg3Ti0zWVRKTENDcWhoS1Noc1FoTmUwNC1aVU1IQVgxaTJqN183ekVjTkJYU3NjWjY2bmxra1RCdXRXVkhLTzZXSFAtdjlsVWhkQ0tFSnE3T1Vma1BnRzgxbXNjLWMzNXQwS0lNLW5hcFREamVqSlpKUnlJdldPQVY4NkRneG1mdFp0X2VZbGtTaUswcjRhSEhjS0dBcVJ0RVY4RlNTdXJpR3hqVVQ5aWZvUEV2ejlQcHlaOEwxRW7SAeoBQVVfeXFMT2Jsb0xRN2VMNDdxYXlhNkNqbVdfWE1fZzhFZlNXZjR4NHc5QjlHSFRNdURaWWtsYjgxYlhMYXNwRGR2aGJ1VEZWNGljYjhLLWg3aWhrNjhMSG54S2FWLUlQQmhESEZxOGV6NWU2aHVWeHhHYl9OdVdXVnRlS3FyNzZoNkxWN0FvWEFTX2tIeTZiV2VJOEdOTF9CZDJJdV9oU1VwVi00cTZuZ0xTUVFfMnBySTJ2eUZYMWpvUE4yc1RvUFpnUUF2UHY4cXlzVmxZd3BNLUswTHBWYVp2X2ozNHhqNG9VbWx1MGhn?oc=5"
         },
         {
-          "published_ms": 1797771139000,
-          "publisher": "ETV Bharat",
-          "publisher_url": "https://www.etvbharat.com",
-          "title": "Teenager Beaten During Procession Succumbs In Chhattisgarh's Dhamtari; 2 Detained - ETV Bharat",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSGJWejVXX2doVUltb2x5LXBWOXVkN2Fza19PcnBheXZES0FPYXZ1UTg5Tl9sZlJRZXpXWUJwZTB2blJ4eUxrX19QZFR6Qk12bGFKU0pKSURSa1RFQ2sxdWFaNWd4TDE4MkRUdFJBY1UwOGZVVXdVb3luR2dxOFBoeExtYzlKM2E0UEc3U0F0NTZJQm81UkJVSG9UOG03SFZEdGkxMXVpNThoSkVOaE5qZmx2TmJLUEZ60gG-AUFVX3lxTE02SlgwRnBWUzljQ1p3bW0tUHZsVVd2cVYwdXgwOTV4NUNmMHk3TXp6NGJpb2VyTUl1V1c2TzdTU0tLd1VqNThIbjJhYUJoMTllYktHb29NRk45cWFSRXFuY2xTQmxmcDRhdG51aVh2THlpNldjeDZ3U2lvbnR5OGZubU1iT3F1c0N0OU5YY0w5RUpsTDZEdTl0QkNrWHJsY21rSF9YbVB5VDNaU3RDVnVXSnotWWJtbTVZbXlVc1E?oc=5"
-        },
-        {
           "published_ms": 1797769380000,
           "publisher": "The Times of India",
           "publisher_url": "https://timesofindia.indiatimes.com",
@@ -60,25 +109,11 @@
           "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPcUJHVGkzWXlHaXRtdEg4SG53ZVZobUJsWWViQk1JS2thd2N4NnhILXV6cnFrTnJscnZJOEk2bDlkaEJfOE41bE9nUjFkejh0bXltMUc0R2tEbXlYRkpVdzJFQmlSRG92WkVqZk81SXgtdzlzV3JNOGVUUTU4SDlRNkN2aE5MQ2pmSUI0bERrX3dnbHBIQXRmd011YUp5elNJdnZ6QkI2SlVvLS1yOVNCTWF5NFB0eGk1MHVFY20tZXVkX2pwZVN3NFIwNWZsTkJjS0htZmE5V2xVRllmTGl1SFk1al9vbU9YeVU5bkFHSXR5RGF4VlBzbXJxT2pESWVVRWxxUHMyYkQxYkZqa216YnptUUYwRGlUS29IQkdJNVVDTW_SAagCQVVfeXFMTy1RMXN2eVMwUkhobDFTU2pma1JfVzAxalZPNlJuS2RPMUFUaGVIUDM0bDhvX3czbk5KeHZFTVUweEsyLWZkSVVHNjFqdS1RaVljOFVZSlB3SV9OdnJwMjNCT2VCenBsaGRWbFFaaURiYlNRUm4tMFByZ20xcHhheUFKM0VpdUhiRG9VN2ZUUlFQWk1CX2dxcHBrRUxuaXF2X2lldzN2WUFISmZrdV9BVVRUeW84SXVFMHFpMEpmWFZvbzNLSFdYY3VIb0dpQzBvLURKeWVFM21SZ0ZzQ0IzcEg4YVVwczhnaTZ1ZzBGcFRHVTh4OFpnSy1MRmdoRjZrVkJtUEtjNDIxb3JvT29oMU9wcmtXOE9GR08wWTI3WnVMWFhuYkZ5Um4?oc=5"
         },
         {
-          "published_ms": 1797696540000,
-          "publisher": "The Times of India",
-          "publisher_url": "https://timesofindia.indiatimes.com",
-          "title": "Advisory panel asks Centre to replicate Chhattisgarh’s transgender welfare measures - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQS3JqeWR0Y093VzVYc1o2RHlFamg1cFRWZWlGeG9rOC1xTXZKejlPQTBCVEV3bTFDZGg2RVNmZEE1V0p6VmlRRVhsaE9WVnY5eURKX0NXbS1yZFNJZ193dVZZbTFoTWFPZ2hZR2xhOVBKc2tnNkJMSkQ3QUpTUGM1clkxTGdNZDJ4Z2w0NGVBSVhMN3REOHRIZi02eHNzcmUzWF9icjR1djBxbEZteEprR29wZkJ1UEt2SnhTR0VQUEpJTjZ5cHFSV2lRRFNZNVEtWVQ1dHdnaHBBVTZsYTFJNHZET2k2dDJjVXp4SdIB8gFBVV95cUxOT1FSZjk5UXJjYk54b1lWSFBqbHBqeUNPS1BaMGhpRDBrQzU0RzFhZVJleXNVTFVlYnhZYjBkX1VFQW1XaE9xOGE2SjZCZmJCZ1BWU2RNOGprTFRDLS1XTWJsS3hwbXRDRHpPMmlrZG1XYlo4amtEYndMMFBYSExVcDh5WF9wZEc4MTM4YVpBaEZOS1BSLWNWVDB2b09MUzNjOUwtVGhLM0dDSU9JZDE2WVdSbm9tMXFYSDBTVmtzMGJsdXhTa2xoMl91Ul9iZGNmOXhKdFUwSmJlWkpQSDFEUWNSU1N3aXo4VHcwLW5HLW9pdw?oc=5"
-        },
-        {
           "published_ms": 1797643012000,
           "publisher": "The Indian Express",
           "publisher_url": "https://indianexpress.com",
           "title": "Why tribals took over Chhattisgarh Assembly? One reason is delimitation fears - The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcEp4S2xtWV9XLVVRalQ3djhsdEpINUtNX1pJQktvSVpRRGNGSEtWUlV6eVphakFkbDRvU0ItOHgwM3NUbkM5TnJSNnZCUXZYbnJ1aWV3UktKelN3dXEzQ2tWRDVfZHhzRU5vNTlsUkdEbXhZZFdGb0kwaEJRa3QtM00yeEd3bGNUYkhWZ1YwTDg1TWpsWTlpeDhVQjZTM1lmdkRqeFNTR0dKM3JDV0stclZHOC12dlJNTGfSAcABQVVfeXFMTlJ5cDFTSVpERUM0R3htdUF6ek5pcXJJams0SVVidjloWnd6TFhaem1KOER2V2drQ0xzeUFQaG9qaW5wQzF2MWs2M2JzVHpiMFVENkpFMVJNc0lOTFVVSThWNWdDUTRlN3NIWnhWN2xuU1lwc0FxVFdMamk4YkRhaW81REhGa3lTMnZzNEttZ1Z1a0pSMFIxamNkb3dIV0Z5bEpXaTFoWFpfSUw5TWhub0xibEtZNjlFRTFlLXdCazdk?oc=5"
-        },
-        {
-          "published_ms": 1797641357000,
-          "publisher": "The Indian Express",
-          "publisher_url": "https://indianexpress.com",
-          "title": "Posed in MLA seats, flaunted stolen cushion: 21 Chhattisgarh Assembly intruders are now caught - The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbnRMZl9TSHZfb3BVeTEwdkhHODR5VlQ5OTFNZURQOVEydll3ejhTa0FOLTJGeURFbHJKNWVnM0lHX3dLbzRVY1BfOHFvcFhSeXFlZlE1dm1JOXN1dlJuTnR0R0xaR1RsVzI2VE04U1lnb1BvLUJGRzVxTXc1a2JNTWRUN3NCSGxIeUtZS0xaR0ZtekxPNmQ0TnJMMTRtdTBUVlFQZGxDckZ4NGRE0gGzAUFVX3lxTE5CRjN1SkR2YlVzUjZXLXdCVVE1TTNqdnQ0eElTYlo1SDR0dDNSMWoxV19hSFF2OGFmSjB1N3NLOUJsV3J3NGhVR2daSVRSN1hLaUtVUk9ROFpwazIzSTdtcGJuNVMzZ05WVmdtbnE2MnY5NVhTV2FudE1hR294SUtQZDFrbFZNS3A2bFQtN3BJODhmaFBCc3E4ZTRPNnpUWTlub2c4YmdqaUtvaEZMZEtuXzJ3?oc=5"
         },
         {
           "published_ms": 1797626612000,
@@ -88,65 +123,128 @@
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOT19SNmljN3NrN3FSYWU4RVl1NXB2eFRrdklLVUVyUVBWM1Y4RzlnaHRfVkdLWFlucDBpM2EtWGJfdkJDY2c1ZEtQQ2Fxd2t3dFNxYTZydkU3MHdVV2g3cUxFU1A4VE9qTGZzSEJIVUFUZUZtSGtsbWVncmtIUTlEQVhock8xU2FkS0RvNW9YbkdGRmZEVlRncVB1eDk0dzUwVWtZMURSTGFEQThEZEcxckw1aEZZZEw5WDIzNkJ6NldkTjdMaFRsOdIBzgFBVV95cUxNY3pUVlU2dENwTFNleDRoQjA4OWNFY1laRDg3a2dralJzXzZIdjBIcll6cDJmb1FRMFRYR2RlY2QtSVhGMTA5bWJSWUQ4TkVsRmo5X2FMM1ZmWjdocE5neVFwOFdBNWJNRnlzZjFzOWNCa0s5Sml3VEh1VmhWVlllQkhDR21vdm9zWXl1bHRFLTNLcDg0emVrVG9GbHFmR29Sck82bFVXSGxOZjJJLTVQbUw2S3VWWGpWUzBWTjQwbXAyN0xxVnNBVkRtUjhUQQ?oc=5"
         },
         {
-          "published_ms": 1797614340000,
-          "publisher": "The Hindu",
-          "publisher_url": "https://www.thehindu.com",
-          "title": "Congress’s role evident in Chhattisgarh Assembly vandalism, says CM Vishnu Deo Sai - The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPTkxKVjhPY1pLQm9TSXJaTzZmYzZCRDE3bmNzUjhDVF9VVFItcm1vQ0phWFdQWHlaS0Z4T1dwVnZRazRTN3RieTV6WGNPVVVtRldPaURlZmtpeW51cGFPaWlOdHRFdExQeGdEOWZwdENCV2Y1YzhIU2ZCYmwxTjY1enNJZDdDYV9ncnBBWmxuRUpISWtFeGdxZWdIdWlOQVZUWFZSM05ad2xjcWVHUFFkMVc3V3ZsQnpvUGgxX0JqV1FsMG5teE5WUGc4dF9XSzNQUTgxcUtlUTd0Z1h2VlVGQ0dGbFAzekXSAe4BQVVfeXFMT0JCMmFOQmVWbHl3cFZlRUFCNjVJZ3JDelF3cDZ6VlpBTDRSbXdmT2RWaTBGZnZ4Z2VsYThWU21Td2M0emlybGx4TVMwSWpMLUlZLW5fMkRMRFB5dlFyOTdIQ2drdkRJMjlOWVM2RzkyVHphdFppcV9xellWTVRXeU9ZYThfekhjVzI2NnM3bVpsbDF1VjRrVG9iV1VvQmQ2TXZmUU9VMmdOZm1EUm5zb2Fza0p2WUc0MzR1V2tCMmFfNDFHX0gxUExiWEFaNHRPZTJ2R2VRaVFyTDNxLU9uUWRMZXpyb1duVkhaRUxTUQ?oc=5"
-        },
-        {
-          "published_ms": 1797601285000,
-          "publisher": "Hindustan Times",
-          "publisher_url": "https://www.hindustantimes.com",
-          "title": "Congress to raise Chhattisgarh tribal unrest, electoral process and inflation in Winter Session | India News - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUnhkX2lfLTY3YWdyUy1QZjZtT2FjSUt2M0ZSN2ZVZEFzNXFzMGNDSk1BZjM2UkRZSWo4c2E2Z2Mwb2RRcmFpU2xHbDBNTFZlVUx2WTN2NGZtRkJNZUU3enk5RVdOTVpNdE1NSVNubHVndExoS2VKUlR3dFJQWGV5eDcxT1NzOXVpM1RRUTg4NEFSSVdocTJRaHh3V2lRbjdJU2d2ZlE1R3gzMFg3NWZfZDJ3eE9wb3dKZmw1Z3B4dUpXUjlkTkQ0bUtqZVJCSjlNeU1BcTYtTWxIUDlNWFRoZWVkeVdrcTZxaXhmd1ZB0gHzAUFVX3lxTE52d2xlQ043UFJxSFVNQTVBTHc5WFZXNnBFOTdwdnBjZXd3dVpfRzl0U3RkcnV6MW5ITDlWMWF3YkVMdVBDSmhycFBnSXM2emh2U2h5QVZIT05Ick81Q0tXb2xQQll4M3VuM19rcXVfaGJLNzhNQ0xFQjFwMjRkTmFUWlpiYzRrYkdnVFpKQXZPeGpvdUFsWld5TVF5X1VPdnZnN3V4VkhIUm1kR2l1aHdNN2lVMXA3S3pCVmZYbGp2VnNTYzNwS3puYWtZbExZNW05STRRY2JtY0pPbk5kb1JINGp0TXk0dWJPbm9rVTRrdG53OA?oc=5"
-        },
-        {
-          "published_ms": 1797597566000,
-          "publisher": "The Hindu",
-          "publisher_url": "https://www.thehindu.com",
-          "title": "Weakening of Gram Sabha consent an Adivasi concern stretching beyond Chhattisgarh - The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPc0xJQ2NvdUItVjZpVEg4VlRabHAza1dYZEhZaS1Gb1c1LWlfeDNZWDZXa29OUWR2c3RlMTAzNzBWWVRlVmVmR2xqS2tFSHZiSnB2MFlVbXFYQ19WdVFrTnV4dzU4X1ZnU2l2bzNVTVhBTS1ab2t5dkMycVgwVll2QThNSDdTVGk0UXZ2Q3N6YkhUNnBIdy1qei1IUjFVb0J4ZVpIUXQ4b0VkQTBqQjBVTXAtblBPZ2ltSzZ4bTlUQXp3ZU14bGdTUS1zWXdyNVJreFN6a2ZiWDhQSXdr0gHjAUFVX3lxTE45bjNDcy0ydUtEQUQxS2R5M2x5aGhScjYtYVZNc05QVVdZYW00WFpKNUl6RXFJOTc3SE9FYmF0ODN3SUhvUU55ams5Z1I2V0ZubG5FY01nTk4weEhvTXJINTdXYXJrbjZWUHFVMTZBeklLYXdCbHV5Ti03RXVqTzFXNFFaQlRFNlAwVzJsVGhCbFQteXdUUU5ocGpyWTVjQTlDX3dpM2I3XzFMazRKdXlPa09NUDRXOHpFaDd3WTR4X2l3d01lRkVLdklWU1o3aHEzS204RzRpVVZwN056Q2Fsb2Jj?oc=5"
-        },
-        {
           "published_ms": 1797597471000,
           "publisher": "The Indian Express",
           "publisher_url": "https://indianexpress.com",
           "title": "What is Sarva Adivasi Samaj, body at forefront of Chhattisgarh Assembly protest - The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONk5sTHd0YVFZT2w1WGpWTy14RHRncFlfeV9aU3VNVENaWFBRaC02d0loQkNsaDZrTkFkQlZPd0FUOEdUOWNJVjFRanRMTDBKXzFvY1Nmd2JBM1RHRGtTa2RpQVdPdU8zQU4yTnNGa3dKWTRDYUJGcWtXT0d1Ulc2eWtJT05oUnZHTVdtaENtRUtCSmJUVnEzN1VoRGhESUVYTUJ3SHpZbTZLMmp3amtDaTRuTDZ5QmlUbWxFb3BicDB3LTk2Z3hsT9IBzwFBVV95cUxOanVEblJsSlgzUlBReFhaVDcxVWQ2V0dzT2RYQ1pwRkY2TDhwQkJmaEtqbm5jUG5aTkRHLTB6VlljMnlZaFBESUE2UkVrZ2dDYVZLaDlRbVpnV0d2cTBrQjMyY1Fjc0dxY05IdXlmQk9YNUFQUWdneWxHV29yZnpVUDE2VHVkc0RDa0xiblRlWnpOLTh6SUltQlZWdTBlb2Eyc0UwWGNIQU9wZW1GT1dISmdubmZqbUotUU1RbXI2anJ3MzZEZ3VnRE52VE9VYjg?oc=5"
-        },
-        {
-          "published_ms": 1797564369000,
-          "publisher": "The Hindu",
-          "publisher_url": "https://www.thehindu.com",
-          "title": "‘Jal, Jangal, Zameen’ enters the Chhattisgarh Assembly - The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeXJuQ3JqS09OenNlRFp5TEVIWV9xazRJRS0yamNQejJiZi10MU56MTNzeFFfVi1VekxkdXFTSG8zcDBiaFJuN3JyUUI4QjZYYTFLZVpiSTRPbl9pWl9MR1RUcnYzNXc5dlVoUHhhMDRucmdmN29TMGZMb2pSNWd6NmpWQ2J5MVlGZUZOQkI0WmlxekQ4dVVEeGZOSU56bzRub3BHaVhxWW56QTNKVFNiRXdHVkswbnVmUGlNcTRyQdIBxgFBVV95cUxOdFR6QVR0bVpZYWNpUi16WFYyQzhXMUtKYzQwRE9OVThvVTA1OGdlRjVRcmtiajFudUJZQWk4WFI2eXFYVWFXTlJEZTJyc0JSa2VCZEV3ZEpoVjFXQmF0T240VnlDcmkzUVBla1pDUVRmVlcxRXhqa1UtM1lNQTd4LWNDemlKYWJzaEdaZ1VmTG9telp3WG9mRzdMOTZsa1lydEd1MkpZUmZSa0NFSjZwRUhoS1M4VHl1NEhBYVhUMTFDbVR1dUE?oc=5"
-        },
-        {
-          "published_ms": 1797564359000,
-          "publisher": "Hindustan Times",
-          "publisher_url": "https://www.hindustantimes.com",
-          "title": "Congress, 'outsiders' involved in Chhattisgarh assembly violence, says CM Sai; Opposition hits back | India News - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaS01ZDBPYjY3dHNTdXJNYmlBa2cwall6SGJRQ2pTa1RURU5GamVkS3F0WWd5RU1lRS1YSGtxZDlObmJCdzRZQ0lzR2tLSjdOV0RuRUFMeGFqUGVrMWktbF9RRVJXVk02a1BNVU1jSVhkNncxODVKSnN0U3IxQjlpTWN0cllmVEl5M1JxeEtNSjkzYlN4Y1BONEJDRGxWWV9qOE9FZkt1WGZUOXFZUU5jRWJiR1VqNTg3bEVieUh2ck10NnRjSTE4bGIyRUJ3cnZQbjg5bWpoRW1rN3NVX3o2N3NqRTBBRWZB0gHuAUFVX3lxTFBuQVQtTG1obEdNblcweW9tQ0I0V0l4b0pRSmg4X2FSbGV3U2kzWjZLV1Uyck1WeDJHem1TRHRpRHR3VjZnS25veXpsSzVWUzVkeHdGakFIbzNPNjRZYXdsTVVPMWRZTkpYaUZoUVNINHV2QnpOOUlRUEpBNmZ3REJMandBVEhGazZ1ZEJnQnlfZ2lwZmFvdWtCTEF5eGNUbldvVl9zYzljZTI4bVBBS3Zqa2NaNVUzNUxBTGhfNVd2S2o5SWtsQkNFTUlfM1BKYWp1NlZsS1MwSl9jdHRtank0dldiUUxOUHpHa0w4bEE?oc=5"
         }
       ]
     },
     "breaking_cg_hi": {
-      "fetched_ms": 1797812849742,
+      "fetched_ms": 1797850015729,
       "stories": [
         {
-          "published_ms": 1797781761000,
+          "published_ms": 1797849482000,
           "publisher": "Nai Dunia",
           "publisher_url": "https://www.naidunia.com",
-          "title": "आदिवासी समाज का गुस्सा या सियासी साजिश, छत्तीसगढ़ विधानसभा घेराव कैसे बना हिंसक? पढ़ें इनसाइड रिपोर्ट - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVEI4TkRhbTVDa09VTFo2WTd3NXAzUjVxbThXSHpmQ1JSNE9HdmU3NklCWGtsYkpOTXJCU0ZuMUZJSHRFVnJ4WjN3UnNKd0wwdkxBZ2NPWHlCODY1LVpfVVZfWmtMNHNsNjc2SUEtbDEzcHI3dXlPMU1fc181NUpJUDhSOUVheFFCQnFUUWZkZGtfa3NtczhrRVV2Y0cxUU1wd3I0c3JXTlZHR0JGWFpKSFFFcUhGaDdmcFhIeGdDTTdWZGNTbXB6ZXM3UTBOd21RTFFEYzV3?oc=5"
+          "title": "मुंगेली के सिंगारपुर धान उपार्जन केंद्र में आग, 10.60 लाख के 20 हजार नए बारदाने खाक - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZUN3WDAtSHFoaFhOeWV5TUZyM0MwSjh5eFpaakhyZDVjNE5yWmJSMHVfc0VlTmV6eFpvUTFCWWhKX2NwNGRaU3RsU3J2YXpEamxfdjg3Tks0ZjdlVTh0QVZNdkJHNUhSeEdMTzRuZjQyNG4zX0g0V3czbm0yXzZMLUw5V3RSYmpNUmVRckVmUi1hWWxwalJBYThmc253OWwwdGxfZ3dOQ0dfNFVOaE5jMHJZMTlRWE1tejRHa21peUl5dlVmdE1LY3d2djRCcGd2aE9fbTVPZTczcjNTdmpsTld2QQ?oc=5"
         },
         {
-          "published_ms": 1797779640000,
-          "publisher": "Jagran",
-          "publisher_url": "https://www.jagran.com",
-          "title": "छत्तीसगढ़ विधानसभा प्रोटेस्ट: हिंसा के लिए आदिवासियों को किसने उकसाया? Inside Report - Jagran",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcm91RzNOVFZKckRCWHo3NDFMOWEzMU9iYjYwYmFLY2NTNFY0OW1XTDA4azVpZG8tMm5iaUV2NFRvbmdpQkVMSWF2MjN1QWJCSDdhWjlDVWZ3M2lXSDFyR0ZoeDk4RW9LN3BsbS1lNV9Gdm9lVlAzM190WlhuZ3VySUtlWUVFbjNHT3FHdzFORXd0T29YUHlqZ2hlQnNxWmtTUUlSRmpnMDE5M25JYW1EVVFZdTRUSVg3NXJ1ZVlRUTBtcFdtUHBZRlM4UlA4RzJ4clE?oc=5"
+          "published_ms": 1797848456000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "छत्तीसगढ़ में TET परीक्षा पर बड़ा घमासान, शिक्षकों ने ऑनलाइन के बजाय OMR पर परीक्षा की उठाई मांग - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNTVTUlhVeEg1U3dfb0tPbERjM2hGRUlMbC1vUTJidU1xSGhhZkpoNmxNWjJyRnFPS1RfSVNaS2c0WUstdHZ1V01wRnN5MVIwXzBqQWJhMExyVmZoNDEwOFR0WVlpSXl6ZjBCLTBCZUpBMk5wSm1zUWI3WHdzVWlRY2wwNkRGYVZsbjdQVGgzMzk2aDJFVEF2TVI0bEdVRUN6NGJMaHpHaVVpazJwWURCei12Y3RoUEZ2eG5VeUxYY0JLZzREcS1JYlhFMTc?oc=5"
+        },
+        {
+          "published_ms": 1797848276000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "बिलासपुर में शिक्षक भर्ती परीक्षा में 90.08% उपस्थिति, यूपीएससी एपीएफसी में 1,541 में से केवल 830 अभ्यर्थी शामिल - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQWxCbWhMcFpMZ2p0NUp2amlOYURJSTB5VkFlR1dLcnRvZW1DTHRNNFplcnFZM1NuV0lPanNOT19zTF9nTUY2UTRCSmlONy1pNHE3YXBoSDR1MTdkaU5meUNnUmRrbVBTemJ1VWx4ck1VZ0NSVTNab2N6Qno0akpDWVNHWnJRbEhRVlA3YlpxNFVIdlF6VHZuN2lWTXk2Y0RhSks1S1JBTFh3SmFsMnNXR0lzQ2JtT0pYR0c2STBMQTVodFlTak1iNm5ZZ3g4WHJVRnFjbWtZOWNZMGEzWHplOGt1cFFZenpSQWhsX1RQUEo3U0czZkk3OHlpTTVmbFBmcTBLVlQ4LXZSRl84?oc=5"
+        },
+        {
+          "published_ms": 1797846677000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "छत्तीसगढ़ विधानसभा में उत्पात: डी-लिस्टिंग पर आदिवासी विधायकों में मतभेद, किसी ने समर्थन किया तो किसी ने साधी चुप्पी - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdUt2Nm5WR2UwQzJwam1XbU9iM3V3VHBuRG1nc2RNR0FsUzFQR1hmSG1mZEhqS3B3ZktDRGtMZjdPcHpDZjAtT3haZlkzQi12VmdDQm1GQXNfbHI1NFdHeFp6RFRpOHdieElqWEFFdTRGc1d5MlZqZE5BZ1JYbERHZWR0MTlzUlFrNTlMSGtNclJUS3NNbDlTWGs4SGs1aWZtWGJTUk5JZ1o2RlVFTFFyT0NXMDhvNVRIRkdzVHpUVlhOZk9RMGhqUnNUX0FNUW5oS3Ftb2tqLUNXMjU3MkRZb0ozWkNHdDFTTmdXYlM1Sm1Uamd6Z3lsU0F1QS1fM1ZScDdTYmdR?oc=5"
+        },
+        {
+          "published_ms": 1797845284000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "बिलासपुर में तलवार लेकर घर में घुसे सगे भाई गिरफ्तार, गांव में निकाला जुलूस: दोनों पर पहले से दर्ज हैं 36 केस - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZlBoZjVGUHEwSnVxbzZ1NUdGeVFUYWFfT21ubHZ4WC1Ocjg5bTNMaW5sMjIzOG9FVEdySTRJT3UzdS05bXhVb29BOGxOaUlJZDFYaHBGck5qTWlRWXpPeFo4SXBYSnpQRVlYUU1XRUc4UzBYWWJ0b0FuTzZLS1hOUGVFczNOX0VIa1hyOGdTWXhGTkRZc0JmZ2NJME15ZEZUb0lud3JvRjJaREUtdmxYdkJjRjZWTDN3ZTlPYzVCZTczTlhQR0N0VUhoLXZrMGJ5czE2bVVaQ2lyR1JiYjd6YWlOS05iYVhUeUctMXVWQVBRQmRQVGtMOXBpRVM5dw?oc=5"
+        },
+        {
+          "published_ms": 1797845002000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "Transfer: रायपुर में 3 पुलिस निरीक्षकों के तबादले, कोतवाली और आमानाका को मिले नए प्रभारी - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbXpsb2NMZXhvMXJOVzgwVjZkVWVBVnNrSlRSYjEyUTh4cjh4SWZsMURLWkJpNEQtZ2RQczFzajBFUlA2c0Znc0JsWEVCTzVwWnhHYnp5ZkJGdEZDOVB5SW1yWkdSTWg4TUdtQWxJSHUzb0ZOSjd3SFVYRndUQkE0SUFfQ3hmU0FYbGs0RTBvWEgtUnVmd1ZHVXVYMDVsbHZyb2t5bXBoMnlvSmVveGlucm1SQXVCRGE3UkFyeDM0RC1xbW8yaTRGYllSVnhIbVNzQjgwZG04SHM?oc=5"
+        },
+        {
+          "published_ms": 1797843548000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "गरीबों का राशन डकारने पर सिर्फ 2 हजार जुर्माना, रायपुर की 48 दुकानों में खेल - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMjFhUmJSaUFBVXFfN09fQ0Ztbk5hUF9FVWVyRnI4dG42YjVfTXZPWTBWNzdmRlo2TUdZZy13UGNOOGllVjdkSVU3bmVoa1U5bnludUF0b1hSOV9YbEg2N05lZUEtSkNGdEF4Y0VYanA5ZTZTYU95MFRxajU3YjhrNEdHUlFIOXkxUk1YMXRXdG9ZaEtpdGx6QUhhODVCeVVKQmx0dkx6S3lOSUo5c05XelRURFNpUEkzbnZ1T3laQS1ISTBhRHc?oc=5"
+        },
+        {
+          "published_ms": 1797841466000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "भोपाल में आदिवासी कांग्रेस का प्रदर्शन, नेताओं की चेतावनी- MP में भी छत्तीसगढ़ जैसे हालात बनेंगे - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNX3V6YjBScW9FSUh2YXg2V04wMDBkQkhDaXltQ2xacHcyTW9oLUZ4dUplNGZuVkRvX3FvaGRzQ0dSWlJ6Q3Z6SmJ4LTlnX0pzSG1RdXdTemxSWFRxQjJpcU5yR21MUFVYa3JQS1VSbFFacXZla2ZNaHpvZGl6TDVKRUdTbEM5MGZWTTJwLU53RElpalAzc1RCNVdPdXRhTXNUSnBwNXlFMkhyZEw4N3JIeXU1Z0lEYkdqS1NSblZWNWxoSDc4dzl4UUdiSklsRTEzZlFVWGNGZUVkdw?oc=5"
+        },
+        {
+          "published_ms": 1797841215000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "CG Education: छत्तीसगढ़ में जहां इंटरनेट नहीं, वहां लगा दी स्मार्ट क्लास; कैग रिपोर्ट में खुलासा - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWFcyWkxFUlN6WkpJc1luZUk1WG9PLUhMZmxkODZFSTBEN19qdUhLUnh3UGZGMWpNNjdVYm5OUk9fM2l4U0dyRWFPWFRVR0dmczJ3RHBWcW5BY2tzS1dPcHdMR0xnYURFMmp3d2g5SG5HeTVid1ZrcG1hT0wzQmk2RkNabjZ2VzZScEdMZWNycnZDeGI3dVRuVWN2X3FsUnNxTFZGRWtLWC10bHlub2U5V1MyLXhQUGoyc1VvM1VLNUZqU1p3SWloczdhODJLRElqUW1TSGhHbk9yRWpVS0toTXhhbGJUNEd5RVE?oc=5"
+        },
+        {
+          "published_ms": 1797838816000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "संसद परिसर में सुखदेव भगत का प्रदर्शन, बोले- छत्तीसगढ़ के आदिवासियों की आवाज दबाना बंद करो - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYXBENTFELTVyaGFhVzF4am5SWjdTWFcteGZTY2xxVWZjT1RmYWw0R1Q3Sk8tLTFZMWZfNUQ0bnZWaDJUbWJ4X0lsR2hvNGFhdnFPR0p2ZUtqVTE3cVZBVmZ1UXNNMm1TOFczM1NEeGpoZDhkLWlPd0FqNTIwcHA3cFNTSDNyVTlWcGxiLUJ6Y3ZLQTJZQkhGRlJNTmNWdml6MTNGbll6aGtMZ3BTN2VrT0d3dlo0VWgtLVlac3p3LVFYWWg4Nkp0aEluVkRIcTEyUm1Ydm9pZFVUcjI2bVlDczNCYnc?oc=5"
+        },
+        {
+          "published_ms": 1797837166000,
+          "publisher": "Dainik Bhaskar",
+          "publisher_url": "https://www.bhaskar.com",
+          "title": "बंगाल की खदान में छत्तीसगढ़ के 5 मजदूरों की मौत: एंट्री रजिस्टर में मिले नाम, DNA जांच के बाद ही शव सौंपे ज... - Dainik Bhaskar",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ2NfMENMbXI0ME02Tmo5MlRnUjY3SEJ0SFM3WDZOMmU0LVVfLUZ0RVhuWHJuVzNpOEpIUmJpdUVXOHp0WERIOHNuenFnTWNrODNVTmRNTGJhLTdQbm8tUXk2aHlKRldWQkFyV1RZaWhkYS1SbVFWZjdGWFV1b3lvZEQyR2ZvUkJwNlJ5OWRvbmVBTGR5aFhkVDgwOEdHeEJWei1WZE50dHNLbFhuYTBQU2FrcVVIZFFjd0EtRDJodGhFQ3cyNGpB0gHMAUFVX3lxTFBWb2hnX0ZWNXpDa3M4b2tyR0tqTkJaNW1kZWw5cHZKMWdpcl90eE4yN2NBbGtSNTlmZExvQnFOaGdxb3o2QkZucmViQ0hHUE9yTjZDZy0tbHhmWTRLUU0wRlBtWHpyTlVRbE1NUWhqMHpyYlhBOFdyTHlMY09oRkdPRzVmLTladmx1aG5PY0lGRG1ZbEF5SkZ2Sy1pTXVtX2MxRmJnbkNRaEVmeVdSaWtsWWp4czU2VmRXQk10YktXWDR3THZjQ0VwLW9hRw?oc=5"
+        },
+        {
+          "published_ms": 1797836919000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "विधानसभा तोड़फोड़ राजनीतिक साजिश; आदिवासी संगठनों के फैसलों में 50% सहमति अनिवार्य हो- महेश कश्यप - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRzFfRDVkYVhQRWl6cjFybDhhU3h6OFc4V05SRFlWWDZyQlprQ1I5SWdGQVZYcEs2Rm9Wa01SNWkyVzNfUXgtekxhZ01ENEdNTk5jRXIxWWxOYnZ2LU9SU1ZMLWVacFFOVi1PNmV4TTdaMmRqSHdZU2xBSVZlS0FNa00xUEUyN3VseGNNb2pRcWhVMkt4bzBhb0FLVzV2V0pEVnh6YmNrc0I2WExIOWdIaTFQcnVXdnlVWG5lbXhERjVGbDhLTi1STk1lcEFCUHpzVmZnNHpVMW9sZEZQeEFuUVVaNlFxZmRROHhScjJ0S1dBRGFNLXBXZGNDbERsd0NOZ0s3dw?oc=5"
+        },
+        {
+          "published_ms": 1797836160000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "छत्तीसगढ़ विधानसभा उपद्रव केस : भिलाई से हिरासत में ली गईं दीप्ति शुक्ला, पुलिस ने की पूछताछ - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSUZjdE5qR3o5aHIyelZUQURYbWpEbkNqbXJrVUhwVEVtd3NOM2piYUNuNjZDOUpBbm9HVmloQzdpMTFYOThRVkJCSExzMi1tcHFDUDdaZXlNUFZXcU9oZ1FiVkZXaHZKTjVlQmdzV3hiVW5HTmF1RHRzcEowdS1oN3p5eUN1TVNlU053djdMOEZKRDVlbTd2VmlJQVNGRERfRTFBQzE1VnRFakF6RE51TVIxcE5yQS0yeVk1YTg0SWp4ZkFLcmgtTURfN2dpUWZtQlhKdVc0V19iMUQ4?oc=5"
+        },
+        {
+          "published_ms": 1797833632000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "9 साल पहले मर चुके बड़े भाई को जिंदा बताकर बेची जमीन, रायपुर में चाचा समेत कई पर केस दर्ज - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaWpjVVVDYkktdWF4SXVvYkNXbGt1YXc1SjFRYzRKZWpVc2xkQnE0ZGJRWUF0R0RxamJydXdRZGMzQUZzTmVzcEw4NWVqdGxuRnVmV2Q2VjRFZHY3Y2l1UlpFVVZQZmVhTTBhTHRTQklaenFxV01JNndmWkxwdEZMODVocmhwR2hDaWZYd2NCZmF1Z3BsaGtQbkZwM3I3MWxJRmJtai1nUVZSRTlYbkdzRjB1VEs4N3hMSjItMW41bHNlY0FJMzJTVVdSR01LOXFO?oc=5"
+        },
+        {
+          "published_ms": 1797831416000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "छत्तीसगढ़ विधानसभा उपद्रव: विरोध के नाम पर लोकतंत्र के मंदिर में उत्पात स्वीकार्य नहीं, दिल्ली से लौटकर बोले सीएम साय - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcm1LZThERFRvWkRqZnNvakI4X0F4ejZlMDQ0Q0NIV0lSWTJHYnNma21WeXRzY0Q4U3plTnlIWmxkQ2RKU2VtVHhLWkdMZmhYWHJWQnBscmRRWGZTNGl2QjZDclF0WVpDOEJkRHhQOWJ4TXdIU3BlWTZEdlhEaTdQZDczY0Utb0ZhZjdlZWM4Y1Y5X2FZNFlxb2ZhNTU1WTV5TGx6X3RCOWlkZVRMaFdLZ2RhM2I0WlY1dU03b0VjUHR4cHRJUDB5MTFaaDZwX0lrem9LYg?oc=5"
+        },
+        {
+          "published_ms": 1797829669000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "चिनाकुड़ी हादसा : छत्तीसगढ़ के मृत श्रमिकों के परिजनों को 50 लाख और नौकरी देने की मांग - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUllUOEpDNFluNi1rb2tpazUyY0lRVFduemplY2N0ZER4YnR4dndSUXFSNHpPYWJOZ0JObURXYmdCUDk0bGJWdk1SMmlNVEI0ZDZmZktJNlpxQkxyQk8ycml2b01KMHd1LTB5X25LdXNhVjc4UFVvbGlpenp2N0FzM2E5dHplNE5Ub3dGeFNwRjBJU1RoUjNvVnZla1pSQ1h1M3JmbUJtcUIwb2Y1X0tfNHE0YlpHT0R5a2VZa2VRelMyQXJDTGpsYjdPZVo1Uy1DWW10QzZRdk1QVlgxbEhVN05NRWR5dmtlQWlfMGtnLW5xWTcxMEE?oc=5"
         },
         {
           "published_ms": 1797772782000,
@@ -156,259 +254,161 @@
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdjBLRGo1QUtxaERyWmtJNk1lYnlRVUFWbEljeTFXSTlkMTBodHBxX3c1NXllNEpQS0d2THRlRUxGVjYwempodTV6Mm55MjluamkxNlRiczIyWmxqajFRamRtRXhoMUVkZEI0VzNvNXNfeWlER1d2cXNjRk9abHpPN2FsRlpTQkJGaFdCTWJWMTZ2WnFoMlFqb0Z5MlozUzJQdTcwZzQxMzE4eEhIbWM3WHh6M2JyOURnUnlFN3lVMTFFcE5xb2lGNG1B0gHPAUFVX3lxTE44SXdIcjRvMlBoNS1nSFk5UnJzekl0bjF1TFRlVnVPejhWbXF2MmVuRTQ3UDVFcG1DaHdiUTg1cWUyWmt1N29pV21LWl9hbldkOW52RFRtYlNVd3N5bGtUVnhud2VkT1pHNUdMXzVmZ0VJOGJDVFZHUzc4QnNKS2FrWURVT1RYcjVPYUJlQU5hMG5aX1ZlbXEyckhHejlZd2NzYm4xQUViakNLS0dha21HbHlXVDExdmQtTVlPSVBDeExfdWQ5TWk1S1pvbmlobw?oc=5"
         },
         {
-          "published_ms": 1797767304000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "छत्तीसगढ़ विधानसभा उपद्रव: रिमांड खत्म होने पर 3 आरोपी कोर्ट में पेश - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMVhKb1JDQ1hLRzNWRXdDRWRUXzdUcWw2bGVYV2tpWEtObjVKRmFhRkM1Y3lfdExZQVBHQTdrU1RwUmk4Z3NHSDExamI5VXV0TnAwQXZtd0JLenE0aU9JQ1ZYYjFwV0hrWDhQM1NiTmVHcHpoNU9FcjZ5dnZoekI5SzZUTFBCS2cwcjhwa1FKYl9FbjRBdE9xU0NiempXd1NEZkFLOTNWMC1RY0VtaUNScEVpdU92dVpIX21pQWRsWkhyeHNPbG1kX1JyV2lpcTg?oc=5"
-        },
-        {
-          "published_ms": 1797766785000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "प्रेम, तनाव या रोजगार की तलाश में घर छोड़ रहे लोग; बस्तर में 3,277 गुमशुदा - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQam05NW93OHoxQy1vaXVfTFZvTndUYzQ5bGswM3dia1lZX3IzYndNVHZyZUZDSVNDbFdiZmEwT2RVWXRDaU9aOU0yN0U0TkdQUHhhdTFhQUVKZDNHY2hIcGNTbzVRT0xKRzhUTnU4UjBBaTJ0ME0ta1R4ck0zbkVvM1RJcm9kclR1dS1KLUMtb0U5bmswelYxaHdVTzJmXzdER1Q2Uld6VWY5aTVrSTRIMVRLTjJYV2pwYzU2TmtRYXE1UFhuUDFfcTA3SQ?oc=5"
-        },
-        {
-          "published_ms": 1797765262000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "चलती ट्रेन में आप कितने सुरक्षित? छत्तीसगढ़ में हर 24 मिनट में आ रही एक शिकायत - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNR1VVMS1nYU5Jb2Rkd1ZYbVp6SXFILTJwQl9hVUdEQnpUWXVmNGFCcUdMRFhpblJkOTFaQWc0dmtiNzFTREFMZ2dSaWh4QzJWWmQzc2VHRjUzS25mMFVqWHI1V3ZUd0w0NmFpWkdwdGI1emhIaWVRR0hCVjFNR2hhZ2tUcDJOMXQ4MXl5RUJxU2pxaUp4eV9nSU5nQlN4MWZtazlnb01ld1hrUDFJTXVGMFhHQnBfb2w2cnlOem1kbkZrSGNTcnBIUjNmbzlJUQ?oc=5"
-        },
-        {
-          "published_ms": 1797763889000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "बस्तर के गांवों में मतांतरण पर पहरा, पर आदिवासी संगठनों के पदों पर ही मतांतरित; गहराया विवाद - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeTF6QkpLdGJHdVIzZ0VQMkNVVEkxQ3c3aXl1a3Z4VHpuTjJnU3RwZ2ViNTQ4R0JGMlgtUTN0dWd1Sy12Q1NFTmV2Y0ZQdGRxOF9LUVNjMzRiS3Q4TFNuZ3c0c3dJdzl4cTRFSi1GRnVRR1p0ZXFzVHdpbjVZc0l3TGZoM1Jxc2Fxa01RdVlnZFRzcGRseWo2U2hTdHhVczdCWVRpejNWN3M4azlPT2JJZmpZdzBxY21YUjZ5bnM3UmROUTNieE81SUZIVXA5U3Nwa3hnY19UbmVTTjhaV2pSeEdn?oc=5"
-        },
-        {
-          "published_ms": 1797756703000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "अदाणी की खदानों का विरोध रोकने छत्तीसगढ़ में लगा NSA, भूरिया का आरोप - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZVRtNmNwQUQwaURTaWhCOUcwOElZVUg4OXdHWkNicVQ4aWw4MzNudDhLa2ZCOGxKYXdoNlBuaGYzdUUxV2JhY3dtR2YwSzFDU2ZQSFpCcEtFR2czZ0ZvaVBBM2YxSTEzS0FsVFRMamY2UUpMWklXUkFkR28tX29meUhZcW9JRkxKclBvOU5BcGc3Z25rbERmdzlFRGp4R1NuSWR6UERHdkRpVEZiUDVpTlhaazJVbWJHMFVpQzMweWRlS3ZBOHdvcmpWNA?oc=5"
-        },
-        {
-          "published_ms": 1797756187000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "पीठ सीधी करने से मसाज तक... CG विधानसभा तोड़फोड़ केस में भगत का ‘जेल वाला डायलॉग’ बना सियासी हथियार - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSGNnYVFaNnRySTczT2tXR3BYYVhMSVVaX2RQMVJ2UEZtOTlBNFNnNjdiVlh6ZkVVY3dFU3FMbC1SdEdhdUh6Qjc0RzVXTVJaOGZtQm5HOWtDNW5fcXJ2RnFMR2RXUEQzLWtCM3djWnE5VXdYRlk3VnlGXzBtS2owYmFrQWxTV2tEaGozcWVlQzZ6b2hjYlYxb3l0UEMwdzlWRFlrS3ZzMEl1bVBaRGgyQTNlMkRaTDVrUlBhMi1JeElPNUdxcy1Cb2FIWjFyV1dNVVFqM0V3M2hTVnBvLXN2YkxscWhVNmxDRTBVZVVXb3I?oc=5"
-        },
-        {
-          "published_ms": 1797752641000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "बांग्लादेश इंटरनेशनल बैडमिंटन चैलेंज: छत्तीसगढ़ की आकर्षी कश्यप ने जीता कांस्य पदक - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMHhfVFMwUmR2S0JRNWs4ZWpqa1BwUVFzZE1iNkh2Sl92Ny1temVJaGY1VEpwTEdUSXJVM1FCU2c1M2ZsQWJCNnE1Nmx4aUs5em5FNWVoSTdkUERlWFEyNE1vN2FFWE9tVHRtNjJveVZUTkNjNkpjT1VFRVRlRkF5OExORXZZNnJJMDNFd0lWZE5nbXBVaV9JbGdQR2JNUkF2dzVxdDhLTVZfbHFqUjBQVHN1THFENmFRdVlPRmE4N21Ta1h6WnBkMlQzaVEtWndOVzZEN2ZRaF9mWkZWblE?oc=5"
-        },
-        {
-          "published_ms": 1797752165000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "जानकारी के बावजूद क्यों नहीं की गई छत्तीसगढ़ विधानसभा की सुरक्षा, सभी जिलों से हटे NSA; भूरिया ने बताया सुनियोजित साजिश - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWVViMlE4WkNyOGhUYW5Qc0tvYjlSSHh1OU90Ym1xTXlKdUs1MXowdEpnRl8xdTBHYmdNT1hXcWd2T2c0dlZRZmtPQVJCR1NaTUJFNlRvei1jNWFBREgwcWN3UlVFekRKOEpKOTNjck5tenl4YUROMUF0YkxJMEJrd0tTLWRYdEphVXpIYnRiS2huZ1dCYWlSazlpbEh1NWgybzV5MlJSdjlGQ19RVmJYREF4TFZSZWt3cWhXRV9LMTNDekpjUDdBSjFUanc2dVpzMVZRLTRheS1vTkNSQkh5R194VW80TmR5NVlxTjB3cEFuRGJKOGtVanMyUUE?oc=5"
-        },
-        {
-          "published_ms": 1797750644000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "शिक्षक भर्ती: सिर्फ दो मिनट की देरी पर छूटी परीक्षा, धमतरी में दीवार फांदकर घुसे अभ्यर्थी; जोरदार हंगामा - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNREI3T0ZYd21TVl9IUlcxNlNxcjcwZHotU0lZSnR6T085N1JpaXRicUZkeG5WTmgxZTZMRi1uMjVNYlpjNXA3em9RWHFIekFjRFZIMXktRW5kZUJrSTBiRHdXQ0JsWnZkbE5HUU1seDlFdUF1NG9UY2hid0hDQnYtRTJMYm00V0YwSS0wMTJIYndaY09CSU1nNFVrVFRYdUNidF9RLWF4dklMOGJ2OGEwdkhjZVhFdlJ2MThUX0VNa1hyMWR3UWJxT1puekQ5VlZVa2Zz?oc=5"
-        },
-        {
-          "published_ms": 1797750042000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "शराब दुकान में 40 रुपये ज्यादा लेना पड़ा भारी, छत्तीसगढ़ में पांच एजेंसियों पर 75.88 लाख जुर्माना - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR3MwRHB5UEFVNmlDR2hGOGpwYjd1R0syRU1vSmxydm1FVUhkNlc1RkxLYjhVNEpLNy1iSGVPRE1xRlZNTXNYb183c0JfVXBTbHFlel9jWGoxcGZaaHRsajQtSEtFNmUzaWJmQmpweEQ1c3lUczJTelRmcUFrZHdqTnZ1MlpJSkdHbXBESkI1U0lDRzdpa2c4U3gxbXBjYW1iZmdDaU5SVnNPT1h6dXVXZ3QwdENPbW5sck5LVExQUzdvWlROZ1g5aUUyb2hWSm9GdW4xQmQwRkQ0alJERHVaazBHbw?oc=5"
-        },
-        {
-          "published_ms": 1797749112000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "Accident: सड़क हादसों में रायपुर लगातार छठे साल नंबर-1; छत्तीसगढ़ के इन पांच जिलों में सफर बेहद खतरनाक - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSExLTW5SN2lxMm9nT3JZN3hSY0E5bzg0d2ljQ0d0U1NHY3VKdGNfRGg4MEV0RlE3bXM5cUllaTZjU0dpcEprTk1kU0ZkNjZja1g4U1o0MVBUeHFYVkZadFl4c1hockhLa3h5LUkwRzZhYkhmdEZkbm5TR0FPbGhGZGFLaVJxQzMyM0hjLVNfdlVQaTg2RTJtYlFPRnVueGxxUWZsLVlYdTZ0bEdvYUZmWXVWT2dCdTlMaWFWNUJTMFJWdFlxNEowcVV3NkI0SjNmZmhZSDV3WDR1a2g4MHo1eWFpUC1uWDNqS1Q4MzIwMVdZZWs?oc=5"
-        },
-        {
-          "published_ms": 1797746583000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "रायपुर-बिलासपुर में 3.8 करोड़ तक बढ़े जमीन के रेट, जानिए किस इलाके में कितना उछाल - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN3FKdlNpNUxab3hjdHU4VzhGMUZ6dUxvZUtZSmQ4ejBnN3ZTczF1ZmJEdHF2aVlhRHdVa0NITW5fNFVNU3FSeUE1ajhmV3BFQTI5UWtnZzNyOW9WR3NFTHd0N05BWVhXdG5QTDUzYldVUGVuUU9LZHNnSG85U2NnNkNOX3JjVjZ1bHV3Q3RBT3piNlVDRGhNS29NS0NRemV1U3l3cG5vLWNVREJLS0QxLTNId1RmZjZibEQ1ZHRzVFFKVHhZYWk5bnRrUThua0w0VTJscG9Baw?oc=5"
-        },
-        {
-          "published_ms": 1797743737000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "रायपुर में खाली प्लॉट वालों की बढ़ी टेंशन, निगम ने पकड़ीं 10 हजार नई संपत्तियां; देना होगा टैक्स - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPb2pCQXZNWHNTdUJyWFRtdkVmdDZObGtxVmo5UEYwYlZWeTllRmR4NFhldmhCODk4eXYzRVNnWDFOaU9yRVV0TExZWkd2WFN3MmduRFhBaUhLMHFCS01tQmc4UDU0dUNJRG5YRV9uM1o1NmwyTER4bVJxWkw5SzNMUmFxOTRDRndwVUN5d0hZbjRFVUlLX1U0ZzBPLXYzejR2cS15WUpEbXJYUUZwUEdyeE5CMm5KQktvRGd5MlBEZnNXVFgtUEpzUmxmMTVOMWpCR1NXVFhVa1EwSExFcEdHUGNPOA?oc=5"
-        },
-        {
           "published_ms": 1797686572000,
           "publisher": "Dainik Bhaskar",
           "publisher_url": "https://www.bhaskar.com",
           "title": "छत्तीसगढ़ दिनभर, 10 बड़ी खबरें: विधानसभा हिंसा, पूर्व मंत्री पर FIR, सीएम दिल्ली पहुंचे, कारोबारी से 15 करो... - Dainik Bhaskar",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbG9hMHlYdGljMzNmWDlLd04tZURrNXhkcVJldzFzTUVmWXR2R01mdVVHWlhRemo2RHpFR19mQkJVMjJtcDg0bGhRdmQ5c1Y4WGo3bWR2YnlaSE9Fdk5BbGVNU2pEalJwVHVfa2FwM2ZwRFZZRDBEcUdSTTI0SVB1ZUVnVnJJNUN5cG5fWTRSX0VNTzl2U09CS2VaenhGRXJyZG9sckkzN256ZF8zZ0NTbWFzeVZVZk1QY19RVnhvWVpqYk82XzFKbXdacE96ZXdiTUHSAdcBQVVfeXFMTVUwSEtyYU96Wjc3T0NWZFhFY2gyNm1sWVhkTlZmRmtOQWJLdW1tejdFTngyY0hVYXdvN0UxZGVPdEtmdlFWeG9fZjVLN3NFeElua2tOLXZLMTl0TXEyVVBQVXo3N1o0Vjhzc2FHMjV1RExGZmZrLXptaGhaR0E3b00zdDRjRE1zeXZGREZvOHF4ekUybjRXQjZ3a3BHVVVFcnBVb2tONERKalAyUXN1VWE0LUw0aHdPZ3ZwT2NuNi0wM1Jxb2ZHQUVIRmlsc0QzTlA5WlJfOG8?oc=5"
-        },
-        {
-          "published_ms": 1797685817000,
-          "publisher": "Dainik Bhaskar",
-          "publisher_url": "https://www.bhaskar.com",
-          "title": "छत्तीसगढ़ दिनभर, 10 बड़ी खबरें: महिला को कुल्हाड़ी से काटा, चलती कार में आग, अधिकारी के पति का रौब, नहीं सु... - Dainik Bhaskar",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQXzdnSDNwcGloeGd5WXBlS2hWT1ZrUjNBRXV5eGZKTDhUZTEyQ3c1cFIyenNMbFduMTJMYjZ4U3lJakNSVXVsUHpVZ21TMXJoa08tYWJIMEhiaDNnY1paZTFlX3NDMWIwd2JOYTlrZjI5VEFPQWtGLXhlWFVadWlJbmFlZU9FcWNDMnBaaEhLWmIxcWNfTlk4cWx2Z0E4RGhDNjJ5blFXZWk0NU8tdzk1Nk5sZGlkODA1OGw4OV83ZlRXQlBJU0lMNFdEQVAtVEJt0gHWAUFVX3lxTE9pQlFKV3ZKY0gwc0Qta1MyMWF6TjJNQzNCMmZobnh6cTl2Sm9CVVdVbFhXcF9Ed0ZaSWpCempaMEY2Q3JnNkY1QnFzSjh2MWs1em1qUVJidDJObVlrZ0tFemI3RlUzOUQ4el9UZ3FwVnVzNUJwSnBPMFp2ZDlnNzhxREVOTVlDdm5Pd1ZnR1BtV1gxOEhkRUd5NU1mRUk5UlpGanpkWGVEYk1Bd3N1cno1VXNpc29KTGVxd3llNVdvb3FrZXpMRzR2eHdJS0VJRmw3cm43SEE?oc=5"
         }
       ]
     },
     "breaking_india_en": {
-      "fetched_ms": 1797812849742,
+      "fetched_ms": 1797850015729,
       "stories": [
         {
-          "published_ms": 1797799966000,
-          "publisher": "News On AIR",
-          "publisher_url": "https://newsonair.gov.in",
-          "title": "HM Amit Shah hails India-EU trade agreement, says it reflects global aspirations of New India - News On AIR",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUVEyekVyNlV1RE14Z1FrRHkwcXAwMkNlXzh1TFpmTDFwQlZLOXN2Z2gxQ0VhVDRxQmVfUjNEYWJhUENocmRfRUxPV0duOW5lNnpaTVdiTkgtUzlpWEVJekpFUHZOQXl5TG43eDRRNFhORUhVMUhqQTJpeXFzR1RSVVBBVGQydkNhTDB3WlRURG82b3NGOEJpNk9UMGFHLTRCbWJNbzBEUGpzbkJNZmdnT1o1blFEMW5Zb2c?oc=5"
-        },
-        {
-          "published_ms": 1797791795000,
-          "publisher": "News On AIR",
-          "publisher_url": "https://newsonair.gov.in",
-          "title": "India sets new single-day record in rooftop solar adoption with over 32,000 households going solar on Dec 17 - News On AIR",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYjJac1ZhaGVFTXlqYzRsSlpUYllia1A5R1oxV2RBbHZDV2hGOWc2aHlkRXRnT2dXVWx5V29JdXVYaDZwbjZ0T3VtZXptZjdpbWkwRDNKRXlKYU96dF84bzVDLUtNQWtmVUVXVEdfU0I0bUhuWW8zLXp6WU0yRkMxVW5yVHZJSzQ3QTEyTTQ1WXlCVk9qSTJtck0yNjk3ZUVUaVFVaUxhWUVkNXhpclhaaTNBNkN5aXhwLWFLR251YkMwUG5XeEtCYmVUMGdDUQ?oc=5"
-        },
-        {
-          "published_ms": 1797791745000,
+          "published_ms": 1797846449000,
           "publisher": "Business Standard",
           "publisher_url": "https://www.business-standard.com",
-          "title": "Growth amid uncertainty: A three-way test for India's economy in 2027 - Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMXdQM1AtRk1mdkdaRGJoOWIyRGZfdUlFWUwzRllEOXhZbUcxR0lHZjhaUzJIckFEdzV3d2hiTGs1MGJFa2ZWSWJfLThyT1Z5dU52dHU1U0lvUkgzRDRocTZYaU5FZEMtNW5OMmdXVWV5R0ktRHplMTBvNHFBckRaY1Y4dEE5RkZ1Q3kyMEhScXJJcndHaGJRTzJjSUJxYVZDUW1zanFKdGgzSTFrUzdwYXB0M2VucVQtUkFsYWV2T0NIOGV1T3hlYk5BTGRPNW9MMmdSak1B0gHWAUFVX3lxTFAxd1AzUC1GTWZ2R1pEYmg5YjJEZl91SUVZTDNGWUQ5eFltRzFHSUdmOFpTMkhyQUR3NXd3aGJMazUwYkVrZlZJYl8tOHJPVnl1TnZ0dTVTSW9SSDNENGhxNlhpTkVkQy01bk4yZ1dVZXlHSS1EemUxMG80cUFyRFpjVjh0QTlGRnVDeTIwSFJxcklyd0doYlFPMmNJQnFhVkNRbXNqcUp0aDNJMWtTN3BhcHQzZW5xVC1SQWxhZXZPQ0g4ZXVPeGViTkFMZE81b0wyZ1JqTUE?oc=5"
+          "title": "WTC final: How defeats to Australia & Proteas give India flicker of hope - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcGxfdlM4dnhBVG03N0RqQXNPQm9hTDN6dHdMdWQ1eHdGcWtfN1dIbmNYemk3Y0pDR2R2a0xIdWVLUVpoazJwZ0ZweWo0YkN6RHlKU0NiRWxGMGxVRExpN2VhVWJUclZOczhaa3hOdjRnR2I1aW1hUVlRYjVNdXNJMjlwdXBvUTlQbEl2VTdQOGt3OUdyWTI4MUFuWTdVekk5NDJNVlpnZGxlVXhtU210dEJ1Um51U2E4ZVRyWTE5aWtvbktJcmV4ak15X1VDQmk30gHWAUFVX3lxTFBrMlJrV0pfYU9BWXhmWHJ3U1dfVTdFNkRWUFc4Q3NTaXJTM3dKZW96Y3ZfYV9NNVJEXzZZemVjUlRoV0tfLVlTYmhIdF9DdHZHai1JNFNCeUh5SkVMWDYzd28wS0FSSVJHbU4yX2tCM2NTNkFUeHdPUzdPbWJNVVVBQkVLZFpibHlCdmp2U25RVS1VLV9BSGd3OC1KS3BCR193WXRpeTFzVFRYNXE2MHBjeEp0cUxZMVhnbEtZUVE5WmpYY2l5OTF5Wl8yRFB6OHFGN01iZVE?oc=5"
         },
         {
-          "published_ms": 1797791164000,
+          "published_ms": 1797846052000,
           "publisher": "Business Standard",
           "publisher_url": "https://www.business-standard.com",
-          "title": "From April 1, India Inc's P&L statements need a fresh accounting lens - Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbGp2bjVNWk82aXp1RENUUlFXbHBOMHptUVdhUmU4aEdBWm5ybmZXcGJHOFFRaWdkbDIwcXgzLXo0bXhtUVFlYkpna19fR3o5UFJtNVRXU0JHWTV2QTNqMGN3MkxzZzFiTF9ac05FUTM1UzZvakVyYkNrWXRndU5CRHNobUdDZ3gxQ0dDVFdFQWd3di1iZ3BWeGkzVUpHUGhxV0RuMUZvWXUyVE5obXFEdHVDZ3ZlcDhoNU1kYXd1MXR2ZEtQUy12b3ljUjBDaHdz0gHWAUFVX3lxTE5wbTRBRlFrTFFIQV9fN1RWUFBYRjhudzlBQ2FpbG1KczZRY0hpbWVFcWUzQ29TOUN5bERINWhkdkdzSnM4VzlDQVFkWW9TNmFVRHRYWHVVcXFHcmp2NlBqOG1VeXNPeGxRQTYzdHBIRmRWRTRpbVVxUGh1ckxIVzNVbm52aWFwYWNOU2M1Vk5vY1h6Z2tXRHpGWGtrYjVfekVDZFNfcmswWnpjcm1VOVRnYUk3Y0d5YzZrWGN6d0J3elcyQmJsT0lMVE5OSE1zR2JDQXJKdWc?oc=5"
+          "title": "FTAs have expanded India's political goodwill, Jaishankar tells Lok Sabha - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdFpfOW9fTGtpUzdzTFp6aGV6S2tOQ0lsRV84UFN4MWlhNHhPYVhuSHlJSmhhb3BzaW4tVHR1ckdPME1TeGJqNEVOa0FyX3dBMXowZmlkaFA4QVBabGtaWXRTX00wSExhVUpsU3doN3Q1SV9OWDBfTEFnSWFMNlptal9wRzF1RWNtQUI1bnZSS0hLSTIwaUxHS1RUb01MUXJWQkc0RVJ2ODZyLVJYRHFocG0xd0puZ0tPLTBVMTNkR1R0ek4xbDJFNnVRSXFiUUNGaDdGTHRIbjbSAd4BQVVfeXFMUFhvUENiX05mVWg2VWhBMDlVSVNKWmpVcXNrOGViVGlSaC1lMHBtRDUyUURid04xdVppNXRkRXpjbW1DTEhueHRlb0ZidlhxVlRseWxnbk5laGVTc2pCSERaR3RrbVZpTVlnTC0ySklVNUdrQ3BBWkpzVGIydkd0UjR3d3ZUdGozaWQzUDBmc1ZlMXNZZ2dHNkpHNTVVckc0bkkxal9IalZoSXBJS1NUOGtQNW1lbGcyb0VpZ3RNM3dWbFJxbktkUHVXc2NwUUZVTVZYRGdObGFkZHV5cUFR?oc=5"
         },
         {
-          "published_ms": 1797790365000,
-          "publisher": "News On AIR",
-          "publisher_url": "https://newsonair.gov.in",
-          "title": "Railways approve weekly train service between Nepal and India for convenience of pilgrims & tourists - News On AIR",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ05DakhVZkUycnRkQXRMdTlYWUZMQUR4VDFKNzBwR1paa0lVaG56U1BNSzBZams3cXRSeU9nbmw0dERPMV8tU01CQ01BV2NZS1V5U1JoWFRuSnBYX2hWXzFDMEk4TVljMElqbDZuOUo1N2hmUTJ6dlA0SERObUFjR003WEdFV29DMGxyWndPT0lJNVBJREpYYXEtMUY0d09WRVhDUEM2ZlJoRF9LTmh5WHdZMXZtMVpkcmZfOHJtVXdfQQ?oc=5"
-        },
-        {
-          "published_ms": 1797782199000,
-          "publisher": "Hindustan Times",
-          "publisher_url": "https://www.hindustantimes.com",
-          "title": "'Returned home after unlocking markets worth ₹1,500 lakh crore': PM Modi on three trade agreements | India News - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcU04LVpGeW1HZXJxaUpmX0JMWWI1aGhZc1Y1RldJN0dVenZEU3ZYQWE3bEk1Xy1vZTZSeFVwbnVrbURBXzd4SExNT3lVeC1KOXY4U01FNzBiQlkxOWthaS02UEh2WFRWOTN1VnA4dExncl8zSkZhQ19kMnB0QWRlMnZTQnhuLU9XZktiV0swWEZSTi0xeUotT0E4S25TaXcyUF83TGtQekJYSUFSNG1KN2pXd3YzaEYzejBXQW1HcHluSE5UQVp4VU1CeUJtZkl3TFU3NENuNUdHRlNkcFpaNVBZbVA2aFBidDJtNWVTVTZLUdIB9wFBVV95cUxOX056SUZEbTlmSjFTcmNraVdXNnZINVc4ei1VcVRVNlhxMHJiQk1YUHhURDBpanFUbTJtaU1WYVZjMHZURXdzN0pyd1dEU2FUNnRCalNtZTZlelV2Z1BFUWI0UlI5ZzZ1R2xxUkNzRktxaGMtZEVoYjk3RjNrR1p5R2NQZldTaDF1MjgxZ0ttU2J5VTNrNFRndl9FdEZ6VXNyMkNTQjhFekxZVTZZTGIteXVPMUE3a21LVjlQSFFralBXZXQwcmhmZThtOGJBMW84bnMxVUJnWTZrdEQwOVhDNmVXVTZqNUVzRy1Sc1VfWi1EZDFkUkdV?oc=5"
-        },
-        {
-          "published_ms": 1797781893000,
+          "published_ms": 1797845202000,
           "publisher": "Business Standard",
           "publisher_url": "https://www.business-standard.com",
-          "title": "India stays plugged into US AI chip trust network amid fresh export curbs - Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVk05WTRHU0dvdTZnQzdQa0JtUnk0cHBZWTdHUUlmdmxVM0M4UElqMXd5TFA5RmstdjNGZGVTaGZ1UjFjUFlJQjJ1LWpZZjJ2VDg5Qnhfb0VIQXRvM2EwR1BRaG5lcGRrUjBZMWdQUzhFb3Z1SW40R09nWlROZThUaW5CSnc0SkgwQnFRajNNVXdlaWZKTDdYTXBTRm93LXlIWHktZmNwMW5fSDg0ZklFNmx3bmwySmvSAbwBQVVfeXFMTzFLTTQ3emcyNzk4UHFIOV9FbGI5TzFBMGlCbVhSTWN6SE1Ca08wUUxKdURkX1BPNGs1SmFwM3NoemFWQWJIMGh2VWtTb29fUUhyZE9TVXRRTE8wbkZCX0lwaWFDLW5TVFZUX05tUTZ5TjdBeVFmeDRrdFNPX05PZlRBMnlXa3pkaEdfVEQwcXNqc2F6bEhPU3dPV1hKMmFncVhIS1VsMjZlQU0ybnhpTXV5bk8ydDVwQ3lETU8?oc=5"
+          "title": "One in five young women in corporate India at diabetes risk: Report - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVVJfRnFxZ3VXOXF1Snc5bHc0aTZfdDNBSm81MXBMZmFscFVrdl9XZXlYZjRTcm10S3Qyb1cxb3Buend3SXMzMGc5X21KbTIzdmFvWU9GLUl2TUNENWRQTlktZTRHeDZXejlKMVZtQ20zcmFDUkJFOHBWVDBXSm5TQl8wYnZMWXhUZDNqcy1HZktPcHFob1lTc3BselZFaWtIaUdRb3RiSFdQcjRxdjdXcktXYXFnNWZ5N0Mzc1lQSm1fdVNadjN6cEtZTdIB0AFBVV95cUxPVDhEOG9HQnRrWXVheWJ5RTJvR2lJampqSmpkTVo4RDBUQ2xOd2tLMmM0QmV4VEZNOEw1Vk9oQm5MT0tOTWpDRTJGVlU2SGQ1MTdycUdmN0lsYTNIZmlsTEdLQ3QzYU9ZZjdGWFJBSUs0dFotQkoyNU5QN2hfN0pTRzVuOVdaQ01WcDlzMGR5M1pDRldmRXp0aGhWVllOZ1pyS2hiaHpNVlFXdHBMbDl3QVZ2cGo0ZlZOSDhpNVk4X01mX1ozRzhUYnVod3pCWHNr?oc=5"
         },
         {
-          "published_ms": 1797779390000,
-          "publisher": "Hindustan Times",
-          "publisher_url": "https://www.hindustantimes.com",
-          "title": "‘World never lacked faith in India, Congress misdeeds pushed nation among fragile economies’: PM Modi | India News - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMjBxRFdVLW1zeEJ2TzJmTjRFUFlPTGdlVkhHcmp6NmtoVnFfZlczN2VzSll0YlFJOGh2S1E0dDgyVjV6VkFTaHViYkw1UDNmLXZDZTJ4SmVEZUhwOXUyOXV1Y1hRY3NOcW5FcUhaZDdRcEF5YjRZbVBUWHdMUnk4S0xGT1BfdmpuQ2hIS1hGXzIwNkF3SXhFUmJxakhiblpFZUpFZ0tzenpIM1JBQmY1aVVIMk1yU2kwYTVpdksyZUFPcThIX3dMRUJ6TGZsbmhHRDNQOHJGLVNhVWZNYjM3bGJBb01HU3RpR0IwYU5mRkpOZ9IB9wFBVV95cUxPUzF2U2tPQ3BzQ29OUlJVSnQ3VzMxUW9veUd6MXlwT3I0LTV4T1J6NF9HUXFGUm5aVm1BV2ZZaTByZ0xqODIzSDBaMkVQbnBVU3dZU2xmdFo4YmRxcno0RkZXRG41YlRHc3dYNlVYeTlQb1BQY2ZCdWk0cFNDbnAyZkpLNTZiUlJIYnlCZmo1QTJOM3NmWThyLTRUNmk4RXZPSUJwNzhUZlViWjlLTVl5RjBnNnZCLVhWT3lwWjluWUhidjFOc3gweDVrMVlBY3g0dmtrb21EWVpKWXEzN0N6TDNaX0xYWXlNVldWRVBJbUFjTUtfeHRv?oc=5"
-        },
-        {
-          "published_ms": 1797778234000,
-          "publisher": "ThePrint",
-          "publisher_url": "https://theprint.in",
-          "title": "Air India flights Archives - ThePrint",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xNi1LTGZBRllnanowcTVjNEZTWDJwN1lyeWZpaHdPYW9BaElrSTFwTnZ6WHV5aUZIX2pBN3l6aERvVHhkTlVFd3c3Xzh6d3ItRm1SWg?oc=5"
-        },
-        {
-          "published_ms": 1797777934000,
-          "publisher": "Hindustan Times",
-          "publisher_url": "https://www.hindustantimes.com",
-          "title": "'Half of world’s economy open for India’: PM Modi hails trade deals at BJP national executive meet | India News - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNd2JFTUZDRVdqSU1vVGd2YmtiZUh5ZklZNS14WTdLMVFJSXRtZzJBbjdwMjkxWEVGVVJFRHB5bDRVOG9yR2pabkpOTks5aXRpSmNxWktjZkRQYkFiODYzay1Pa1pUa2k0MDVNazVCUF9ENkJ6X0VfUTZELTVlWGMwOVlOUVRxc0RHWGd5d193U0hCSlhJVmtnTzNUdHM5dHdwaDlnclhMbDcxQmFOaF9GWks1aGUtMklpSXc4dlFzTjNwY1Y2eHlxRFpUazZZZzNZLXB5RU5LYkdRcEV6NlZNZXRYdXFHS3F5WTZhb1ZR0gHzAUFVX3lxTE9EaEFvdndZVTlCc0tXcFQ2YkhuMUdTN0VfZjVrN29QYXlyWmpLQnNEbVRBQnVnYlBzWVB3UkJTU2JMWFNPbno4TXpPbmZrSmRHa1lBamhpYjRGMXhLVDlERlI0QUhEWkNudUxqQUtxNG13YkxmRXBXckxpZ0FGRjhVUTJnQ2ZUMEJRdzZZSDJxTVNXYkJ3TTl0R2d6NlFuYUFOdG4xMEJpZklmYnhxelVQMTdGT0pYQ1JueTBTU1JKZmxzMEh3MlN5bnBsQ0VVQXVCRFpQaVZlV0gzeFl5UU4wUDYzZVU0WFBva2E0ZGl4S0ZITQ?oc=5"
-        },
-        {
-          "published_ms": 1797770037000,
-          "publisher": "Reuters",
-          "publisher_url": "https://www.reuters.com",
-          "title": "Families prepare for worst as India coal mine rescue enters final phase - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5"
-        },
-        {
-          "published_ms": 1797766444000,
+          "published_ms": 1797844853000,
           "publisher": "The Indian Express",
           "publisher_url": "https://indianexpress.com",
-          "title": "Today News Headlines for School Assembly, December 21, 2026: India, Pakistan summon envoys over intruder killing in Ferozepur; Travis Head gets record Rs 138-crore PSL offer - The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNMUVwZ1ptR05zeG9qSUlnR0xlNElyRjdsck1oY1ZaME1fNjJTdlp1RXByYVJrLWt6Ml9vRE1xZFNkSlFpbjAxazd1SjNQdmh3Nmtwd3hHbGRQckZYNUcwMGVJWUF1dE0wTGt1NHZybUhEYy0wZmVWaHd6bzdsN2VHM1B4MkpUUGtFaXRPUy1CVjVTcTNMc3FJTWptNmFKNzVVWFl2WW4taWY5WjhfMmFlOWJyTHBZTUFvbVFIOEFGeENIa2tfTFFtS1VxQVpBXzVhZWY4NHc4ZU5PMHE0S2tZTjlqUFIzWjZjdVUtWVlnTHMtM1g2VUdaMGl5SXNIbnQ5LTBWM05zUDRpUFR2ODBiNGNxeGFuam1nVW9Yd1R4YUc4aTlVSnRDTk91MTZVMXJERTVUYWxYU0xtUlpNbnFIV3VuSW51QjJNb1lkM1VfaUZNUzM0ZmI4dHdPQTNjM3FDV20wdjVfZXE4ZC1EV3A40gH2AkFVX3lxTE1GMGdZSl84UExCNXNVOTl6QzRPUkxva2lxZExNSEFRa19WZzlVTmJNZlp1dXM3V2xjSEMxQTd6Q05IUDg3RV9BQjdPZ214NkRkZjJjdzkxUmQyVENKX2NDcHBYZVN1YVBUWTlxNmZJa0FlUTBkMXl4RE9tdDVvTjBpTE5PbFUyeGc1RGF6SVg5TE0tc0dRQk9EaUdWNUU4T21PS09iZ1BIYm5lVjZiRVdmVktyUDlib3kyWHpicTI5RHJOcERGRHpwT2VGcmxoNTRlZ1hqdmJDYjdERmJvbmZ2M2lHUWdIc1QybEhwTWdrMi1YOWZ6aUVpa2lDQl9RWFQzbHF4bGhZUzdpY2tJbTdLeE9QY0FVOTJmTGxweTc5dnJfOEZTcEw3OU9XcTZZbDhNYVpoMGwxWjdJSGhFa3RVc0VqRUFQcjIzaEVaaHpmcTFXbkJrWlo4aWNpSko5bFJoUC0tOXpMNktEOFN1c0EzMlZSRHpB?oc=5"
+          "title": "6 killed after DTC bus rams into vehicles in South Delhi - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbjFFMGxpeFZzcXM5RHFRUjVPbm9uZkdTSG1HQnhhY3FwdXdkMDBEenM2MFJjbDBPZUFXb3lPZ2dncWVvb0JUTHBqTTl0UTcxYTNHUV9Gb0Q1eVg3SVhUdWtlcGFkUnhCMjFWREdDRTJXME9yY002WWNzUEI0eTg5T1pydXVzWTh4bGxtRDhrdTc4LTVRelpXaWNHSzdzNUJYS0pKWHVZVnVnSWRxTEFqTm0xS1hsZ19PVHU2d1FvY2dGSC1nalZDR1Q3QnFqV2JZWDJRNi1BLWRMb3ZjSUHSAeQBQVVfeXFMUG5ma0RmOTNFTEhJT1JRNGdveTFxUHBzS2tPb0JKZkpYQkx1RW9td0hYRHRydXRzMnpoZW9XWXZHWnU3S2hhMUgtX1pqLXNjRk9KWTduTGRGOW1BQ25OM1BVZlgteGNtMGpsbW9Nb1NxVlA5OUxPblRTRGlHbGhwSFNKMFprOF9VMGU2YktSV0JKZ1ZLbGg3bmpZeHJHS0VHNXhNNlpVcHIxeHQxWERwd2o3d3lPbEs1X1RYdlV3Zjl5Z2R1cmhpbm12d3NPUy00YlhrRE15clRtUzlsLXJ5dHJvcTBn?oc=5"
         },
         {
-          "published_ms": 1797762060000,
+          "published_ms": 1797843506000,
+          "publisher": "Business Standard",
+          "publisher_url": "https://www.business-standard.com",
+          "title": "Balajee Sowrirajan named Intel India president, to lead engineering ops - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcWR0X0txRzIwYjNpM1BYSThBNXJCMGtwZVZZTldCQU5ZbTRKb0JGbWx5ZnVWM1JOaHd5bnFETUl5SlVsWWtNS0dDS1plcmJ2b0hKLTNFcW5TLThWeXQ5RERWd2dwRFlxcUtjT1R6aWlRVF9RZE80YUpqdEU0eWxTSjRVTGZrVmxiOHFGWWt5U2o2N3VyUG5DMzlwLTVnTFN2X3BvVW9UeDJ3dkZTYzJmRnhRRXZvajlvWUVPWXpfMDdmck5YaDlVcTVR0gHPAUFVX3lxTE85M0pyMG1xQmNoVEtyZ2xSMXB4Mk92VXlPdXNsSlR2RVBJcGl6MTdqd0IyUEJ6RzdaWVlIV1c5Z1Q3dDlpdUNDVEd2RjdGaFd4aXFncUpPUE16Q0VWbmw2eE5zeURFOEx4VDRVTlNDRUF2dTVrRU1ldFI2MS1uMTZhVTdRLW5oTHVIWGFneko2cEJ5bUV3WjNTeFdnWnI5QTdUdW1NeEVwRmR1ZmxCSENnV2xuUUZ1M2h0S0FVbE1OcjNMOURDZjR3YllVMGF1aw?oc=5"
+        },
+        {
+          "published_ms": 1797840942000,
+          "publisher": "The Indian Express",
+          "publisher_url": "https://indianexpress.com",
+          "title": "New Zealand record first Test win in Australia in 15 years: How result affects India’s WTC hopes - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNmpXS1MxLURWb0pyeVk3eXNXOTJjVzRzaEJEQ1I4VlpaeGt4MnczNE96NUxIRlhadHFuSkZLSkpSMVBHNWprcm8zYm1vSXp6ZGxVTWZTa09fSDNPejg2X3pNVnJvXy1KUkpSQVdJMkJHWnRiaTlPU185cFVqZHFMU05vZUdxT3lmdzl2eHJuTldIcExfSUpSeHVJTnFuajZqMDQ1WFJ2c3BXMHNJcnJQcldvRW03LW9Pd2gtRVBWNjlSbzBaTDM5cm5mNGdnSy0wZDFWYTdNbS0yQjdiWnVCNDY1THBuQdIB7AFBVV95cUxOM19TTE9PbkZoYWRaMFlFNTdLOVp0U0Jya2c2UElLU0tPUFBXcnk5UkM3ZldRQVdveDkzamNTSzZ2bnZlTDJCQ0k4WHAwR2RhdHFLVEM3ckhSYWx0aEF4TlNlNjg5QWFzWEVHVXJYY1ZuSU91Zk1DVWpaM19NcG51VFQ3d1JoRVBmVUJBaXliOUJ1N1FtbWl4QWNETzFHeFNZamhRZTAxN01fT0I4RTZQU2UxNzB4YmlPbUcxQ04xalhOSzZOOUhvclVXTE1qOUNhbDlaNjQ3RHFfZTJGVUZ4U2ZfaTcwWkFhTFg2Vw?oc=5"
+        },
+        {
+          "published_ms": 1797833760000,
           "publisher": "NDTV",
           "publisher_url": "https://www.ndtv.com",
-          "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5"
+          "title": "Latest News, India News, Breaking News, Business, Bollywood, Cricket, Videos & Photos - NDTV",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZWhDOXRXZ0RZM295TzNXZFFYQlFEUzctR21HaGxBVXl4N05rWFZpQVdiQU85VUp3RjJWSGhEbGRCWWd6VkI5Sm55bFhFMFlzYXFUeEFDYlN2MFBqMjN1T3lzbVdnR3BfNXpWdWhWTE9ZUDllell0cnhCSHFuS2piRXRTSzd3S29sUDVwamctT1hob2c?oc=5"
         },
         {
-          "published_ms": 1797761868000,
+          "published_ms": 1797832971000,
+          "publisher": "Business Standard",
+          "publisher_url": "https://www.business-standard.com",
+          "title": "Winter Session must celebrate India's democratic, economic gains: PM Modi - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd0tJb0V3eFNOdTZQRTRYYkdDYVI4TW5hRVRIN3hsbFpITm00X2ctMFhyOW9XcGNrT3U3TmNLNjhZY2l3ajdsekJodnVnTGlnQkZaSE9iZXBZRHNkWnpfbFQ5ZWt6R1U1WVROZy1PRVdVblNucFJYY3o4MFUtbFcweDViNko2UmRyeVc3VGNoazVwOTRFc2lPZWVWUmlpTkNJMVZPUHRDY0hacnloMmRSTzBacE0zSEhhTW1BMFEzZlFWU3htbjhvMTVWUXNXdk3SAdQBQVVfeXFMTTJsYWQ4UXFIVzlHVGpfdmJwTWFMcDFuZHM0M1NPLTBFVnhiX2h1YlpaWEtURnBXdm5uTnEwSGdGaXY4N0g5dnJ4SGo1YzlKRE1LdkNJUWt0NG1udlROY3JicHJlYXhFb3dvVjZueS1vSVpKRUt2VElQanQtdlZIN0ZkUkE1N0ctNjgxR0Y5X1FoRVpCV3JYR3lrM01mcjMzT1duVndnRXR0aV91UjNJNXVTMzFiR0QxN1MzUFpCOTI4eVluUUhjNW04UFdsbHNNODA0b2c?oc=5"
+        },
+        {
+          "published_ms": 1797832693000,
+          "publisher": "Hindustan Times",
+          "publisher_url": "https://www.hindustantimes.com",
+          "title": "Trade deals have opened up new avenues for India, encompassing half of world’s economy: Modi | India News - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSkE5b3NGZ2FfYi1tZHMtRUc1QlM4QnRaTGhtbDJHU2haUHF5T2UyUnhQclRtS2VTcWdWSUZqSEtSd29HTjAtOTBlbGxQR2JVRkE1OGhuVWI5MWt6Tng5a0E3Xzc4UDRmMHUyZVZFU0VGMFVoN1MzSGdDMzdwMmNuWFJLcFR6ZUVJLXBwaC10N3hQNXpscDdpdnQ2Y0EyZU10T05nN2NHbllZRHJfODRBRFBKQXQ3TUw2YjJCOVdPOC1DaWRaU3RHMjZQSlZJaDZuczRoV2oyS0s5UjlTMkt5RmtkN0x0cWti0gHuAUFVX3lxTE5rbWxHT3J6MU45NFFPZGlLMjZFWTRnRW9GejRrX2NfbWJFbTIta3JDYmU1SU5qcnQ3MUM1dTF2NzJmOEdLdlIyaUlxUE9ZbEt4aW1Ed0JWcjljbWhDLWJpYVdXeXgzVVd5T0RnOW9vM2hrb2ZVTWMzcEVQY0tNS3FTOU4tcFJxWWp5OTRzQmZpWlZRSURTQk11TUx4MVRKcUZ4SjBycDUwTEowMjkzYkN5UzA4NnFrcnltQkFBaUU1a1lWUEJMS3hweHRJOFQ2WDNBQm10bGNaeDRBMWNuanpYdDRnUVlsbmZIOHRfVGc?oc=5"
+        },
+        {
+          "published_ms": 1797829928000,
+          "publisher": "Hindustan Times",
+          "publisher_url": "https://www.hindustantimes.com",
+          "title": "Rahul Gandhi gives adjournment notice on Adivasi rights | India News - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV3ppcldGRWRuQnZGTFVfNGpzUXRjVk5SekxTa3hqN0VtWnh4ajhWWF83RU9vcUVPS19DZFR0YUcwYjNySnpRbzROOGdUQXR4Tk1UaXZmSXJxMTJ0VmZncGQ5RUZERDUzRll0SXc5S0UwRUhpUUN6dWc1SHVXakpXODNDcFpzNENsUnQzR1VtdzBtQ2hlVWNMX1Q1NUZSZ0RxR01QSC1kbngxTFZROEJPLTNWckx4MEhhTGtzVmp2ODNQNTk3YmRHb0pibVlBZEZicUtOWmVn0gHbAUFVX3lxTE53NllldkJWMjhOMXhNMklDOGNLQk9nTFl3OGVqLWpKMUhwTWlUZExwRTl6Wm5tSGxYM1JNUWpCcmkxZ1R3SmVyckpidHFxRnBIb1JYc0V4bWplNHFLMTY1bDVfajAteHBYU3pQQ2VFT3B4RjN4djVOWWpKUUlWaFgwNlR2ckNOWVFQYkg0bFhEUXJuaU9aUlVFbFpEUUEwa0dBaEp5ekpLOGs0dWhtdVdqR1ZOOXZwRVBjSnhJVHpRaTZpdk1TUHR5RkJWb0ttTW9vZHJkMkU3NjdsSQ?oc=5"
+        },
+        {
+          "published_ms": 1797828833000,
+          "publisher": "Reuters",
+          "publisher_url": "https://www.reuters.com",
+          "title": "Indian shares fall tracking higher crude; state banks, pharma drag - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5"
+        },
+        {
+          "published_ms": 1797825488000,
+          "publisher": "Reuters",
+          "publisher_url": "https://www.reuters.com",
+          "title": "Air India files police complaint against staff over theft of safety-critical plane parts - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUR6bVItMEJWT3VCcExBcS1mclZUdHZhR2ZZNXhfWjVSLUlVSnNWXy1oY3hzVU9TWnUxVlNEY25YdkdYdF9aSDE1QVE2OENvOXF4NEs1Rmt3V2hMWGNCUTlKWjJhZkFMWENYSXlrQVJ4eXRpZVlfVUQ2S2ZSUjdtZHFubUhxR2YwRVB3Qzd3QnNfRUxRMGtyNUhUTkZFbElOTTJSQnFPNWhBMHJVZFRvZTZNemYyYTRhY3hzcXRFa3E5Q1hPR3c?oc=5"
+        },
+        {
+          "published_ms": 1797825217000,
           "publisher": "Reuters",
           "publisher_url": "https://www.reuters.com",
           "title": "India and Pakistan summon diplomats over border gunfire incident - Reuters",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5"
         },
         {
-          "published_ms": 1797760003000,
-          "publisher": "NDTV",
-          "publisher_url": "https://www.ndtv.com",
-          "title": "India Summons Diplomat After Pak Refuses To Take Body Of Armed Intruder - NDTV",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFE1ai1wbzRyX0ZZcldzTk5KcExkWkJBSl81UDdzUEFBcm1IR0FsYXQwN1h3dnVYcmlvRVFYQUhqcDBQX1FHTFJmZllFZDNkQjFGR25XOFZ0NDluc3ZXSXo2QVNFQjVGdEtueHlVNmp3M3NEWU43M050dGU5Q21HRlFnME8zZmRJU3BRZ1dJVDlQTFFjUm1iRzB5aUZFMlY5bHQxYnNKdDdMcGJvc2R3cl9OONIBuwFBVV95cUxQcUZ1WlpYZmlEcFoyTjJmN0xhZkdzTnlyTnh2dEpIMDBwSVQ4YVZ1aWFKWUFMMnFDdk5iV1Qzd3NTeDB3R3VqVnRqNHI5eXhIVjNKWUVjSmVnUFZuVzcwa0FBUklUdUxkX0FDTVZsNjJfTFNydjdIWlRGTy12ZGUyZVc0NVFTQko3Y1VfNWpVLVhoclV4YkhJc3B5Mll1dXdhcU56WW5TaG1qU2cwSU5xNTI3UWxpeFpZU3RB?oc=5"
+          "published_ms": 1797824940000,
+          "publisher": "The Times of India",
+          "publisher_url": "https://timesofindia.indiatimes.com",
+          "title": "'Kaha hai gaadi?': Mohsin Naqvi avoids reporter's question after India U-19 women's team trophy snub - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNTnE4NlRyWTRRTk1pWHlvU01JV09KUG9RWHB1S3lxbVlXbUgyWnJDTE5NQVRSblctaTg0MzlQMWI0T21oNHRrbDhzWUJkTUNNZmRyd2ZySmJ4TXptUmFtTlQ4YU1UWG1RenRqNDlLNkxXSElfMGJuTUU3TkdQRXREbHRQeUVQSTlUdnNpT293Z183cXgwM2xJRFphQ2RqT0JOOF9sVEtGTWgxb1hDWmJiLWRxLW42dVlTR0N0blg0MTNIdHRvS3dFakhZVG1HRmdXR2picThwSU9UNWFLMFVkLS1mMUxtb1R6bEJwZ3FMWFhjQldSNE5JS2pmVjhwb2pUUHJxVWQyQdIBjAJBVV95cUxNNWdFdWFvM1h5cjJ3djBRRTg3Ym4weV9BM05QbHFnQW9wRFQtb2lZRkpkYk42X3hsS2NmaFVkZXBUSEw2YWZjcGoxeXgxMVFMZ1h2TkVvVGdiUGFnRF9PWmVUaUVkQm9NeGNsRENabFRwWkFxLTVyMzBwREZSYlZpaDJpY1prbTlNdUt0TVUxSWJPZnh0b1p6M3k2WDBrRU0tRFJ3MVpnckhNSGtXM0hSS21fbFNEX054WlBncUZrMkVTWnQ5TDNpY3Bqa25SNHktY0VLT0ZGMGtyeG5LMGswbWotNFBDZVJZZzZyWVdKeV9ZZW9LWXloWkltdEZqZGppNHNfTC1qZTROenoz?oc=5"
         },
         {
-          "published_ms": 1797739916000,
-          "publisher": "NDTV",
-          "publisher_url": "https://www.ndtv.com",
-          "title": "Latest News, India News, Breaking News, Business, Bollywood, Cricket, Videos & Photos - NDTV",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU05OOHBKVXdKdWZ1WGdwcks0ZVNXZkRxdUJHWVo4VzRpaE1FYzg2R1JUWE9Bak40WEdONVItdXY5eWc3Mkd2OG5Pc2tlNDktbmpQNFVETHpTNmdReEhkakI0bWllblhaZldFYmVjZzk3VXU0Ml95UnlOMEpnRHM2WnV0b3NVR25adG5hV3JsZkNuWUk?oc=5"
-        },
-        {
-          "published_ms": 1797738589000,
+          "published_ms": 1797824389000,
           "publisher": "DD News",
           "publisher_url": "https://ddnews.gov.in",
-          "title": "MEA outlines opportunities under India-UK trade pact - DD News",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbTBic2prOWxDVW40RmttRlEtZWo4enVaQjctZUEtRlBwcTFfc09zS1BZRmpqLXVBa0JfYlBLbWlPZUtvSThXYXo3bDZzLTZGc2NwbkZlU0E3cnpkaWJTcG5wMWFlb00tMC1FdFA3U0NyQ2E4M2dtbzcwbEFWdXVBMExlc1g?oc=5"
+          "title": "Cricket-New Zealand rearguard frustrates India as first test ends in draw - DD News",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMTdXajNKOTdkYk50b1NDaDdvQ3JlMWVfUXBXY1ZxLU9UUTlucFBocnpua1ZEMUpkQks0S0FONUdCMjlRV3hMdmVQMzFBM1BJVm1vamZrQ3lxbjNPVDBQT3FRWWJSWlNXYUR6WFZOSk04VnNDUlktS2VmTlctLVBRTlpyNzd2bmRsZ29namJrV2lBTUZ3Q2RUU1JFVzU0YURW?oc=5"
         },
         {
-          "published_ms": 1797703902000,
+          "published_ms": 1797815473000,
           "publisher": "Reuters",
           "publisher_url": "https://www.reuters.com",
-          "title": "Grief and anger mount as death toll rises to 50 in India mine blast - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRjM5d2pZa2EzMGx0LXdJM3BtUHpJT1A1YkpIMnU3ajNnTWFnOVdtRjVnWXBBbDc0RTRkVHFaR3dqQ21NOVZfUEZ4QkNHeE5WQlMzblVSc1NQMTZlWUJkbDZFbWhHTTN6eGdJX0NLbjdoQmxxQ083SDdBR0Vhc21pTW5xaDBmZFU4MDUxQmJoWHh1a3did3lOWGNiXzZ1T2dLUmpMVjBR?oc=5"
+          "title": "Families prepare for worst as India coal mine rescue enters final phase - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5"
+        },
+        {
+          "published_ms": 1797813355000,
+          "publisher": "Hindustan Times",
+          "publisher_url": "https://www.hindustantimes.com",
+          "title": "Trade is India’s new fulcrum for alignment | Hindustan Times - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZk1tTkNaMmJLdFh5MFVIbEZmX0QzSDhodEFuN2dqUEQ2S09ZU3VOS0NZYlBJWWdHU09nRFBLSHFTTDdIUDlUUTBwbXFrNDFCZmQybml1U1RlS3NWZEhkTDJtVlV1Zm9pckZYLUR2SGVGMXEwMFpMcVdpVVdMLXBGVGpfTUJVanRiaW84ZXNEcFRmUWFTRmhDRzdmb2Jubno1b1BrbtIBqgFBVV95cUxQSkg2NmdYc2N6anNDN1RPZ1pMRHVaMjZ6QVVKa2JLUUExcnI4dVE5dnJ2eFZQcXhNbWR5NFJRbU43UnZVbmdYSHI5bFlnNFJEcWttTXptOXpQa01EVFd4TkNHZGlJeWdER2hZTXBuVEFQNWx2aTFOM3ktWDViSnByUmVzZlZnVWRoQjZxTlJreGdMNk5kX25WTHcyckl5TGpycjBnU3dpVVRJQQ?oc=5"
+        },
+        {
+          "published_ms": 1797812700000,
+          "publisher": "NDTV",
+          "publisher_url": "https://www.ndtv.com",
+          "title": "NDTV Live TV, Live English News Channel, Free Live Streaming Online, Watch Live News - NDTV",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wMFg1cl9HcGJBVWJMdFVkc3VWN1VzVkFqTzVtMTg4TjhudHF2V1NnN2NaVVJ5VWl2WU1NWkJLeUdQQUw1TlBYdWJ4R3M?oc=5"
         }
       ]
     },
     "breaking_india_hi": {
-      "fetched_ms": 1797812849742,
+      "fetched_ms": 1797850015729,
       "stories": [
         {
-          "published_ms": 1797756601000,
+          "published_ms": 1797843027000,
           "publisher": "ThePrint Hindi",
           "publisher_url": "https://hindi.theprint.in",
           "title": "अपराह्न दो बजे तक के मुख्य समाचार - ThePrint Hindi",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QaW04ZmZyOE54WUk1LUFFUXZNeW8wQkJzNy1OZjhSLWotbmRwUFR2SmRKaTBFZVJMUTVHQkZ1a0N4MzNmVVhydnJXd0QxRXVyLUlWZkZHcVpncVRfYUhqQkd5bE9ZYU40bERpWTlGbELSAXZBVV95cUxOZFlMTFFhTmNHRFNJN3JqSl9qdkkwT2duTzlWUmlBLXBYU1NpdEpESzZkdzhRZUpKWjl0Um02Q3dKVzh5eENLUXNYWWpqSGw4U3h4OVpKcHZWV2RaY1duUk5kNVhiQ2FHSVV1SFZ4SjItNDYxWkFB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5abHRMaklSUElNNnBwMWV6eWdIV1YwWWhka1N4enJBa2lRa0VLYUppRFFUX2xXdGlRUnFtSlgxMms0WndOTHZQclVzZDZJSWZPLVlDZ0w5Tnh5Wm5oMkEyTHpxSlJwRnQtNXZVZDhTZFjSAXZBVV95cUxOYldpX0RYREZRLXppTWdyeTBMMlljeExjcGlTczBnR2NYQko1eVZtZlpTcTZJU0VKSFdFaXlDaGNFUEhDNEs4cWI1TkRpLXY5RTlPVzdjSjZBY08xLXpENlFrRlI4X055MWdSOG9GYjN0d2NrSE13?oc=5"
         },
         {
-          "published_ms": 1797612512000,
+          "published_ms": 1797610029000,
           "publisher": "ThePrint Hindi",
           "publisher_url": "https://hindi.theprint.in",
           "title": "रात नौ छह बजे तक के मुख्य समाचार - ThePrint Hindi",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3ZmdHM0dTQTNJYUJoZUNmQm1lQUp3N3N3cjA2eE1WNmFQNUQyTDRmSThnd0VBTUdiS0RUWm1oa0p6eFBhaDh4WE9XdWlESWV1RnN6UFpjaS1XTGVtRE1fYTdsUUo2eWx0a1lKR2h6SVdfVmNzQlB30gF3QVVfeXFMUHdmZ0czR1NBM0lhQmhlQ2ZCbWVBSnc3c3dyMDZ4TVY2YVA1RDJMNGZJOGd3RUFNR2JLRFRabWhrSnp4UGFoOHhYT1d1aURJZXVGc3pQWmNpLVdMZW1ETV9hN2xRSjZ5bHRrWUpHaHpJV19WY3NCUHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16T3g5RHlKOW53MDN4QmRUSHA5V0FWLWEzUzB1R2tYQmxQYWQ1a0ZiQmtJR0dZbjFzR1EzNFlKa3I3TWtua0VSelRzenlxOV9kcERzYmdHVHQzWkR2bnl3VXRncmdDbDNiaWVBbEdXWjM2SXE4UC1B0gF3QVVfeXFMTXpPeDlEeUo5bncwM3hCZFRIcDlXQVYtYTNTMHVHa1hCbFBhZDVrRmJCa0lHR1luMXNHUTM0WUprcjdNa25rRVJ6VHN6eXE5X2RwRHNiZ0dUdDNaRHZueXdVdGdyZ0NsM2JpZUFsR1daMzZJcThQLUE?oc=5"
         },
         {
           "published_ms": 1797600083000,
@@ -416,19 +416,40 @@
           "publisher_url": "https://hindi.theprint.in",
           "title": "शाम साढ़े छह बजे तक के मुख्य समाचार - ThePrint Hindi",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fM2JMVHViejVWTElWZndFY0M5aXBGZzN1TVE3SE0tbVdITTVVdUlvQTlLT05zc3RRWWRTZ1NDa0Q3Ui1memEwcS05SzBYT2pPMjdyQmxWVHp6QmZKMURoUzhvTk93NlhLT1lhLUhFeG5MQdIBd0FVX3lxTE0ybUdXeFJUSE1tTWtxTGVDMUlyUTN3OF9YQlBWSFk2VXhiZDJySWVXQzdfR2UwRUp4SE9LZUJXT2MxWVc1Nm5lRm0zZmVmYlhtYktTaG8yaFY3ZWRIS1RiMjhRZHlVa3NSYUtHUEtKOF9Eb3QySWtR?oc=5"
-        },
-        {
-          "published_ms": 1797585493000,
-          "publisher": "News18 Hindi",
-          "publisher_url": "https://hindi.news18.com",
-          "title": "अगले 30-40 सालों में भारत बन जाएगा विश्व गुरु: विश्व हिंदू कांग्रेस में RSS प्रमुख भागवत - News18 Hindi",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYnF3ZHdvbzUtTE81c1NoeGp4RW1rZmxWVUV4X3ZfNXdsQVVhb2RaalE2SGEzSndfSzNKYWtRTFNlRktobllfSDUzU0pGWmxxUEl2NHZxMERiTURLSW9sb25VNlZCQV9GRUpXcjE4TDZzQ0VLeVFudDg2Q0NvdUtYRXJWVVdrMldoZEZGSk4wQWpIWnhBRV9YTUNrdUswMjZwMkxWUV9yRFVydjhvSnFXTFVmbFp6T1VRRGFxM0ZsRzBjZFJhaThFMXlyVHFmWGdVdmVKRHpsS1NHcG1aWW4zNkhvaWlmNWfSAecBQVVfeXFMT2Jxd2R3b281LUxPNXNTaHhqeEVta2ZsVlVFeF92XzV3bEFVYW9kWmpRNkhhM0p3X0szSmFrUUxTZUZLaG5ZX0g1M1NKRlpscVBJdjR2cTBEYk1ES0lvbG9uVTZWQkFfRkVKV3IxOEw2c0NFS3lRbnQ4NkNDb3VLWEVyVlVXazJXaGRGRkpOMEFqSFp4QUVfWE1Da3VLMDI2cDJMVlFfckRVcnY4b0pxV0xVZmxaek9VUURhcTNGbEcwY2RSYWk4RTF5clRxZlhnVXZlSkR6bEtTR3BtWlluMzZIb2lpZjVn?oc=5"
         }
       ]
     },
     "sports_cg_en": {
-      "fetched_ms": 1797812849742,
+      "fetched_ms": 1797850015729,
       "stories": [
+        {
+          "published_ms": 1797831529000,
+          "publisher": "NDTV Sports",
+          "publisher_url": "https://sports.ndtv.com",
+          "title": "Head to Head Stats: Punjab vs Chhattisgarh Match 66 History, Players, Records - NDTV Sports",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLWh0Yk9TUzVmMmxTT1JySThsY3l1eHhXeGRPX2tENTFYYnFjQWtSRTJSNVpIUHlGdTRCSmxSYlR1UTFJSWZxYnFJRWJ5UzNneHFldGpObFg0WHU0bW5OWmZZT01LTmROMFBQaTZKa3JGRmI5RWlLNi1ZX3Bna2dDNEdjbGVzZ3FMZ0dkQ1U0amNScWZEcFlOcXVRRjU5Sk83ZXVtaA?oc=5"
+        },
+        {
+          "published_ms": 1797829444000,
+          "publisher": "NDTV Sports",
+          "publisher_url": "https://sports.ndtv.com",
+          "title": "Punjab vs Chhattisgarh, Match 66 Squads, Player Names | 2026 - NDTV Sports",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNalNXcjdoNDBwUEFkWjZldDJGVmNkeFJ4bzlYaUxQNXQ3Z1VYZnRsTHRLTnlDbDFhYWFlajRPZ0wzYVNDRzNWU2Vvb3A1QUswZHFXbzJXbnZ5dXVVQXc5LXNaQ0VzVFAwNjJsX2R1eWhyRUNNRk5IVnF6UXdlR3RFRmkwVFVTUlRoLTQ3QmVneDdjSURKRXVHU3p3eDA?oc=5"
+        },
+        {
+          "published_ms": 1797825982000,
+          "publisher": "NDTV Sports",
+          "publisher_url": "https://sports.ndtv.com",
+          "title": "Punjab vs Chhattisgarh, Match 66 Commentary, Live Score, Match Updates - NDTV Sports",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQelhKVVlLZThHNnVmS3R5eDY2VkRWRVJPYThoOXlRYTFuQ2RMYlQzdVlGOGU4ZjQ0RFltS2wwTEtZQmtZZmc3bFNUVU9oVDgzeEpEem9JTnFrOHRsQlJuaFZENlBlRm5sYWR4RlZkMVpueG0zamFDY2ZRWEEtVnpJOFlJMGowNDN0R1F2UDd5RThEemM4YzZtTG9GY3ExQQ?oc=5"
+        },
+        {
+          "published_ms": 1797786120000,
+          "publisher": "Olympics",
+          "publisher_url": "https://www.olympics.com",
+          "title": "Khelo India Youth Games 2026 medal tally - standings, table and winners - Olympics",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNckdwRElRSi1lSlNFaklJMDF5eHJnMzExOS1LNFd6UGliWGtOMTZYdzhucElpOXN6ZlpVZUtNdjVlYjBFb2wtOEdKenB6SGUyaml6R3pISVVHdUp0Tzdnc1pocVZ0YUx3Y1d2QnN0OXFQOVE5b25KTkhiQkpLNFl5dDlDdXJrNkxpMFY0YTk4RUY?oc=5"
+        },
         {
           "published_ms": 1797753762000,
           "publisher": "Hindustan Times",
@@ -444,13 +465,6 @@
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNOFZ6dWRoZmZtV1N0LWI4WWNaZ3Y3R2o0aHBNd3hpZUVMRnhkbWc3WWRwLWZvaG5odjJ0aWhfczB5cXlaRGh3OTgyRWR4VkczcE85WktsM3BtX1NBV2N0RkJkT3RScGo5TnFzZ1ZsMkw5MEJwejJrMG9mcWZ4UWJPbnViSFhqZThxUFZDY3NlVVNkckp1ZmtXeE52eEdSVzlZdlF2NHZ5R3hOX1U0RWpieU9RVDZfeTk4X2JhbFdMV2RhTVpKbUtxWnFweVE0aWc1VnhHQjIwTUR2b1htdks4UzhB0gHnAUFVX3lxTE5rRFpsT2pxeDFxeXdhQ2wyWVBVWWoxczF0VWZyLVB5b3RoUWNHZGVyZU5PUjV1OXBiaDM3VXo0TVEzLTFBOUs2UXMyWVlZT0xZSEQxTzVwTTQ3U1gtWjNKYXZhTEFCcDBxYXEtRGVaU1N0X3RYQmprekVFWWoyckYwbUpRYW5oZzdJUVplZUplOHl2UnhqaHdqVk1lSE4zeWNvM3BXTkVlbjRzRU5rUWR2THhHVTc5OFpOb3NERG9ZY21mT3Q5eEpqWk5oTUdBTk5MUWdTN1dTUE1xN0lORU1NRzJtbXFFTQ?oc=5"
         },
         {
-          "published_ms": 1797698160000,
-          "publisher": "Olympics",
-          "publisher_url": "https://www.olympics.com",
-          "title": "Khelo India Youth Games 2026 medal tally - standings, table and winners - Olympics",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNckdwRElRSi1lSlNFaklJMDF5eHJnMzExOS1LNFd6UGliWGtOMTZYdzhucElpOXN6ZlpVZUtNdjVlYjBFb2wtOEdKenB6SGUyaml6R3pISVVHdUp0Tzdnc1pocVZ0YUx3Y1d2QnN0OXFQOVE5b25KTkhiQkpLNFl5dDlDdXJrNkxpMFY0YTk4RUY?oc=5"
-        },
-        {
           "published_ms": 1797696540000,
           "publisher": "The Times of India",
           "publisher_url": "https://timesofindia.indiatimes.com",
@@ -463,6 +477,13 @@
           "publisher_url": "https://indianexpress.com",
           "title": "Posed in MLA seats, flaunted stolen cushion: 21 Chhattisgarh Assembly intruders are now caught - The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbnRMZl9TSHZfb3BVeTEwdkhHODR5VlQ5OTFNZURQOVEydll3ejhTa0FOLTJGeURFbHJKNWVnM0lHX3dLbzRVY1BfOHFvcFhSeXFlZlE1dm1JOXN1dlJuTnR0R0xaR1RsVzI2VE04U1lnb1BvLUJGRzVxTXc1a2JNTWRUN3NCSGxIeUtZS0xaR0ZtekxPNmQ0TnJMMTRtdTBUVlFQZGxDckZ4NGRE0gGzAUFVX3lxTE5CRjN1SkR2YlVzUjZXLXdCVVE1TTNqdnQ0eElTYlo1SDR0dDNSMWoxV19hSFF2OGFmSjB1N3NLOUJsV3J3NGhVR2daSVRSN1hLaUtVUk9ROFpwazIzSTdtcGJuNVMzZ05WVmdtbnE2MnY5NVhTV2FudE1hR294SUtQZDFrbFZNS3A2bFQtN3BJODhmaFBCc3E4ZTRPNnpUWTlub2c4YmdqaUtvaEZMZEtuXzJ3?oc=5"
+        },
+        {
+          "published_ms": 1797625432000,
+          "publisher": "sports.economictimes.indiatimes.com",
+          "publisher_url": "https://sports.economictimes.indiatimes.com",
+          "title": "Vikalp Tiwari lands ₹2.60 crore Rajasthan Royals deal after record age-group rise - sports.economictimes.indiatimes.com",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNb0JyWFRoMXhENEFHRmdrYkhYbXA3UGttMFpzOWs3Z3FaU3d4ckpMVEYwR2RWN3NqNTQ4V2x6REhJZjRsc1c4SWlaNFdObGdodnYzbEhtcEdCMkhWWTlvaFFWcF9qUmRkc0VvbTlDbVJIWW9uV0FtRnQzcml6cVBGRE4ycGRLMlRwblJ0alM5Sjl3Wjd4WHJEWTEzN3poMm4zcGhReFJ4RFU1elJ0Y2NLZ29uNC1oRnpuSWF0NjViVTJVM0Nrd3M5b3VLQU5PS09rMXlUNDdOTHI4UERqazJFUnhLNG5pTURh0gHuAUFVX3lxTE9ZdDNSd2JjSUxyWVJ3TU9IYk5LMlNtWlllSlcwaktxUUM0X0JXNnZzdzFuZFp5UHhRLVJ4c3BieFBLZmdvOHVkU084WGRJZTBsaVRQa2ZKTWhFZXhBeWl1azhZMUVqX1AtSUlHSXZyRnJQaEZJSEtpOUI1bTJzTUR3WUlLNWR3WVgtU3k2ejhJUjZoUGU4dklHTzd0LXk4Rmk5Y2tUMVllRi1zcldtM3dLN2Y0MUwzcmZWVVBKYUw5YWp1ZV9RdHVocFdBc2pQT1hMYUZDUXB4V0pCekZUUVZvMHluUERpN25sUF9Sd0E?oc=5"
         },
         {
           "published_ms": 1797609265000,
@@ -491,46 +512,95 @@
           "publisher_url": "https://indianexpress.com",
           "title": "Palm notes lead to semester cancellation, Chhattisgarh High Court gives student relief - The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlpXWFpnS1lnTHN3QWhhWThFX1hObGFpM3pJOS1oaGdCRy1vdGZINllVaDNKNHVWUUpJUUZSNmRDVTcxOEF0Z1VHd0RvVlVQUktoZE5sbkllQjR6TGpFb1U0RG9GTENCVjgxenIwMERFN29zOUdQWnNnUk0zeW1XS2dyM2NCTlp2VW9TV2hTLVBtdXQydDJFdm02M0VHVHNJV3FkalB3d3JtazdoTkpnV0NmMNIBugFBVV95cUxONU14SFhZVHFsTE9GRy16aWk1WkozSkIzRlFUbEtDVXc3NENPYU5BY3FzRlcxaEJIT1lFd054NUtENGp4ZzZLbkdSMnpib0lKTmwzaVFKOFZvemExb3BJZ3BjZTBrelExTW1lVU1KZWtEMTNMSU5MVXVJY0NtMUtNblZlQXBoaXVHWi1BQTFGYThfcl9tLXZuNE1LSWFKWTFERnBMZTlQOHdXNlFfLUdHOG5zVmVOYVl3VHc?oc=5"
-        },
-        {
-          "published_ms": 1797575700000,
-          "publisher": "The Times of India",
-          "publisher_url": "https://timesofindia.indiatimes.com",
-          "title": "Murder bid, threat to sovereignty invoked in Chhattisgarh protest FIRs - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPclg0a1YzMFNfSF96Z2taSWp1U1N2Z1BUSkdtLW1yNFM4b1VsVURDcHhlRzNtQlNXVlVMSE1UQjdxM2V6bGtSbzNYZThSN2UzaGNaMXVscTdqRW5pLUNrTXZhVUgwR3h1RFVTZ2RSZU5iaksxaEpTRldzcHhQYkxqSjZZejhXWWZDbUFFOVpOaUNDRFlzUi1tazltNlpHWHljVERNTGFGOW5kLVhaRU9keFZTNEFVdDdJVTV1dWVWaTZkbGRKbWgyMDB3ZWhnblBUTEIyLWpld1F5UTjSAeABQVVfeXFMT2Y4SFE4aDMyM0t5Y2pPMlRpOUp5eEJXTVFGczQweVpZWFM5YVdfOGh3bEZOWVZ1SW83RWZBQ2xNa0Y1M0ozUXRoSTk3emwwdTRXRjhNVmJKdWxNZFhScVJPTW1xSTZUeGpfVVowMzR0OVBmbkZXdGNkV1l5Q1ZhY2tCNG5ROFdibDlBU0NJeUZHbHdsR084QUV2TXF6ZHVzWWQ1ZlRkaWhxWG1KeXpIVWNNV3o5dzNyOFhnQm5EeEhidXJxWXB3YWp2RTRwRldkd2ZQMkJCelE2dHl4WkpPSFE?oc=5"
-        },
-        {
-          "published_ms": 1797568458000,
-          "publisher": "Hindustan Times",
-          "publisher_url": "https://www.hindustantimes.com",
-          "title": "Chhattisgarh to fill 5,659 posts in police, jail and excise departments; exam on April 4 next year | Hindustan Times - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRzJQTHVETU5YZ3EwQ3BSMjVuNUNnemxPc1l2LXJHWFZETFFjRHViRTYwSmFlbEx4MkM4RmloTk1jdFphelhqTnlTNThPaFZQN1BzNEZPWk9wbGF0b1pKRVZRUFRMZUlSZHAxLVVxSmI5YzZFTmxtb3lncDVwcTQ2cHc4NXcyUUpab0h2ZnlGM2RfZWtVTVRJRzRfbi1JRHdLXzZ6YnBQT0hoeVNZTkdtLUMxUThfMl9PWFZPZHJLeGdaUzd5NUlGa29jWFBfUXJKcThpME9FTlFCNThEWWVQekRfOExaaWtXdm9vb2ZuTzFoM2RyM2Q2RDhreU5peW9heGJ4V9IBigJBVV95cUxOYzBoVDVqRWp5MEdiVUJwNjZIOFpCT2tzWVpsaDdOdWRTUHpxZUlnX2Rta000YzZlMDZ5aFJVdzg2aXR5OWMyQzVoVHExU1M0MFdyTWFJZnlNQmVFUUN1WEJ4eEdrRC1LU1dYRWxpU1BzRnR5YThtMzNuRmJZbUdHS0tBWlRsb2lZREhWS1c2T2N1STRDSGhzN2wwUkQ1bWpSdlFuWllPcFJRZlpBVFp4MUV6ZmtYTXBjZFlRUTlRMnZRTWZkWHhrVUpMcmQ4TkJhZnZTLVBuUjdoQ21Jd2hXMF91ZFVCZWcwTFV0dWI5R1F6TVpVNjB2bTM5emRSaDF3LUIyUDhCWFZLdw?oc=5"
-        },
-        {
-          "published_ms": 1797566298000,
-          "publisher": "Hindustan Times",
-          "publisher_url": "https://www.hindustantimes.com",
-          "title": "HT interview | We aim to resolve issues through dialogue, constitutional processes, says Chhattisgarh minister after Assembly siege | India News - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNa093c1JpRUt6QnFtYXgzVFRfYzhIT3NZSUswOTRkV0dHOFBtQ2VhR1N1SVJzdDRvbW5QS0U1YjRIY2ZuYkNvR0NUWHZySUs5bUN3aDg2cDhnUGtwNG05OEdaSHZHc2psV0VEWVQ4d293d2M4R2pqMTl4bzJLeEczNUEyZnB0Z2hyOVhiM0hWLW1qYTBpVThvNGhIc202QVBqTWZ5ZzUycTh2NzBjQVdiakhTUDFVVEtBSjlyRmNVMWFMOUwzLXVsbk5JNnl5T1pnTTdpV2xNV2F3RDhYa0t4eUtJeEc4Z0REZGxHT3RVNUJsSlJZTDAyR1RlUnEtdWd1bnJidFduWndXaXFEZk1KYWFuUFdHTkw1MlV0ZHlsWU84NUxhalBZ0gGsAkFVX3lxTE4zYmRWX1BsUnV2ZHFZXzhabk1JaG0yQld6aURDWkJzRFdEV0lEMW1mTXhUd3pKUDVNLVgyektHQU1BeU9oVXNhMVREcFM1RHZ5elhzX00tR2NkcDJueDVhSTVtVUJBUmRvUnB0UUg2MlN0Y0JBaEN0RlJBd21xNXN4S1FWbExYeUxiTHp3RVpEbDN0QUh4eTktLTQyeURQdWVUc1hXR2JyemJBaEJmTjRMTzZJMGFPb3Z6dy1TZ2pzYlFGblZNeUIzaE1LTGdjVmJ3TUJkQXRJUjlIRWJxUWNXSWhnQ1QzVHlaOWNlLS14Yk1lTWJKX18xQWx6S0x2bzlzS0V0WTZpX2tISU1seW11bGJHU2dNRDk0UGdlZmJjSm9YQ1htNklRTFRaUw?oc=5"
-        },
-        {
-          "published_ms": 1797564359000,
-          "publisher": "Hindustan Times",
-          "publisher_url": "https://www.hindustantimes.com",
-          "title": "Congress, 'outsiders' involved in Chhattisgarh assembly violence, says CM Sai; Opposition hits back | India News - Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaS01ZDBPYjY3dHNTdXJNYmlBa2cwall6SGJRQ2pTa1RURU5GamVkS3F0WWd5RU1lRS1YSGtxZDlObmJCdzRZQ0lzR2tLSjdOV0RuRUFMeGFqUGVrMWktbF9RRVJXVk02a1BNVU1jSVhkNncxODVKSnN0U3IxQjlpTWN0cllmVEl5M1JxeEtNSjkzYlN4Y1BONEJDRGxWWV9qOE9FZkt1WGZUOXFZUU5jRWJiR1VqNTg3bEVieUh2ck10NnRjSTE4bGIyRUJ3cnZQbjg5bWpoRW1rN3NVX3o2N3NqRTBBRWZB0gHuAUFVX3lxTFBuQVQtTG1obEdNblcweW9tQ0I0V0l4b0pRSmg4X2FSbGV3U2kzWjZLV1Uyck1WeDJHem1TRHRpRHR3VjZnS25veXpsSzVWUzVkeHdGakFIbzNPNjRZYXdsTVVPMWRZTkpYaUZoUVNINHV2QnpOOUlRUEpBNmZ3REJMandBVEhGazZ1ZEJnQnlfZ2lwZmFvdWtCTEF5eGNUbldvVl9zYzljZTI4bVBBS3Zqa2NaNVUzNUxBTGhfNVd2S2o5SWtsQkNFTUlfM1BKYWp1NlZsS1MwSl9jdHRtank0dldiUUxOUHpHa0w4bEE?oc=5"
         }
       ]
     },
     "sports_cg_hi": {
-      "fetched_ms": 1797812849742,
+      "fetched_ms": 1797850015729,
       "stories": [
         {
-          "published_ms": 1797798876000,
+          "published_ms": 1797849482000,
           "publisher": "Nai Dunia",
           "publisher_url": "https://www.naidunia.com",
-          "title": "हिटमैन रोहित शर्मा के नाम रहा साल 2026, सिर्फ ODI खेलकर 21 हजार रन और 600 छक्के समेत बना डाले 10 महारिकॉर्ड - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPWktZY21XZDZwNmJVTUJPWTBzZEc1TG0tbk5YQkU5V3JhY0NYT1hWUXBuU3ktUU5ScHVHNTVqVXVZSXhZQm8zNjNlaXF0dG90MFJkNzRlelhTM2RSQU5OSWhCRVNNODNvWEo5elRYMzJ1Smp5aWdyanFwUHFSa0hGS25VUzRwWjg4RGVfN01WczBuOFI2c3ktRThVWG91N0l1VHVDWS05MFhUWHJGVGFEN2luMlFuYzRQaGlyVWpnZWFTRXRTcTUyZE5uZGZ1VHhReElQSEhJc3d3dnJWYURWbDR6enI?oc=5"
+          "title": "मुंगेली के सिंगारपुर धान उपार्जन केंद्र में आग, 10.60 लाख के 20 हजार नए बारदाने खाक - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZUN3WDAtSHFoaFhOeWV5TUZyM0MwSjh5eFpaakhyZDVjNE5yWmJSMHVfc0VlTmV6eFpvUTFCWWhKX2NwNGRaU3RsU3J2YXpEamxfdjg3Tks0ZjdlVTh0QVZNdkJHNUhSeEdMTzRuZjQyNG4zX0g0V3czbm0yXzZMLUw5V3RSYmpNUmVRckVmUi1hWWxwalJBYThmc253OWwwdGxfZ3dOQ0dfNFVOaE5jMHJZMTlRWE1tejRHa21peUl5dlVmdE1LY3d2djRCcGd2aE9fbTVPZTczcjNTdmpsTld2QQ?oc=5"
+        },
+        {
+          "published_ms": 1797848456000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "छत्तीसगढ़ में TET परीक्षा पर बड़ा घमासान, शिक्षकों ने ऑनलाइन के बजाय OMR पर परीक्षा की उठाई मांग - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNTVTUlhVeEg1U3dfb0tPbERjM2hGRUlMbC1vUTJidU1xSGhhZkpoNmxNWjJyRnFPS1RfSVNaS2c0WUstdHZ1V01wRnN5MVIwXzBqQWJhMExyVmZoNDEwOFR0WVlpSXl6ZjBCLTBCZUpBMk5wSm1zUWI3WHdzVWlRY2wwNkRGYVZsbjdQVGgzMzk2aDJFVEF2TVI0bEdVRUN6NGJMaHpHaVVpazJwWURCei12Y3RoUEZ2eG5VeUxYY0JLZzREcS1JYlhFMTc?oc=5"
+        },
+        {
+          "published_ms": 1797846677000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "छत्तीसगढ़ विधानसभा में उत्पात: डी-लिस्टिंग पर आदिवासी विधायकों में मतभेद, किसी ने समर्थन किया तो किसी ने साधी चुप्पी - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdUt2Nm5WR2UwQzJwam1XbU9iM3V3VHBuRG1nc2RNR0FsUzFQR1hmSG1mZEhqS3B3ZktDRGtMZjdPcHpDZjAtT3haZlkzQi12VmdDQm1GQXNfbHI1NFdHeFp6RFRpOHdieElqWEFFdTRGc1d5MlZqZE5BZ1JYbERHZWR0MTlzUlFrNTlMSGtNclJUS3NNbDlTWGs4SGs1aWZtWGJTUk5JZ1o2RlVFTFFyT0NXMDhvNVRIRkdzVHpUVlhOZk9RMGhqUnNUX0FNUW5oS3Ftb2tqLUNXMjU3MkRZb0ozWkNHdDFTTmdXYlM1Sm1Uamd6Z3lsU0F1QS1fM1ZScDdTYmdR?oc=5"
+        },
+        {
+          "published_ms": 1797845284000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "बिलासपुर में तलवार लेकर घर में घुसे सगे भाई गिरफ्तार, गांव में निकाला जुलूस: दोनों पर पहले से दर्ज हैं 36 केस - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZlBoZjVGUHEwSnVxbzZ1NUdGeVFUYWFfT21ubHZ4WC1Ocjg5bTNMaW5sMjIzOG9FVEdySTRJT3UzdS05bXhVb29BOGxOaUlJZDFYaHBGck5qTWlRWXpPeFo4SXBYSnpQRVlYUU1XRUc4UzBYWWJ0b0FuTzZLS1hOUGVFczNOX0VIa1hyOGdTWXhGTkRZc0JmZ2NJME15ZEZUb0lud3JvRjJaREUtdmxYdkJjRjZWTDN3ZTlPYzVCZTczTlhQR0N0VUhoLXZrMGJ5czE2bVVaQ2lyR1JiYjd6YWlOS05iYVhUeUctMXVWQVBRQmRQVGtMOXBpRVM5dw?oc=5"
+        },
+        {
+          "published_ms": 1797845002000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "Transfer: रायपुर में 3 पुलिस निरीक्षकों के तबादले, कोतवाली और आमानाका को मिले नए प्रभारी - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbXpsb2NMZXhvMXJOVzgwVjZkVWVBVnNrSlRSYjEyUTh4cjh4SWZsMURLWkJpNEQtZ2RQczFzajBFUlA2c0Znc0JsWEVCTzVwWnhHYnp5ZkJGdEZDOVB5SW1yWkdSTWg4TUdtQWxJSHUzb0ZOSjd3SFVYRndUQkE0SUFfQ3hmU0FYbGs0RTBvWEgtUnVmd1ZHVXVYMDVsbHZyb2t5bXBoMnlvSmVveGlucm1SQXVCRGE3UkFyeDM0RC1xbW8yaTRGYllSVnhIbVNzQjgwZG04SHM?oc=5"
+        },
+        {
+          "published_ms": 1797843548000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "गरीबों का राशन डकारने पर सिर्फ 2 हजार जुर्माना, रायपुर की 48 दुकानों में खेल - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMjFhUmJSaUFBVXFfN09fQ0Ztbk5hUF9FVWVyRnI4dG42YjVfTXZPWTBWNzdmRlo2TUdZZy13UGNOOGllVjdkSVU3bmVoa1U5bnludUF0b1hSOV9YbEg2N05lZUEtSkNGdEF4Y0VYanA5ZTZTYU95MFRxajU3YjhrNEdHUlFIOXkxUk1YMXRXdG9ZaEtpdGx6QUhhODVCeVVKQmx0dkx6S3lOSUo5c05XelRURFNpUEkzbnZ1T3laQS1ISTBhRHc?oc=5"
+        },
+        {
+          "published_ms": 1797838816000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "संसद परिसर में सुखदेव भगत का प्रदर्शन, बोले- छत्तीसगढ़ के आदिवासियों की आवाज दबाना बंद करो - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYXBENTFELTVyaGFhVzF4am5SWjdTWFcteGZTY2xxVWZjT1RmYWw0R1Q3Sk8tLTFZMWZfNUQ0bnZWaDJUbWJ4X0lsR2hvNGFhdnFPR0p2ZUtqVTE3cVZBVmZ1UXNNMm1TOFczM1NEeGpoZDhkLWlPd0FqNTIwcHA3cFNTSDNyVTlWcGxiLUJ6Y3ZLQTJZQkhGRlJNTmNWdml6MTNGbll6aGtMZ3BTN2VrT0d3dlo0VWgtLVlac3p3LVFYWWg4Nkp0aEluVkRIcTEyUm1Ydm9pZFVUcjI2bVlDczNCYnc?oc=5"
+        },
+        {
+          "published_ms": 1797838360000,
+          "publisher": "Dainik Bhaskar",
+          "publisher_url": "https://www.bhaskar.com",
+          "title": "सालाना 500 करोड़ का खेल: 350 किलोमीटर दूर जबलपुर में फेंकनी थी राख, पर 17 किलोमीटर दूर पौंसरा में ही कर रहे... - Dainik Bhaskar",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVXFqV2hBNE9kVzBkbThFSmpZNEZpM2t5T05yOWlqQVloNFBEVVpqV1VlSXN2Zk91N2o2ZmYxSmNlcnJXX3pJblM3VUpHaGwzbDNQalY4TTV6MlhXcWtnN0JVQTZ5TlZTYURCazlDSjJYTUpyY0tMd2JwejlGR1RrQ0R2MzZWNmNzZXVzU2JHRWk2UjI2MWhvNjNFZHJ4Q1J0ZGNpdEZpLWPSAa4BQVVfeXFMTnlZSkVlRFhqWEJBME5XNlZldGE0Y1hFWHMxQi1td1hIbng3ZmFlMF82NE9LN3hmdVVUOXF5R1ROa1psZ3I3dUU1aVhyMDJkNXhENlhNN2Q5OHlNUU9fZWRHYlVyc3NYZmFFWnJ1S0pMQ2U2RkxKTWxBS3UtbTZrMHREcDFsWU5nNXpyMF9aT2tUelhMaExHSUZzZEYxaG85UnVscGIydjBkb21iV1pR?oc=5"
+        },
+        {
+          "published_ms": 1797836919000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "विधानसभा तोड़फोड़ राजनीतिक साजिश; आदिवासी संगठनों के फैसलों में 50% सहमति अनिवार्य हो- महेश कश्यप - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPRzFfRDVkYVhQRWl6cjFybDhhU3h6OFc4V05SRFlWWDZyQlprQ1I5SWdGQVZYcEs2Rm9Wa01SNWkyVzNfUXgtekxhZ01ENEdNTk5jRXIxWWxOYnZ2LU9SU1ZMLWVacFFOVi1PNmV4TTdaMmRqSHdZU2xBSVZlS0FNa00xUEUyN3VseGNNb2pRcWhVMkt4bzBhb0FLVzV2V0pEVnh6YmNrc0I2WExIOWdIaTFQcnVXdnlVWG5lbXhERjVGbDhLTi1STk1lcEFCUHpzVmZnNHpVMW9sZEZQeEFuUVVaNlFxZmRROHhScjJ0S1dBRGFNLXBXZGNDbERsd0NOZ0s3dw?oc=5"
+        },
+        {
+          "published_ms": 1797833632000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "9 साल पहले मर चुके बड़े भाई को जिंदा बताकर बेची जमीन, रायपुर में चाचा समेत कई पर केस दर्ज - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaWpjVVVDYkktdWF4SXVvYkNXbGt1YXc1SjFRYzRKZWpVc2xkQnE0ZGJRWUF0R0RxamJydXdRZGMzQUZzTmVzcEw4NWVqdGxuRnVmV2Q2VjRFZHY3Y2l1UlpFVVZQZmVhTTBhTHRTQklaenFxV01JNndmWkxwdEZMODVocmhwR2hDaWZYd2NCZmF1Z3BsaGtQbkZwM3I3MWxJRmJtai1nUVZSRTlYbkdzRjB1VEs4N3hMSjItMW41bHNlY0FJMzJTVVdSR01LOXFO?oc=5"
+        },
+        {
+          "published_ms": 1797830307000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "IND vs SL: अभिषेक के साथ वैभव करेंगे ओपनिंग, सिराज-अर्शदीप संभालेंगे गेंदबाजी कमान; पहला टी-20 मैच कल - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUUxxR3dHeWxXcGE1VmVwYUNYalFaaEF0Sy1YTDBGMXlVWk90WlZlT0hOcVZnRDhyTUZoS2w2TGxxSEplOE5uZUtKZ0dqVWhVdFY4c1BycEJpLTA5aFdRazNFZ2h5cDZkS3RYNXJrR2tEU3lySVlNWTg5ZU5BN1FBQmpNeWtZM2h4VGk5QnI3ZHBsWE16Y3RzRHprZUFfSXdOTGhraU8waWZOZUpIZEFtaF9sTERJaWFwWHF4dDJyLU9PY2p4TWhnOWtOemlyd1lmRHo4T2czWElSTmhySWp6M0Zn?oc=5"
+        },
+        {
+          "published_ms": 1797825433000,
+          "publisher": "Nai Dunia",
+          "publisher_url": "https://www.naidunia.com",
+          "title": "जिंबाब्वे के पूर्व कप्तान ने क्रिकेट को कहा अलविदा, 7 साल बाद की थी टीम में वापसी; जानिए कैसा रहा करियर - Nai Dunia",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSWw1SjJKWl93bnU3dFBpakNMZVJjUFg0WFBMYlB5XzZKREVNenVrcUxmX3F0V2R2cDZ1d0tVeTRqNzRsb3NmTWdVLWtfQ1o2UlFqN2RfQjgzeEQ3RmJyVzlVNlRwMURuTnNDQ1Y3R3E3djgyTFNBN1ZlYVF5SjdWNmdiaFl1MV9NUlJjZlRVeS1DUWdJZXFiVjVmM1RnQW5EaVhaMWV2eGtpSDdDNWFvRFdzQmM3Umo4QmpLa3ZKai1FVEVrMHFHYkJLTmk0cmM?oc=5"
         },
         {
           "published_ms": 1797797389000,
@@ -540,11 +610,11 @@
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRGx0TTYxME9pWnRRV1N3bDFwNDVpblYxYUh0N0pCNjBxaGJrN3hrMF9oWVZqTVB6OWVFNVF2OHFNbHY0b1dQVFhUUjAwbE5Ecl9Fb1FDNmk0cS15Nzl3OEo5ZmVBZWlQdmR6cW1NWDVyekZnX0pmS3c2TXJFRnIxRUkxQ1Q4M2g4REw3UGRLeEJfWTIwUC1ySDV0c3ZtcUE0Sm5UdEVrWDZsc01zWjVwemQxRk9VTGE1TzFpalRYZ21UaFZsVERWbVFtV0x5NlAxajI2YjFYY19XbThPaldudU5ibzBIQTVHWWkzV3NHTzhSRkE?oc=5"
         },
         {
-          "published_ms": 1797762126000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "साइबर अटैक पर BCCI का बयान, खाते से गायब हुए 3.92 करोड़ रुपये वापस आए; नहीं हुआ कोई आर्थिक नुकसान - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSE9ubXl5bVhGcG4zUHhRNnNtOVBTZHlqaERvenMtZDNBTDZKM1JsZWl5QWUwZ0dsQjUybUhNOFF6R2dYRjBQS296Nno5U2VOSV90YzFSV0E0ZXlXM3RmX3BoZzEySXlRbFZUekRGSktBMWJPVnI3ZkpQaUNHVVFEaUhUaFRTZ181UkVJOTBaOHp2Q0hPdWkwLWtkY3VZSE1VS2dEeUhicVdzUnRoMGg2OU9mbGwxbnl5UExoTDdfMFdTRGk4UndGV0d3U0tlaUU?oc=5"
+          "published_ms": 1797766290000,
+          "publisher": "Dainik Bhaskar",
+          "publisher_url": "https://www.bhaskar.com",
+          "title": "किला रायपुर के खेल का महाकुंभ शुरू, बैलों की दौड़ से मैदान गूंजा - Dainik Bhaskar",
+          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSzY2a3RoZGtEVjNmQWR0SkF1YVFGdVJkVFZuQnZUdGVEMl92Nm85ckJycU9URS15WTJxMU82V3JwbTBLV3Y1STZNd2FIM2VmMElzeXNyTl9RTnZ0YTA4X09MNjJURTFydi12akt2aTE3YllBYVUwRWlVamtBdndvcHo1MFVQSDJBVDhhLTVETUR4WDROWk1rbHNCMmxxb2RBc3YzTXY0QTVGUnF3M2pNV01NbnFuTklKQm5tRGlOTHhKTnRPMm1SdW5UM0gxNmFWMGdRR2FWTFZ1WEpIWG1oQ2NxSlktMi0tUndCeEJHX0s0X0ZOSXgwU2130gH_AUFVX3lxTFB4Ti0xQ2dFRmUyX2NpWEdCTDVqSUI3anpOcTJBLS05bVhnczcxc2Ezdk5fdm1OaXJuZUNudl9odUxuQ2llUDkzZ3RXYWRUNmJ2V2N2ZnZwTGwtb2hqdkJoZ3Aza0VWeVNRZUNxLU01czNuZHEwdEtYWkJ0WGhFV2pyNUFmcmhUZjdpMWh0a1RuSjlqU1YycmZ0WU1IRC1ZTkhDWWZSaGwwUTItdVIxQWNSeEVaZEpmNEFOVm02UnVUYkdlTEJVWHlraHBJc0FDR3pDUDB1bEpYTW9oZzB6Q2liaFFYNWVpcUx5Y0l4ZEpOZXZyTnZ2X083Ukk0d090UQ?oc=5"
         },
         {
           "published_ms": 1797758518000,
@@ -561,13 +631,6 @@
           "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWVViMlE4WkNyOGhUYW5Qc0tvYjlSSHh1OU90Ym1xTXlKdUs1MXowdEpnRl8xdTBHYmdNT1hXcWd2T2c0dlZRZmtPQVJCR1NaTUJFNlRvei1jNWFBREgwcWN3UlVFekRKOEpKOTNjck5tenl4YUROMUF0YkxJMEJrd0tTLWRYdEphVXpIYnRiS2huZ1dCYWlSazlpbEh1NWgybzV5MlJSdjlGQ19RVmJYREF4TFZSZWt3cWhXRV9LMTNDekpjUDdBSjFUanc2dVpzMVZRLTRheS1vTkNSQkh5R194VW80TmR5NVlxTjB3cEFuRGJKOGtVanMyUUE?oc=5"
         },
         {
-          "published_ms": 1797746583000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "रायपुर-बिलासपुर में 3.8 करोड़ तक बढ़े जमीन के रेट, जानिए किस इलाके में कितना उछाल - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN3FKdlNpNUxab3hjdHU4VzhGMUZ6dUxvZUtZSmQ4ejBnN3ZTczF1ZmJEdHF2aVlhRHdVa0NITW5fNFVNU3FSeUE1ajhmV3BFQTI5UWtnZzNyOW9WR3NFTHd0N05BWVhXdG5QTDUzYldVUGVuUU9LZHNnSG85U2NnNkNOX3JjVjZ1bHV3Q3RBT3piNlVDRGhNS29NS0NRemV1U3l3cG5vLWNVREJLS0QxLTNId1RmZjZibEQ1ZHRzVFFKVHhZYWk5bnRrUThua0w0VTJscG9Baw?oc=5"
-        },
-        {
           "published_ms": 1797742646000,
           "publisher": "Nai Dunia",
           "publisher_url": "https://www.naidunia.com",
@@ -575,87 +638,59 @@
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWm9ubC1hOUlhVWFXOTRzVU1tRzM5VHluQ0hVUTZTemJwX0YxMVZ2ZlAtWUxUaWZfMWt5bXR0dHgyaXJTTHFyWFRpN2FrclZiMm5kbWM3ek9FRG9XNWZBQVBvZFFIWjhWd3h2RC14YVVxTlNEWnZqdW5hcWJtYlJUb1A1d0p6VTIza2xRZGVKVlBFUUpENmZOUF9MSVZQazNtZnk1Vm1BWVpPZlV3WHNUM0Z0MEZwbkhfYnBfMlN5N1RCS1ktc3pKSndhV0JWeEh2RnFaWHVR?oc=5"
         },
         {
-          "published_ms": 1797733314000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "CG विधानसभा तोड़फोड़ के पीछे बड़ी साजिश, उत्पातियों ने WhatsApp को बनाया हथियार, 300 गाड़ियों से जुटाई भीड़ - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd3NKZlFXWHNzUjBsQ3ZCdFBNaXdhR3l0a2tuU3RFeFpqcURPOF8tU1JSVHlsRmNyQUU2aFI0bWVIb2x5UXItVjljY0NQdjBrVmszbjgxX09EWDFRalg3SXJ3a29ON0FYLTNQRmljM1NobnRtdUpaeVR6anU5dEp3c0lPRE00OXJSOFl4cTRlRnlpN1ZLRmRsRHdmZ0k4U2dDYzlxc1dBWDZKeWV1OVNQRTB3NlhLNHhHTmRrU1dUTnFSTUJOai1HclBmR01Kdy1nX0VBY1RWTlRUa2lOTTFZTlFHRUUwNXF0VTZFUA?oc=5"
-        },
-        {
           "published_ms": 1797698432000,
           "publisher": "Nai Dunia",
           "publisher_url": "https://www.naidunia.com",
           "title": "बिलासपुर की धरती से निकले महान ओलंपियन लेस्ली वॉल्टर ने दुनिया में रोशन किया नाम, अमर विरासत की कहानी - Nai Dunia",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUHJuQ1hXbkVqYXZVVlNubzNERWZHbC1mdEs2cWNici1WckVHd2hoSjhHLVlCWUFpNEUtTlZJZ1FxMVZhQ0ZHZkEzaHpxcEh2d18tVmRVRW5oV2pDN3hkRVRLQUl2NVBpTHc1dkw5SW92YVZ0VGx2MlNtNlctZFFYd1kxblpPRnFUbVAxalRfTHFVN0NmR3VoeUdJM1ptUGNUMjgtYl9HblVHSS0tendId1pvSGxHT2RBWUhlS2dDZ191MG8?oc=5"
-        },
-        {
-          "published_ms": 1797693284000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "विधानसभा कांड पर छत्तीसगढ़ कांग्रेस अध्यक्ष अजय चंद्राकर और MLA दीपक बैज में सीधी बहस की चुनौती - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeVdrRUZNX0k4ZDZja0gwcDhRMFRSR0lyYW5yYk90WWlEM012SVVhNURiXzc3bnJPME9GbWFPazlSWHFTUzlzUGNHWlVGcUNVMEdlRGhaSXMyWEU2d1BaeXVqSURNZ19xUUZ2NjM2RGt0TE4waUdKZV9NNFB4bG9pNGJtZXAzd0hWX0EtdmhYMllWQmVoVkh6UW9fdzJxWjFqWnQ5dF9DcW11ZFlpY1JoWlRBQkI3b29uMFBIb2NxeEtYNllxenZQdWVZem1tUlIwaGEzSm1LV21JckZ5dU0wenFTOXBDZFZwYmh2OVZR?oc=5"
-        },
-        {
-          "published_ms": 1797688196000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "बालोद में शौच के लिए निकली आदिवासी महिला से गैंगरेप; बाइक पर बैठाकर सुनसान जगह ले जाने का आरोप - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQU52QUI5akZjRHFKbEdGTnRsQm1rcks0d3UtZlJtMEhSY0pfV1IxWjlNQkFqbkxvWlRJRjJLN1dsdEhJaHVRZVJoNTZDWEhDM1VPZmxTa0lfV2NTd191bnJwdzgyTzFRaVFSaUJqR1g5Rk40eGFvSGQ5MXlEQUU5dDZsSlpzVjNJM0ZMOWpmM3NzaVoyLXRROFE1NDRCanBGQzdBcE1GZmktNVc4VXdkUlV6Tldtb05VekxHc2hSbl9fbEtJTjFBcXFxTlFyWHg2enB5Y0I1aEJVZ1p0bW1tQU5hWTFmeTZMckJZLXAzWnc1eHFKdEE?oc=5"
-        },
-        {
-          "published_ms": 1797685628000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "विधानसभा तोड़फोड़ पर गरमाई राजनीति, रामचंद्रपुर में मुख्यमंत्री व गृहमंत्री विजय शर्मा का फूंका पुतला - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUzdPUlpOWnV1NlBKemlGWWwwYTNhQVl6VVk1MUVxc1FUYWc4SnZNZnVpUWtYU3RQQXZCUDZkRkt6V3g1c29BakpicFRkNnpmWUR0MFYzcGZjekRhUldqanlhbmdGUXpJN25lLXFlRDdhYWtFMll6a1BXZjlWSWprWWtYbVF3alZ5ZHhmNUpqUkxrTWc5NGZXTWVPVndiNFdNTEdrM21fY3E5Q1NkY3R2OEVzR1NLZHhzQjlkZDJHbnlXUWNpNHJDLVVmRFhnSWNwWXlRQWxrUTlsR2dhMDdqZVJ0WWtPZw?oc=5"
-        },
-        {
-          "published_ms": 1797665755000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "खाद्यान्न प्रबंधन में छत्तीसगढ़ को देश में दूसरा स्थान, 'अन्न चक्र' और वीएलटीएस तकनीक से सुधरी व्यवस्था - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOX2lla29KYmw1M2FqZGEtSWp5dkdPWXZkS0lKUGVGMkxWa2VaYlI3azA1ODlpVUJXOXdyQVpSeWNpQzNBU2hZYXFtUUNpc1ljYXplTkd0TVlaOHh0YUpQQVRzMFpYS3p1WlEzaGJXajVwVTVMX09CSTB4enZMMUxDODVBYjd4ZGZsdVFoUEx0SVRVMjY3RE1tTHhqLW4xbllSTGQ1VVc0R1dxZFRQUkdycWdEOWdLVUZXR3p1bEdJVWtObVgyUkw3U0EzcXU0WC1wR2RLV1FSRUpRTmtKTFhlVTVuYl9SMnNHRUE?oc=5"
-        },
-        {
-          "published_ms": 1797664712000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "छत्तीसगढ़ विधानसभा हिंसा की गूंज दिल्ली पहुंची, पीएम मोदी और अमित शाह से मिलेंगे सीएम साय - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMWJBaXduTE1YTmduQlVWbE5Ddi1oUFVfUDJ6OFJmVDlJMkpDVzN6UGdiaDhFWUwyZVVFamUyaFJ3d3d5MFdVN0kxWGZMN1ZUNmllb0NBWDMySWdvTVNmT2gwMF9MRmFIWVltZEdRZENiVDJxbXo0emJNMUkwcURXTWxoZGlxY013MTMtUl9XcVJSY3pmN3g4RkpLMmtjZUY3dWI5dlppaFVPcTFBN1E2ZFpud3FPS2cybDJ2WXV4b0ZNcE1SazVralhIeFRaS0tZelJ3RVZrdlhUOHdY?oc=5"
-        },
-        {
-          "published_ms": 1797661116000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "रायपुर में स्कूल-मंदिरों के पास से हटेंगी शराब दुकानें - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTnBLXy1PR1hwYzZNaEdhU0lSem9uNnJ5SGE2Zm92TWcxLUVpMDBFZ19DV0pkOUs0UDZRRzREY1JpbkR5VFA1WU9wN0FyOXpNRURhU2kyQzNtTnMzbmt3ODZoemxISVRsenlHQ19yZDU4N0ZldHoyVVlSS2hIbXpOOGlEdnlQcm5SVUtKTDJmRG5GYmxpUEw4MHFwTWxKVXBQN1pRUTVQdDc5c1dhZnpnUmVQeUxzS3dHX0o1Qmh3?oc=5"
-        },
-        {
-          "published_ms": 1797654740000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "CG Rail News: रायपुर और बिलासपुर रूट की चार रद्द पैसेंजर ट्रेनें बहाल, तय समय पर चलेंगी - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOVlmMUpMMGkxOG1HWGdmY2phbG9QOHN4cER6ZjVhVktjNkl4TU9QeGoxTlN6Qk1zclltdWpJbUFFY0x6Q0E1eTdNT3pXdDdpVjBGWG9fNHlHY256MWYzWGZLT1NSUmpkVzhNUjlFV2ZnU0lVenBtcWpQOFR4LUM1RWM0bjBWNkNoMVpqaFJHcXJQWkpiN0VTV0hJYWpkaVRrU3psMmdVdno0LVVnUnhxUy0zWENYN1h5bDdIOWZHaUxhWDlMME5jcm9pM2hTSWpNMHVJWHpWS2R5dGlWYUJfSVp4a3VUWFU?oc=5"
-        },
-        {
-          "published_ms": 1797578941000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "MI फ्रेंचाइजी से कायरन पोलार्ड का संन्यास, 16 साल के ऐतिहासिक सफर का अंत; हेड कोच की भूमिका में आएंगे - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTRHSnVYWm11NXpsZmYtcWs4MEVlT3NGdmZyc2hXZDkwMmtXMHFEQ0RyUXo2NEU2Zk1VekdlTjhVc1dvMVBmQVpabVVtblpENzJQMi0yTzlqbHpaMkN3SEQwSGlPTlFGai1BSy1DUjRRMHZsN2V0M0tVdVdLY3Y3TW9DeXhoSkFnM2VBX0J3dnRFTk4zeWhndy1GdW1IQ3Z1VDNXWlEzYkdlSnVKa2J4VXVtV2FMbjdrbDkxaGlETmR3MlRTMXMzaw?oc=5"
-        },
-        {
-          "published_ms": 1797569031000,
-          "publisher": "Nai Dunia",
-          "publisher_url": "https://www.naidunia.com",
-          "title": "कस्टम मिलिंग में खेल: धान उठाकर चावल दबा बैठे छत्तीसगढ़ के 66 राइस मिलर, 8 ने नहीं दिया एक भी दाना - Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZVJZOVU5UFlVZjQ2SWwtZWNpV2l1QVluZk5EaVpTQ2dXNWNHMHFZSmtOUkRlTzIwMFNDUGJlbjNYeGhZT3hOUWZwZHRnM08welVFOXRhZ1pKNGZYNDZlUHl3OE96NkVNMnZERjFfVl9JaTZlUlltTjR1cmtRNzlyb2h4Mjg0dU9IcDdGZjVDN1RGTXk1N0QtV0JYc1lqVnhGeDgxeGRBRnhNczVJQkRlNDkyV2pfenEtakhCSVQ3LTVoY1VicDg3ZVhVR2JINEJGQ1lvYUNDSQ?oc=5"
         }
       ]
     },
     "sports_india_en": {
-      "fetched_ms": 1797812849742,
+      "fetched_ms": 1797850015729,
       "stories": [
+        {
+          "published_ms": 1797845040000,
+          "publisher": "The Times of India",
+          "publisher_url": "https://timesofindia.indiatimes.com",
+          "title": "India's WTC Final scenario: What New Zealand's historic win over Australia means for Shubman Gill-led Ind - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNajZucFh0b2JBQlVqeVBQLXVFdkM5SXpxZnNmRHVPd05mRGh6cjRsTmlxRnh1bGtTRkZDcTNhZDRTYjRqcl9VY193cmw3Ukc5TjYxVW00QXlYRUd1aFhlM1I2MmFUVmJrUlQtRDl5NUNVX3JLSnJIZG1oQXJSSWxIZmpsUEhLR1dkZG5Ha0JILXNpak9tcjhuMFZleU05NnMtRWo1YUpLWGYxT1R2TGQ2cFNlQjJ1YU0zdHZQZ2RTelhqSXRPMl9vd1FneDRORzZGRXh0YjJtN2ZqTl9lcV96UHh6NUl6WWE5ZEFHeHN6c1jSAfYBQVVfeXFMUGhrYlVuTFVibGt0aXk5Ql91T0dJYm9aX2VhdExXZDVPdGJ2ZF9pX01reDBVMTBZUmJoYmp0MXdRTWpNYlJuM2hVSkdSRTNEdmZ3NVl0SWs5MFhfRm5pdDNZVEhNQ3BPNElTYmhfMmpMem52OG9zUVJaaU1hOEFXWUdLNVVQa29iUmxRU2VHQWJNLWJkY2J0aGc4NkxRbHBsakhIelQzeGM5SzhGaHgtQ2hxNzJ1Sk1QVlZIbldNdEh2RFNUdGVacVFkdk9zS0ZHbHN1VW9Pc2tId0VHQUZiZ2pXdUFsU19FX0FUZ1dNOTJjMDhFaUt3?oc=5"
+        },
+        {
+          "published_ms": 1797834513000,
+          "publisher": "The Indian Express",
+          "publisher_url": "https://indianexpress.com",
+          "title": "Bihar spends Rs 160 crore on school sports kits, but 93% lack instructors - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZzAyUlJJbXRrbnUwY1dTcEVid0FVM3loNzBnbVdrTV9DTVk4UXdtLXc1RDlLU3g2aGFiRFl2ZXgyZnJOaFZHSGRlRWlqWG5KYVE5bG5uZzFxYm51bTkxZnFMYWJmZkE3cjNwckZReUpCZlRoc0JBWlVoWFJzdkJSQkREbjNyaGloT3FoYUFMYmt2QU5OSEZ5QXkxOXlyR1ps0gGnAUFVX3lxTE5qX2oyM0tNdEdZQUVQcGUtb3ZfVzNyU1BVZlNXZklWbFdaV0h1d1JVZVlheXhvUmVRemNHc01DTkI0ZWY3MXEtLW1ySWNpNWpQVTR1dHZYYXFCR3kxcWl3X3YxLUpwQk1mVkZzZl9DaDExU3NsVU9OSktDeFF5VGZFT1h4T3lUZ0FxemtHbk5ZY0NiTkRkMWZ2R1hKVVFkWjI4NkF4TmpZ?oc=5"
+        },
+        {
+          "published_ms": 1797830220000,
+          "publisher": "The Times of India",
+          "publisher_url": "https://timesofindia.indiatimes.com",
+          "title": "Exclusive | Beyond Neeraj Chopra and medals: Adille Sumariwalla on the future of Indian athletics - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQR3ExaEV6N1VQaFc1WmJkYk9CRzBGaWg1clJZdms4Rm0wemRqbFUwQ3FuMllaTHRtUk56Q2RSQlZSeVdZZTN2OG05SHQ3S0NSeklfM1g5STFGMGRRUnpDbTlocGg3MnBZSkNQa1l3UTZRSFJzbnZMZ05XcF9WQ01DdTA1QTlaNzc0WU9uRUxtY3lSUS02RXREaGR4UTlmOHBPeWJDSEdIWVpOZ2E3SmlXWmU2LU8tUEV1UXNXZkJkaEN5NTdacF9QQWFyU2NKVERmMVEtNWtmNXl0aVpiR3IxQXozeUhNellfNGV0ZDhpQ0hJbm9aNG1rd0RhS2pxZ9IBgwJBVV95cUxNN080a2lYdlZFTFJZeDZxYVNkVDUza0pCRTNlTVphSE5ETEJnb3B5djVqYW8xWGNTdnlmemhqUjFhc213UlNmMnNraEVaRWw1aWhiNzJGNnlWdGtJRWVUNFJ2Z3JCYkt6OEkybjZ4SlROamtrVlpEQVlaQWtsa0ZXOGFsQVNraDN3T3lrYW9va0xPazl5Z29wMFc2cHdpREdQcVFMM3NKYUlVQnRZSTdiOW5HdDNfUUxyaGRTRHNoemJzSGplRUx3RlBaSEFHYjlxOW5ZWmdSVHJDazJxSWxtX2JDRExmMTNDMjhkOGlpU2xaUkdyUnRsLVZqNWdSUXcxd3hV?oc=5"
+        },
+        {
+          "published_ms": 1797824940000,
+          "publisher": "The Times of India",
+          "publisher_url": "https://timesofindia.indiatimes.com",
+          "title": "'Kaha hai gaadi?': Mohsin Naqvi avoids reporter's question after India U-19 women's team trophy snub - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNTnE4NlRyWTRRTk1pWHlvU01JV09KUG9RWHB1S3lxbVlXbUgyWnJDTE5NQVRSblctaTg0MzlQMWI0T21oNHRrbDhzWUJkTUNNZmRyd2ZySmJ4TXptUmFtTlQ4YU1UWG1RenRqNDlLNkxXSElfMGJuTUU3TkdQRXREbHRQeUVQSTlUdnNpT293Z183cXgwM2xJRFphQ2RqT0JOOF9sVEtGTWgxb1hDWmJiLWRxLW42dVlTR0N0blg0MTNIdHRvS3dFakhZVG1HRmdXR2picThwSU9UNWFLMFVkLS1mMUxtb1R6bEJwZ3FMWFhjQldSNE5JS2pmVjhwb2pUUHJxVWQyQdIBjAJBVV95cUxNNWdFdWFvM1h5cjJ3djBRRTg3Ym4weV9BM05QbHFnQW9wRFQtb2lZRkpkYk42X3hsS2NmaFVkZXBUSEw2YWZjcGoxeXgxMVFMZ1h2TkVvVGdiUGFnRF9PWmVUaUVkQm9NeGNsRENabFRwWkFxLTVyMzBwREZSYlZpaDJpY1prbTlNdUt0TVUxSWJPZnh0b1p6M3k2WDBrRU0tRFJ3MVpnckhNSGtXM0hSS21fbFNEX054WlBncUZrMkVTWnQ5TDNpY3Bqa25SNHktY0VLT0ZGMGtyeG5LMGswbWotNFBDZVJZZzZyWVdKeV9ZZW9LWXloWkltdEZqZGppNHNfTC1qZTROenoz?oc=5"
+        },
+        {
+          "published_ms": 1797821880000,
+          "publisher": "The Times of India",
+          "publisher_url": "https://timesofindia.indiatimes.com",
+          "title": "200-250 drag-flicks a day as Manisha Chauhan eyes India comeback - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNTRNVHIyQVRzN0loOG9Tbjhma2VycXNTWW5US2xZakNnOHkxa2NqdHpWN0tlVGZmeDBmVVRHZjcySF9QOVphdDNHWEE5akcxX3lxcFpvR0Fod0VZS1luNERxLWp1UnU1aTVfUnpOZHBMbHZWMzZVendpTFJ2cTY4OUFqRjgzdk9Vc0F6UVZQdUtKMU9TMTVQNHdJVWMxOGNUTG9rb1M3YmxpM3JKZmxTYnQ2TnRycS1ueDVub3g3SFhiY2xhckVrRUMwbjhzbnE1ODFHSkplXzRTa0wxUml2eVdzN3ZYZWfSAewBQVVfeXFMTTJKc0l5d1dNMjczeDN0enBscXdzTXpTX1V3Z2llTXRCcGRUQldyeUFuZ196V3RlTkZCS2dsOTItNXphSGIwcmJRcGZaUUZaWWdNbThwWjBjZm9TN1N5alhjRXBldGx2YkdHVzlLQjFJeThzb0x1YmZ4cFZ4cjF3VUJYZnRfbVQ4aUJnWFdIeWdQVTIzU2R1b3RrRUFVaVNkbDVrd2p5VmtPTy01ZEx4OGxuNmotSFRjUGZJUVdVYUxlV19WZUNsMUF3T0xuSTNIYUFqdzY2SDNIdnpJZk4yangyWjFCNktOWVIyTDU?oc=5"
+        },
+        {
+          "published_ms": 1797820080000,
+          "publisher": "The Times of India",
+          "publisher_url": "https://timesofindia.indiatimes.com",
+          "title": "The Mohammed Siraj conundrum: India's workhorse not an automatic pick for BGT - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWDM5TjJmX2h4cDQ3M2NTZnRITGJaVXh6a3RZbHlHMU9HTy01ZUxfb0dWZFpPVGJnZlcwRHNta29IM3lEbGdhNVVucFNuUExqNjNFemFGT3AxZGhBLWRGMmJPMWVDT1FDSUJ3blpNU0J5OGp3UTN4ZnhBaHBYeldvai1LZlBtQ2RQLXlEWXFiMkdKQUF6U2g1bnpzX29BVmxYSVBYSjVmalo1YjZQV040amhLYUJzbmlSa0x3V3ZYaEdFWEoyRnpJYlJzRVB0ZGV2eG9Yb0VqLURPSnlaYktWRGtmeGkxYlJZM1k3aFB30gHzAUFVX3lxTE0zNWN2OVBFZXdaaXpXQ09lQXN2bTNId3otQjFqMFBNMEtzM1NRMkhnWFE0SGJuZzlUTUNVNFhuNzVWT1dfWXZQRmowd2dlOWY3NllBYVkxeTU0MUFxWExGVmd3NjNEWVh1X2VBTFJpcVZVWkN0TTNpX0NxWHRrX29TeUNUUl90SUp5WksxUjNlVzJRaDhaLW9YMEVoU1RuWVM4VFoyOWRvNW56ZnNEd21ReGM2YmVTT0k2cjdsd2tiUldzUHNEU21mUDhhNWFkVVM1NmtPQUZBVkF0Skl4M3VIODFVbm84ZGM0RUlTZnFwZGZJbw?oc=5"
+        },
         {
           "published_ms": 1797783581000,
           "publisher": "India Today",
@@ -692,13 +727,6 @@
           "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNSWZvSmpBcHdqQnItODFwWGRFWFdtaGFTdUhzcXprNXFzalR4R3NyRDNKYnVCLXZfLURiY0lCVXhXM3A4SWZsTjhhcEluUEVqTm5DcnQzcUhUb2RfOEdNZUYzeEtjczBxbVpTRFFSVW9xXzF1dU4tNXhDRWRRRkxXcTc2eGZfamVHY3pzdXBfQWY3Sk5YUzBNaXlHbVQzejJ0aFVxNm10blRqU0ltYVJSY3RIMkFjelkwbDFWT21ySW5uM2ttNkRaeF95elYzU2Z3Qk9nMkh3dmlzemdxcy1DN1RvYl9JdUo3UlBKVS1IM3A5TWl6QVJUSTM1cG1TdXRaTmFoNTJEY185UdIBjwJBVV95cUxQX2VvaS1RNUMzVUJaaG1ZTFMwQ0pEc1hRbVFFVEhZLW5RUFdnTm5kNmhJS1huRklsZ2gxc2Q0V3JXblJoNXAwWGwtMkFzanNaU0YtdU14ZUVUZ2dQY0l0NGtuZFMteG8zWDRWV0NqaXJpY2lCZFR0VmtyRks4SUhqd2E4Ty1ueFVWODVibjl2alRCWjdfc1ZhWXhBR2xRbnlfSjQxR1dzTEtlRE9UcmNZQUdKRzNvazJwM200WnVLbUZWSTYzeU9QMTRhM2psclRQYnBrMm5PN214Mk5pUmVEZ2FINEVWeFZvNE4wMWwxem9QSmp0cExpblE4RDVXSnFRb0poUEFuM2ladzdrN0lr?oc=5"
         },
         {
-          "published_ms": 1797770337000,
-          "publisher": "Sportstar",
-          "publisher_url": "https://sportstar.thehindu.com",
-          "title": "Indian sports wrap, December 20: India extends lead at Asian Youth Archery Championships with 14 medals - Sportstar",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ19tTEw2NzlCSEloYVhXLXV3aXVFcGVsTlM0aVE3eHhWd1dVVnA3c25XWldtSUtwMHgyYTAzWEZ2a1J6VWZ3R2ZPc2FBMm1EalhwM3d4RjA1d21xeDJNNGhycEZ3MlhJUVNDeFJHQm0weVd2aXAtNVJ3US1DM0ptMDJUal9GWm1ERERFZWNBeFN1eElPSHp4R2VGckp1OGtmWFpIVWxsZVdSTmxhWUtFSXZ5VHZwTWR6R093TXNMZTNic21DZWFqTUd3aWE1Ulp0V0FTaUVCTUd5c3NVZGfSAeQBQVVfeXFMUE8yTllVcVZPUG01RzliN19hR1BxSFlnbjdjcU9RTFFiekZkbkFtR3ZZLVJMRVRyalVGZmxBRjIxZU90NDdfZWJyZTd3X21pRkZlRlAweGNEYm4wbDl2NzdSdmRKT0JSMnV6ME16Z0VrYUY0cWFIY3U2NTc5WV9NTExLaXVwanh1XzJKd08wZmc1aVVLaDJZSmtubHViSzNmUWZEZmRnc211Y0lld192SnM1cGREUW5EZHl1aGJqd0czWXZNRmJyamk5Y0dibDVGZjN6b2ZrUG9qbFFtYTBtSUJTb2tL?oc=5"
-        },
-        {
           "published_ms": 1797770160000,
           "publisher": "The Times of India",
           "publisher_url": "https://timesofindia.indiatimes.com",
@@ -710,63 +738,28 @@
           "publisher": "The Indian Express",
           "publisher_url": "https://indianexpress.com",
           "title": "Today News Headlines for School Assembly, December 21, 2026: India, Pakistan summon envoys over intruder killing in Ferozepur; Travis Head gets record Rs 138-crore PSL offer - The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNMUVwZ1ptR05zeG9qSUlnR0xlNElyRjdsck1oY1ZaME1fNjJTdlp1RXByYVJrLWt6Ml9vRE1xZFNkSlFpbjAxazd1SjNQdmh3Nmtwd3hHbGRQckZYNUcwMGVJWUF1dE0wTGt1NHZybUhEYy0wZmVWaHd6bzdsN2VHM1B4MkpUUGtFaXRPUy1CVjVTcTNMc3FJTWptNmFKNzVVWFl2WW4taWY5WjhfMmFlOWJyTHBZTUFvbVFIOEFGeENIa2tfTFFtS1VxQVpBXzVhZWY4NHc4ZU5PMHE0S2tZTjlqUFIzWjZjdVUtWVlnTHMtM1g2VUdaMGl5SXNIbnQ5LTBWM05zUDRpUFR2ODBiNGNxeGFuam1nVW9Yd1R4YUc4aTlVSnRDTk91MTZVMXJERTVUYWxYU0xtUlpNbnFIV3VuSW51QjJNb1lkM1VfaUZNUzM0ZmI4dHdPQTNjM3FDV20wdjVfZXE4ZC1EV3A40gH2AkFVX3lxTE1GMGdZSl84UExCNXNVOTl6QzRPUkxva2lxZExNSEFRa19WZzlVTmJNZlp1dXM3V2xjSEMxQTd6Q05IUDg3RV9BQjdPZ214NkRkZjJjdzkxUmQyVENKX2NDcHBYZVN1YVBUWTlxNmZJa0FlUTBkMXl4RE9tdDVvTjBpTE5PbFUyeGc1RGF6SVg5TE0tc0dRQk9EaUdWNUU4T21PS09iZ1BIYm5lVjZiRVdmVktyUDlib3kyWHpicTI5RHJOcERGRHpwT2VGcmxoNTRlZ1hqdmJDYjdERmJvbmZ2M2lHUWdIc1QybEhwTWdrMi1YOWZ6aUVpa2lDQl9RWFQzbHF4bGhZUzdpY2tJbTdLeE9QY0FVOTJmTGxweTc5dnJfOEZTcEw3OU9XcTZZbDhNYVpoMGwxWjdJSGhFa3RVc0VqRUFQcjIzaEVaaHpmcTFXbkJrWlo4aWNpSko5bFJoUC0tOXpMNktEOFN1c0EzMlZSRHpB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNMUVwZ1ptR05zeG9qSUlnR0xlNElyRjdsck1oY1ZaME1fNjJTdlp1RXByYVJrLWt6Ml9vRE1xZFNkSlFpbjAxazd1SjNQdmh3Nmtwd3hHbGRQckZYNUcwMGVJWUF1dE0wTGt1NHZybUhEYy0wZmVWaHd6bzdsN2VHM1B4MkpUUGtFaXRPUy1CVjVTcTNMc3FJTWptNmFKNzVVWFl2WW4taWY5WjhfMmFlOWJyTHBZTUFvbVFIOEFGeENIa2tfTFFtS1VxQVpBXzVhZWY4NHc4ZU5PMHE0S2tZTjlqUFIzWjZjdVUtWVlnTHMtM1g2VUdaMGl5SXNIbnQ5LTBWM05zUDRpUFR2ODBiNGNxeGFuam1nVW9Yd1R4YUc4aTlVSnRDTk91MTZVMXJERTVUYWxYU0xtUlpNbnFIV3VuSW51QjJNb1lkM1VfaUZNUzM0ZmI4dHdPQTNjM3FDV20wdjVfZXE4ZC1EV3A4?oc=5"
         },
         {
-          "published_ms": 1797756237000,
-          "publisher": "NDTV Sports",
-          "publisher_url": "https://sports.ndtv.com",
-          "title": "India vs Sri Lanka Live Streaming U19 Women's Asia Cup Final Live Telecast: When And Where To Watch - NDTV Sports",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTHdzSmh4dm1fNWtxeV9JVUFiRUJUYjNYdXNQRnJpSXFnZS12WXJLNEZva2xieDZuZDFmUzVxWXZUMGp2bWNZZmpSQU9ZYVRhMVN4cmdTLUFBWF9sdFVZQVd6NzJNaU82d2MzZ1F0NXlQQU92OFMtMnRYdmd3NVVzbFF2TVR1Z2ZZWnpVVjNGSG41RFo2LVg0ak9fdWVKQmdHazI4QU0ybC1YUE8xVFRka0tSa1dJbHhDbkU1UWxFWnpzNG9lYWVNTWRNMG9OOUhwTld6eA?oc=5"
-        },
-        {
-          "published_ms": 1797755940000,
-          "publisher": "The Times of India",
-          "publisher_url": "https://timesofindia.indiatimes.com",
-          "title": "'No financial loss': BCCI clarifies position after Rs 92.5-crore Bank of Maharashtra cyberattack - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNS25SRTlvOVo3RzM2ZkR2dWM4WGtPbGZmclc4NUxaYXhfOElJT2hkYVVJaWVwOS14STNDWFp4UUdvX3lYTVVuSlcyNzFxY2JaUGhkNTd3bGlqbmNYVVNMbjFmSE5Ma1gyN21aTndLMXVlaGlYaXBteXJjS3J0TjdGdHhBaTZYemwxRi05clRKa21ZaDgtaVNiWlUyVU5LWnRaNjhyTHlXOGRYWG5qdVpxQjRKdGo3Y3Vic1NvVXBxcmhmR1NkTzlVMTY3aC1OczNEbml2ODYyRW5aV3BibFdUeVA1SHFUVVNpRzF0QmV6c2ZnZ1RsSWRrdjY3cy0xR2c5blNlZTNB0gGLAkFVX3lxTE5jZ3BLSzFlREdUdGMzb01lVXR2VUUzS0wtajE4dEhBNHlnU1lEMXhfVmxNTDhzUl9RalBEdFBhekQyQXhJWTR5THdVcGViODlNYlNUc1JSY0d1eVkzYnd6dmVrejhqWkxEWVVjWVVsbW81TW8xVlNuNlBocTRqSkFoOEhuUHltaFZZb0ttNmtlLUF0anpnRWVBNTl1Ty04N3FXbDZ6eXpWQS05V29RYl9xVURhY1RydDE1REt6enlmYXowZFY1cXJGYThXTWM3a2FWODZwRDR2X2lEb2FvbUdOejJncm1uTnJzakNab2NOa0UwcTlFR01NX2FoaThRa1VPX0xhTklqcE5lOA?oc=5"
-        },
-        {
-          "published_ms": 1797751560000,
-          "publisher": "The Times of India",
-          "publisher_url": "https://timesofindia.indiatimes.com",
-          "title": "India crowns new national junior chess champions as Ilamparthi AR, Shubhi Gupta clinch 2026 titles - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRTBXb05meGs3STN2ZzhXWTJYby1WLUdreVZnYV9ma3ZHU0N6ZHhxTHlUa0J1UVhETHNPME1pNFlpLWZoLUo2N0lJWFNOLU9LdmhTZUlZZFFGWmdmbjljTWtjUHdjQ254OUQyQ0F5SktYOUJiWXRYZjhpWEhWUi1RTUEyMUFnUERERzlUVzFxcHc1Z09iQ01BcVRzMHltZ2JUTDhEamI1WTFNQkVMQndVX0Robk0zTEl2ME1KMl9HUWJyWWI4Tm1NLVJzSjFOb1V6OEhiUUpTVGNmSGZMT2hXUWQwN0hkYzZvZHlyWDVXTS03NjhlMDRLbkdiMklSbWIxVkHSAYcCQVVfeXFMTVM1S0ZqLWhXWUE3MGpWa3lGYnU4amY4QzFXLTg0bU9qUlpWMlVjTUlhS3NQVkk4NGNoV2xEMklISjBFbWxhTW8yRzVtYVVDTlpwSmYwTk54dFBPQTNlbUxQUkwxbEZHUGlzNXdYTGpoTVNEb3NOOVZsZ08zOVBSdDZ1dkQtNTVSZ0dQdGNkYXZPeTJTck9RVVozYjlqMUFLZDM5WXZMSUp6LXp5NU8wWmdRbG9GZEM4SnE3QXNtMk5leVJYWFBOMlVUNDVVMUY3XzdlY0p5dlFpN0Itd052Z1JDQXZsVERTdVhKcHFhV3VmWllFMWdLd2tONFJIWFNuSmM4b1NVTXc?oc=5"
-        },
-        {
-          "published_ms": 1797743768000,
-          "publisher": "NDTV Sports",
-          "publisher_url": "https://sports.ndtv.com",
-          "title": "\"Collective Effort\": Gautam Gambhir's First Post After India's Series Win Over Sri Lanka Is Viral - NDTV Sports",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRWF1M3ZHSHdMSjFKVUozVWZOTTdaQXJZZFJxbXN3NGh0eUFXdzVnT1FZS0ZwMUpqc2dkdDFCVzlPQ2d5OEphdlFpWDlNX2plbElYdzliS21fanR6azE4YTFXb1Brb2lfaXZqRW1ZRUtkVnAzNUo4bnR1UGVZQ3JnMDFXSXpZTlhZU2RYREJwWVBFd2xiQU1OeUpnbmdKSVUxZjN6R0dxNm5KeGlraURQenRmSUwwRnphWFVRZ0lLMG5KUUVrbEpCcHlIZDB6aVhKVTBPMlVJWUUtWlRDblJJZTNrYVJ0R2c?oc=5"
-        },
-        {
-          "published_ms": 1797743520000,
-          "publisher": "The Times of India",
-          "publisher_url": "https://timesofindia.indiatimes.com",
-          "title": "'Character, conviction and collective effort': Gautam Gambhir's special post after India's ODI series win - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQUEVkR1RMa1NlQkZQb0h0Wk05MnZ0SnJkSmFab3BlckkxejBYdk5aQTc3UUMwRFdoNTR5YVBERlMzOXdSMUtyZVExN0gtU2FmN2VfSkhKSFd0ZnRtcGZTc3gtM3doTGZsUHFHSmtFZDNKblVfd25oSk0wVFczeDZOQ042aEhTRnhraG9DcmRNY1F2VW5rZnFKclRfcExLcFppakJ2bW1LOFNZUWtuMU5ZY0lQbW5QZTZ5a2lNMTlKT3RGQ09UUy0wN2RRYV93SHJ4NFNLV1FUNEV3SDh4NGNNWVphNWQ1cnh6UVp2d00zay1EUmIxX3lkOUFrMW5HbUpIdEREcUtrVkpFbjhnTm00VWZtTXA0V3UtWW8zZXdybkd2endaTlltMGtKcXRYTW5FNDMtb9IBugJBVV95cUxPdGRqcFkzZnBmeDNmbkFLZVBOMUwzeVlqeEpFOHBTQWh5LW5hdkNfeVUxVUlJMU4xMTIycVhVRm0xSExpUmpxdHlMU0ZfdGZyOGFCLUNjWEZaUHhKYzk5bTdQWEtncS1vSXFYNnFsaGQwbXVHNlZUTGEtdVc2d2hNc2lqanFyLXhQMmx4RDkwVlJzZWtsNkJxRDRmNFNzQm1qWkREM1U1ME95cDAxUVJfU0hCbFhQNnhycHF0LTN1a2d3UXpxbUtqWERsWktfR19lcC0ydDhkY3d6M0pIMURMdjRQMlgzcWVLd3FSTXZvWlVZZmZiU2lib29vN2dNSmxnX0NsQm1reEdZTDdQNUhzY0g5OEJjWkl2S0R1SlgxenVLUGJnQVZfQjVlVThYYTRTUERkOWk1UVRJUQ?oc=5"
-        },
-        {
-          "published_ms": 1797740820000,
-          "publisher": "The Times of India",
-          "publisher_url": "https://timesofindia.indiatimes.com",
-          "title": "'Very difficult to stop him': Virat Kohli on Shubman Gill's batting masterclass - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ0tlNllPdzl2NWw5YUpULVY4SHR4MG1KNzNYbm95NnNwcXhKc0lacVduYXF1d2pVcjlJd1RwNnM5WGs1Rm93R3FmRWQyRF9UTW5TdnVkLUd1SlZQT0Z2aERiRjllV0F3M1Z2THk3SUp1b1BVdllwWnprYTFTNmVGb1hrUDRFblMxZnZSLWJDRVpIbXZHQTZ2aTAxR1RPOVhOb3ZyWVN4YUVXWU1LZDA5aDlxMHFDQ09ja01uWFZIYXZZWERDbWV6bGhTU1ZRSi0ySkpCaWwtUnp6U3JwWlJUNHdwRkc2SDdnNGI3YkI1TDZmMDBvcFhwUTFzeTN3aUVt0gGGAkFVX3lxTE9HQ2tIUmt5UVI0ZmtvZEZvajhuTE5rMDR0bV9ua1VOZGtGZlNoMTJGakRlLVp2MVJGOVJ4bFNMV0NjbVdhWDQ5a2tyZTVOYUZ2U1lNVTZsZkVjRElWQjdrNVQxanBUcm9rNDRWTnphSlN6cm51MnpCX2lOS2d5NTE2Qkl3WDVlTjhfamNRU3RaMllSREozck5PdWtFeEhtZDNlRDlZZFFEM3B6QkxCdTE1OVhaVXhPWFp0Xy1Id2NWc0oxLUUtXzdBZ3A1di1rSGk1YnhRX3FURXZtcFVmN2d6NnJKTFJXVE1YV3lUSF8xeXZEMWdOcFFNdDJZZVZQUHFaTUFjV1E?oc=5"
-        },
-        {
-          "published_ms": 1797739980000,
-          "publisher": "The Times of India",
-          "publisher_url": "https://timesofindia.indiatimes.com",
-          "title": "India captain Shubman Gill confirms Test regulars will miss Zimbabwe ODI series - The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQX3lIeW9HYVBpV1prMUlldG5SNHlVQ1FMVm45UmJGTmxuSHlLY2FDVnh2c2p2eFdLY2JTZFowSG9xcWxkTTJqaFJzSE11ekxRc1ZoaFkwRkFMRlJDRXlpZ0JjeGFMQVBwZnZpVXI4d0RSLUNCRExiZ0ItSnd0VTVvaGs0Y2dJSGprQl9Ra0NaX0pCR24zVTVHZHYtTTRGUkdVNERFWnNoNVY0bm1KZzBuTTBzcHpxUFVwVUFYbTN2WXh5NDlYVm5ZZjF2bklnNG5jMVVMTldVUG1fU0Flb3EtYVRSSk1TakhPTzRJTHRRcldnelpwdl8yYjVUMFJsWm1xLVN1MlJR0gGLAkFVX3lxTE9wMi1TTGlMRW1ka0prb19KVURGcGdySWVqTjdOeTdFN3MtcnU2aWl4LXhRbzdHakxaY0xwUE94Um4xVV9vanZFYkw1QVNvMFU2NzROTkxRVXc4MTRiUXdGU29ybDU0LXRwU3BiMzZJSkFTbjlaR0thWmU4cV82TjNZR3hWdWF5bUZlZXhLS19oYUhoc1dMbFNDbVY4RnhIOHhoeGZ2d1hxSVVKMGc1MjVINnVCVUF1MDN5SFpCYWtBOWlUY05TclpiUW4tSEpMeVVlY3Nwa3lzTXI2LWtYTDRtTGFKdlRqWEVXSUhjMEZyU2t2UWVhLXNFVDFBQWVMaENxSVVQd01sTHhPRQ?oc=5"
-        },
-        {
-          "published_ms": 1797698362000,
+          "published_ms": 1797762484000,
           "publisher": "Sportstar",
           "publisher_url": "https://sportstar.thehindu.com",
-          "title": "When does India next play ODIs after Sri Lanka series? - Sportstar",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOG5MSkFzWmd1ZVFMX3VqX0NCWGZ1QjFQb094MEhXMTBJaXNON3FRb182MFJ2UGpiUVR6eHZiMm5ZNk1uZF8ySnR0cjhJR2tKekFHYTQ4dDdDenZncnhnWlBpTk1Uam43TmtRM0g3X2hNeTUwUl9CQm11Z282YlhVUDdfN3d3MlBCZm03R0RXWGJPSmc3Wkp3SktXZ0lHS0FOVFhKSE8tc3FacFZDREHSAbQBQVVfeXFMTUo0OXcyWFFGbVhqTmFwRTB5OTBYdE52NEowRk9fWWFVUkZUYmE5VTdxSjN1MzJabzJmeHYySzBZcVhONFNhWjc3RnJhQzQzRkRZcko5VmJOUVFxbWV4b2NNN01zT1ZFY0F1d3M0WmdLT1E3anNYX1ZMSFUwT0xmTXhfYkNmOFdxS01Za1gxS0w0UU9UV21TV0dORC1ORFBPRVZfUlYxYmRKQmtfeW5pWHhpVnBq?oc=5"
+          "title": "Indian sports wrap, December 20: India extends lead at Asian Youth Archery Championships with 14 medals - Sportstar",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQ19tTEw2NzlCSEloYVhXLXV3aXVFcGVsTlM0aVE3eHhWd1dVVnA3c25XWldtSUtwMHgyYTAzWEZ2a1J6VWZ3R2ZPc2FBMm1EalhwM3d4RjA1d21xeDJNNGhycEZ3MlhJUVNDeFJHQm0weVd2aXAtNVJ3US1DM0ptMDJUal9GWm1ERERFZWNBeFN1eElPSHp4R2VGckp1OGtmWFpIVWxsZVdSTmxhWUtFSXZ5VHZwTWR6R093TXNMZTNic21DZWFqTUd3aWE1Ulp0V0FTaUVCTUd5c3NVZGfSAeQBQVVfeXFMUE8yTllVcVZPUG01RzliN19hR1BxSFlnbjdjcU9RTFFiekZkbkFtR3ZZLVJMRVRyalVGZmxBRjIxZU90NDdfZWJyZTd3X21pRkZlRlAweGNEYm4wbDl2NzdSdmRKT0JSMnV6ME16Z0VrYUY0cWFIY3U2NTc5WV9NTExLaXVwanh1XzJKd08wZmc1aVVLaDJZSmtubHViSzNmUWZEZmRnc211Y0lld192SnM1cGREUW5EZHl1aGJqd0czWXZNRmJyamk5Y0dibDVGZjN6b2ZrUG9qbFFtYTBtSUJTb2tL?oc=5"
+        },
+        {
+          "published_ms": 1797745740000,
+          "publisher": "The Times of India",
+          "publisher_url": "https://timesofindia.indiatimes.com",
+          "title": "An Indian-origin man once slept on a Sydney bench between work and university; years later, Gurnam Singh - The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQS3FobkFac0s3ZGljWnM4R3Nqdlhpd3prRTRSMlloT0huMlhLVllRMTZ4T0k4eU1ESlU3TlVjaHJva2VteW9ISkotdnRHc3B2ZW00T3Job0VfMkdrOU5rUGdmcmNBdVNqeFNjVHp5THpjNWNTdUdiSGhjcTQ5dWpWekU5ZDl2dVFZNHRzbHF1YkJ0eEhmVEdnUFFrYUFmR2FnVHV4enBwa3pvQUhKN1BoZ0JlcjZwX0pKd0Utaldvc2lnXzl4VjBmdUtLXzdjaTFud1g2bHpSTmJBZmFoeDNHbGR6WFhIbWNHdjl1Yk1ienNtMEZScHc5bzl6Z2lkU1VCODBDSnZydGJac2JWQ1BCVnBtWDhuRVBzZFpxNzFzT0VxZktid0MyOXg3MmdmSm1OM3BSMzFWbTJyVTVjeTczblNTN2R2R3ZzaVJ6VXE4VW82dW5LLVlvd3JkemRLZ1pLQk5aZ2FUamZ2emFiZ01BVC1kMG8zSmRCRl9QOXJDai1mSlVUVkFWSXpadDZTZzE2aXRNemJn0gGbA0FVX3lxTE1jdVlNSHRzTkRlVmtwYWxES2NoYjA1MGJNbk5uV3Awb29TSDNKdzRfVXhSWnhOdEtHalVpZ0tGT3ZFTmkwRGlERkE0WFprRXNLZlhmTU02bnlfOWlvbTZMYUJzcjZ4X25KTy1lcUFnSnRzYUFZdmZhNHVTYTVWMXRXbVhVZjYtUzRPMmtLSnlYaVlHeDljbWRxdkFwY1dVR2wyQlhUYVprRkN6U0Y2U01oQms2VHRKYkQwY1pCZndwN3ZzT3VaN21KQ0ZadFVYenh6ajdtMTRfampQd29MZkNGaDlKMXpIQjFnT1RpWGs5TTF5MkJzeWFQUU5nb0FwNkFOYmRYVGUzOThBOHJ1UXg5UDlTMFFTWE1JcV9hRC1nRVpRczlSOTFReGNyREw1YVh4UFJvM2pueUg0VzNoZ1N4dm44cXdpZFIyRXVqVnAtbDJNX1RkUE1BbG9zYVVpdVF6UjRrN1pMSHJ1NS1RWldZcVBYaFF6OWV0bmZYUFlWaDFrdldQOTktMmEwOGFhU3N6VXZuTDVncmxkZw?oc=5"
+        },
+        {
+          "published_ms": 1797685585000,
+          "publisher": "The Indian Express",
+          "publisher_url": "https://indianexpress.com",
+          "title": "India vs Sri Lanka: Ravindra Jadeja gets his grip back on a dry Ahmedabad day - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaTRRZllJdC03MFNEWWkwSU1zLTluVFh4SU5LN1d6aHp4ZVMtSHpPX21OS0pkSDlFZy1KWE0yOGxnbVoxNDRySzRJbnhCNmppZU9nRW04SHJYWVZhVm1VeXdlRm5YUTBKejN3NFM2UHhCZnctUnRLa0I5RmhHdno3WFpyRWpxYnhSeWxnNWFhcmFDRUVLZk5QTi1rZXFUdVREakp3N0czWVpaMGxDeDNzXzVGblBEUdIBvAFBVV95cUxPT3VUU0ZHUW05Y1BRZUV2QkUxb0pGQXA4SXF3YnBBaXNWdVhQZzFKT0preS1jd2dkN0luSW56WE56eEppZ2FmdG9qTUl0a19KNElUOF9yRnRXTE9ZNUtkLTJIc2hNNXlBU3htZWJzcWhUcXkxdHhkR2RNMHhBRGdMbkJ5UlRzd01VRjE1ZWZ1RHNudl9oRFVWVkJBTzJUVU81Yk54NlBmdmM0RTJ3eVFneFpxdmdPVm9ZTVkxWg?oc=5"
         },
         {
           "published_ms": 1797678190000,
@@ -785,8 +778,22 @@
       ]
     },
     "sports_india_hi": {
-      "fetched_ms": 1797812849742,
+      "fetched_ms": 1797850015729,
       "stories": [
+        {
+          "published_ms": 1797820265000,
+          "publisher": "BBC",
+          "publisher_url": "https://www.bbc.com",
+          "title": "एक हफ़्ते में विराट कोहली के दो शतक: सचिन के रिकॉर्ड और 2027 विश्व कप को लेकर क्या है चर्चा? - BBC",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PMDhIa1I4cTNSaWtmR3lleEgtZEY5c2VsTFAtNjY2WGNRYmk2T3pUU1JOMVJIbmZqdWNEbjVySVRCTXpadWh1UW1nNlkxdnNHQnJBYm96cGZwRU5N0gFiQVVfeXFMUDNKbFNvNG5WWXp5NGZBZzdIeFZKa0dwSC00UnlsLUJmbjY1LTRTRXNsS3R0NnNxNlV0RDdNVDhzdmFfUWpYNDVWT1l6YV85MnhmbzhaNjlwaVdrX0NDa0Z6OXc?oc=5"
+        },
+        {
+          "published_ms": 1797792900000,
+          "publisher": "Haribhoomi",
+          "publisher_url": "https://www.haribhoomi.com",
+          "title": "20 मैच, 12 जीत और 7 हार... 2026 में कैसा रहा टीम इंडिया का प्रदर्शन? शुभमन गिल बने हीरो, गंभीर के खाते में क्या आया? - Haribhoomi",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUFRTUmFkZUhVcm5wQ2h2LVBkam1rMnZMcm9mS3d1VjJXRWpiWGk2emhQeUdvc2xiWEZYdzJQZVdvbF9zQ3RwRURSSnFZaUJMOEp5RnNZY2RtT1NJcVBOM2VTS1o4Z0pVSW9yM19YaUR4ZjItbWs2bVJhS0NTN0swX1dXQl90M2oxR0F6a0VFR3ZXNGFweWZ2cmRpa2JnMGhGa3dMY0pLeGNGcHBzd1lqSUtELUR0cWY0MnVwdmJJeXlCY0FNbktuendEVnc2WjRnZmpwWTcwdW1rWVRPMHhIU3lQbTkyb0J1MW5qQmhzcWdacGVCdG9BLXkzN05RcDQ?oc=5"
+        },
         {
           "published_ms": 1797792240000,
           "publisher": "Haribhoomi",
@@ -800,13 +807,6 @@
           "publisher_url": "https://www.haribhoomi.com",
           "title": "'सूटकेस हल्का, दिल भारी...' श्रीलंका सीरीज के बाद टीम इंडिया से विदा हुआ ये स्टार... जीते 3 ICC टूर्नामेंट - Haribhoomi",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMHF1NUdzNlRza2JrMy1zQTNqMS1Nb1pJMGNXRDg1bmdqcHo2RmdEQ2xPcklESkZSUHBnV2xmZXk4dkdpend5QS1yWmsxajJfdHdGR0JRczNpMVdZZGF1azRPTU1sTmlFOUpPYWF6NFhzWWZxWmlNV1pNWFRqSXk4TnZJU2NVdVFQSS1KUjB1TVVDWG1naDE4ZlJ0ZFhqMmg0NTBON21KU0lIRkNKeEh1Ry1oaWdTU2p5NUdVVG9uSVB1VlgyUFlKNDNjdkNmbVlkdEFua3AxYlg2SW9zTzZvS0ZlSnVwY0ZkQ24w?oc=5"
-        },
-        {
-          "published_ms": 1797785096000,
-          "publisher": "BBC",
-          "publisher_url": "https://www.bbc.com",
-          "title": "एक हफ़्ते में विराट कोहली के दो शतक: सचिन के रिकॉर्ड और 2027 विश्व कप को लेकर क्या है चर्चा? - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PMDhIa1I4cTNSaWtmR3lleEgtZEY5c2VsTFAtNjY2WGNRYmk2T3pUU1JOMVJIbmZqdWNEbjVySVRCTXpadWh1UW1nNlkxdnNHQnJBYm96cGZwRU5N0gFiQVVfeXFMUDNKbFNvNG5WWXp5NGZBZzdIeFZKa0dwSC00UnlsLUJmbjY1LTRTRXNsS3R0NnNxNlV0RDdNVDhzdmFfUWpYNDVWT1l6YV85MnhmbzhaNjlwaVdrX0NDa0Z6OXc?oc=5"
         },
         {
           "published_ms": 1797779164000,
@@ -830,6 +830,13 @@
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRFJfZldZZFZJS19ETlBMUEYyaUFzcnRvRHp4dERFUFE5WVlERzhmX3VsTU0xWnc5VU1JYWZfQ0tUaWEwZWtZQTdtQUpkSjN2UTNZR01CSjY2WTFhRmg3bERYaDVLeGh6Mks0TmNFTHAwcnJtZVJRNEtxMTlQZXk1amxkNGswSUozdjNvUXUtLWZEdXlnd2hSWU9MczM3T05Yb2EwVVlwbGlyVUV3b1N3cV84RnpBUkNHZXA0ZGQ0T3Q2NVo1QXhYMkNRUExVWWVlWUNaWUxEQmJDTUQwQTFMTElBYmllZ2ZCMVFRbkFUQU9xbGNJVUZPd1dB?oc=5"
         },
         {
+          "published_ms": 1797620760000,
+          "publisher": "Haribhoomi",
+          "publisher_url": "https://www.haribhoomi.com",
+          "title": "2026 के टॉप 5 ODI बल्लेबाज: ये अनजान बैटर है नंबर 1, गिल और रोहित में कांटे की टक्कर, कोहली नंबर 3 पर काबिज - Haribhoomi",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTTVIN3VJazhLV3JMak9WTzRQcXFFRlVYc0dvME02ZVJVV25VLUtYTGVKUTNkYTF4T2paeGdCbW1vVTRRZ3M5YWdwTVBkcGhjWW1JT2NaUWJsUG1iak15NWxHRWN6N0t6cUFaMkxKZEQybkg4M1lXZmQzLUdTbm44UXpvYnZZVE1SM2ZzQjZSeExtMWlCZ3hDUkRsZ3pNeUhKT3JiX1VwZWVodzJ5YWdlR0xIc0xfZXh6LVVJRkVEZi12aEZlT2d2c251MGVLalJkR1NyWWdyclMxVThXbUFKdkxNSFhtTHI1ek14bHRqYk5xbTlydFN3?oc=5"
+        },
+        {
           "published_ms": 1797620520000,
           "publisher": "Haribhoomi",
           "publisher_url": "https://www.haribhoomi.com",
@@ -842,17 +849,10 @@
           "publisher_url": "https://www.haribhoomi.com",
           "title": "IND vs SL 3rd ODI preview: रोहित की आंधी रोकने उतरेगी श्रीलंका, अहमदाबाद में टीम इंडिया के पास सीरीज जीतने का मौका - Haribhoomi",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV09ESkdLN25vNWQwaFpCd09hUXdVajhsXzhUczNOcVdMX0YzUnJ5cVVkUEtvY2JZdm5ZR05sdEczOUNFM01NbVp0NnZzZHpOcWlKSGc2SDFsUDJnUmlUbUhzMXE3ejVvNTBLWlV0VFRKejl6NDFtVjZjZTRKNmdNMl9aRWs4NHg2NVh3Q3huaWZGUjRZdmthSzA3cnhqN0JfdjgxQndpRzBPcXdSTTcwQVExdDY0MUx5UEV3TU1YMWJBemJMTGlZaktjaGR0UQ?oc=5"
-        },
-        {
-          "published_ms": 1797580800000,
-          "publisher": "BBC",
-          "publisher_url": "https://www.bbc.com",
-          "title": "दिनभर: पूरा दिन,पूरी ख़बर (Dinbhar) Asansol Mine Blast: DNA से हो रही शवों की पहचान - BBC",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVTkRpa2phUGoyUlJNSzBQSVVpQnZodzliOVdPbFZyVzk1cVJMS0tGNjMyaGhJUDdGaUU2RW95V0VmUW9zTEt6Ym1CRzdPc0lCTmRfMTdB?oc=5"
         }
       ]
     }
   },
   "schema": 1,
-  "updated_ms": 1797812849742
+  "updated_ms": 1797850015729
 }
